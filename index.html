@@ -15,14 +15,15 @@
 <style>
 :root{color-scheme:dark;--bg:#0b0f17;--ink:#edf1f7;--mute:#9aa6b8;--line:#232b3a;--chip:#182131;--navy:#121a29;--acc:#89cff0;--accink:#0b1a26;--soft:#131a27}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{margin:0;line-height:1.1}
 a{color:inherit}
 button,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+#app{zoom:var(--z,1)}
 </style>
 </head>
 <body>
@@ -57,10 +58,14 @@ header h1{font-size:clamp(34px,9vw,48px);font-weight:800;letter-spacing:-.02em}
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+nav .wrap::-webkit-scrollbar{display:none}
+nav .wrap.end{-webkit-mask-image:none;mask-image:none}
+nav a[aria-current=true]{background:var(--acc);color:var(--accink);font-weight:700}
 nav a{flex:none;text-decoration:none;color:var(--acc);background:var(--chip);border-radius:999px;padding:0 14px;min-height:38px;display:flex;align-items:center;font-size:15px;font-weight:500}
 .note{font-size:14px;color:var(--mute);padding-top:12px}
 .note.warn{color:var(--acc);font-weight:500}
+.note button,.linkbtn{border:0;background:none;color:var(--acc);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0;min-height:36px}
 </style>
 <nav><div class="wrap" id="jump"></div></nav>
 <div class="wrap"><div id="notes"></div></div>
@@ -88,14 +93,18 @@ section{padding:26px 0 8px}
 .st .tx{margin:6px 0 0}
 .why{margin:10px 0 0;font-size:16px}
 .why b{color:var(--acc)}
-.terms{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.terms button{border:0;background:var(--chip);border-radius:8px;padding:0 12px;min-height:38px;cursor:pointer;font-size:15px}
-.terms button[aria-expanded=true]{background:var(--acc);color:var(--accink)}
+.terms{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.terms .tl{font-size:13px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.terms button{border:1px dashed #3a4760;background:var(--chip);border-radius:8px;padding:0 12px;min-height:40px;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:6px}
+.terms button::after{content:'?';display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#2a3547;color:var(--acc);font-size:12px;font-weight:800}
+.terms button[aria-expanded=true]::after{content:'\2212';background:var(--accink)}
+.terms button[aria-expanded=true]{background:var(--acc);color:var(--accink);border-style:solid;border-color:var(--acc)}
 .def{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--acc);background:var(--soft);font-size:16px}
 .ft{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px}
 .simp{border:1.5px solid var(--acc);color:var(--acc);background:none;border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:700;font-size:15px}
-.src{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
-.src a{text-underline-offset:3px}
+.src{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+.src a{text-underline-offset:3px;display:inline-flex;align-items:center;min-height:40px;color:#c9d3e8}
+.src a::after{content:'\2197';font-size:12px;margin-left:3px;color:var(--mute)}
 .ah{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
 .ah .d{font-weight:800;font-size:15px;line-height:1.25}
 .ah h3{font-size:18px;font-weight:700}
@@ -105,6 +114,8 @@ section{padding:26px 0 8px}
 .done .ck svg{width:30px;height:30px}
 .done h2{font-size:30px;font-weight:800}
 .done p{color:var(--mute);margin:6px 0 0}
+.done .acts{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.done .acts button{border:1.5px solid var(--acc);color:var(--acc);background:none;border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer;font-weight:700;font-size:15px}
 </style>
 
 <style>
@@ -114,6 +125,8 @@ footer h2{font-size:20px;font-weight:800;margin-bottom:10px}
 footer label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:16px}
 footer input{width:22px;height:22px;accent-color:var(--acc)}
 select{width:100%;max-width:340px;min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;font-size:16px}
+footer .seg{display:inline-flex}
+footer .seg button{min-width:52px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
 </style>
 <footer>
@@ -121,6 +134,12 @@ select{width:100%;max-width:340px;min-height:46px;border:1px solid var(--line);b
     <div>
       <h2>Earlier rundowns</h2>
       <select id="arch" aria-label="Pick an earlier rundown"><option value="">Latest</option></select>
+      <h2 style="margin-top:22px">Text size</h2>
+      <div class="seg" role="group" aria-label="Text size" id="zoom">
+        <button data-z="1" aria-pressed="true" aria-label="Normal text">A</button>
+        <button data-z="1.12" aria-pressed="false" aria-label="Large text" style="font-size:18px">A</button>
+        <button data-z="1.25" aria-pressed="false" aria-label="Largest text" style="font-size:21px">A</button>
+      </div>
     </div>
     <div>
       <h2>Sections</h2>
@@ -139,7 +158,7 @@ const SEC = [
   { id: 'world', name: 'World' },
   { id: 'california', name: 'California' },
   { id: 'slo', name: 'SLO' },
-  { id: 'ahead', name: 'Ahead' }
+  { id: 'ahead', name: 'Coming up' }
 ];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -175,7 +194,7 @@ function storyHTML(sid, st) {
   const next = LV[(LV.indexOf(lv) + 1) % 3];
   const terms = (st.terms || []).map((t, i) => {
     const k = key + ':' + i;
-    return `<button data-term="${esc(k)}" aria-expanded="${open[k] ? 'true' : 'false'}">${esc(t.term)}</button>`;
+    return `<button aria-label="Define ${esc(t.term)}" data-term="${esc(k)}" aria-expanded="${open[k] ? 'true' : 'false'}">${esc(t.term)}</button>`;
   }).join('');
   const defs = (st.terms || []).map((t, i) => open[key + ':' + i] ? `<p class="def"><b>${esc(t.term)}:</b> ${esc(t.def)}</p>` : '').join('');
   const src = (st.sources || []).map(s => {
@@ -187,10 +206,10 @@ function storyHTML(sid, st) {
     ${lv !== 'standard' ? `<span class="lvl">${LN[lv]}</span>` : ''}
     <p class="tx">${esc(st[lv] || st.standard)}</p>
     ${st.why ? `<p class="why"><b>Why it matters:</b> ${esc(st.why)}</p>` : ''}
-    ${terms ? `<div class="terms">${terms}</div>${defs}` : ''}
+    ${terms ? `<div class="terms"><span class="tl">Define</span>${terms}</div>${defs}` : ''}
     <div class="ft">
       <button class="simp" data-simp="${esc(key)}">${next === 'standard' ? 'Back to standard' : 'Simpler: ' + LN[next]}</button>
-      ${src ? `<div class="src">${src}</div>` : ''}
+      ${src ? `<div class="src"><span>Sources:</span>${src}</div>` : ''}
     </div>
   </article>`;
 }
@@ -204,7 +223,8 @@ function render() {
 
   const notes = [];
   if (data.sample) notes.push('<p class="note">Sample stories for preview. Real rundowns start once the morning job is set up.</p>');
-  else if (data.date < today && !$('arch').value) notes.push(`<p class="note warn">This is ${esc(shortDate(data.date))}'s rundown. Today's hasn't arrived yet.</p>`);
+  else if ($('arch').value) notes.push(`<p class="note warn">You're reading the ${esc(shortDate(data.date))} rundown. <button data-latest>Back to latest</button></p>`);
+  else if (data.date < today) notes.push(`<p class="note warn">This is ${esc(shortDate(data.date))}'s rundown. Today's hasn't arrived yet. <button data-reload>Check again</button></p>`);
   $('notes').innerHTML = notes.join('');
 
   const show = SEC.filter(s => !hidden.has(s.id));
@@ -231,12 +251,48 @@ function render() {
     }
   }
   html += `<div class="done"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1a26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-    <h2>You're caught up.</h2><p>The next rundown is ready by 7:00 AM.</p></div>`;
+    <h2>You're caught up.</h2><p>${$('arch').value ? 'That was an earlier rundown.' : 'The next rundown is ready by 7:00 AM.'}</p>
+    <div class="acts"><button data-top>Back to top</button><button data-goarch>Earlier rundowns</button></div></div>`;
   $('app').innerHTML = html;
+  spy();
 
-  $('secs').innerHTML = SEC.map(s => `<label><input type="checkbox" id="sec-${s.id}" data-sec="${s.id}" ${hidden.has(s.id) ? '' : 'checked'}> ${s.name === 'Ahead' ? 'Coming up' : s.name === 'SLO' ? 'San Luis Obispo' : s.name}</label>`).join('');
+  $('secs').innerHTML = SEC.map(s => `<label><input type="checkbox" id="sec-${s.id}" data-sec="${s.id}" ${hidden.has(s.id) ? '' : 'checked'}> ${s.name === 'SLO' ? 'San Luis Obispo' : s.name}</label>`).join('');
   for (const b of document.querySelectorAll('#levels button')) b.setAttribute('aria-pressed', b.dataset.l === level ? 'true' : 'false');
 }
+
+// Highlight the nav chip for the section in view
+let curSec = '';
+function spy() {
+  const secs = [...document.querySelectorAll('#app section')];
+  if (!secs.length) return;
+  const navH = document.querySelector('nav').offsetHeight + 24;
+  let cur = secs[0];
+  for (const s of secs) if (s.getBoundingClientRect().top <= navH) cur = s;
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = secs[secs.length - 1];
+  if (secs[0].getBoundingClientRect().top > navH + 40) cur = null;
+  const id = cur ? cur.id : '';
+  for (const a of document.querySelectorAll('#jump a')) {
+    const on = a.getAttribute('href') === '#' + id;
+    a.setAttribute('aria-current', on ? 'true' : 'false');
+    if (on && id !== curSec) {
+      const w = $('jump');
+      w.scrollTo({ left: a.offsetLeft - w.clientWidth / 2 + a.offsetWidth / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+  }
+  curSec = id;
+}
+let spyQ = false;
+addEventListener('scroll', () => { if (!spyQ) { spyQ = true; requestAnimationFrame(() => { spyQ = false; spy(); }); } }, { passive: true });
+function navEnd() { const w = $('jump'); w.classList.toggle('end', w.scrollLeft + w.clientWidth >= w.scrollWidth - 4); }
+$('jump').addEventListener('scroll', navEnd, { passive: true });
+addEventListener('resize', navEnd);
+
+let zoom = store.get('zoom', '1');
+function applyZoom() {
+  document.documentElement.style.setProperty('--z', zoom);
+  for (const b of document.querySelectorAll('#zoom button')) b.setAttribute('aria-pressed', b.dataset.z === zoom ? 'true' : 'false');
+}
+applyZoom();
 
 async function load(date) {
   const url = date ? `briefs/${date}.json` : 'briefs/latest.json';
@@ -246,10 +302,12 @@ async function load(date) {
     data = await r.json();
     over = {}; open = {};
     render();
+    navEnd();
   } catch (e) {
+    if (data) { $('notes').innerHTML = '<p class="note warn">Couldn\'t load that rundown. <button data-reload>Try again</button></p>'; return; }
     $('dateline').textContent = 'No rundown yet';
     $('meta').textContent = '';
-    $('app').innerHTML = '<p class="note warn">Couldn\'t load the rundown. If you\'re offline, the last one you opened will show once you reconnect.</p>';
+    $('app').innerHTML = '<p class="note warn">Couldn\'t load the rundown. Check your connection, then <button data-reload>try again</button>.</p>';
   }
 }
 
@@ -258,7 +316,7 @@ async function loadIndex() {
     const r = await fetch('briefs/index.json', { cache: 'no-store' });
     if (!r.ok) return;
     const list = await r.json();
-    $('arch').innerHTML = '<option value="">Latest</option>' + list.map(d => `<option value="${esc(d)}">${esc(shortDate(d))}</option>`).join('');
+    $('arch').innerHTML = '<option value="">Latest</option>' + (list.length > 1 ? '' : '<option disabled>No earlier rundowns yet</option>') + list.map(d => `<option value="${esc(d)}">${esc(shortDate(d))}</option>`).join('');
   } catch (e) {}
 }
 
@@ -331,7 +389,13 @@ document.addEventListener('click', e => {
     if (nb) nb.focus();
     return;
   }
-  if (e.target.closest('#listen')) { speaking ? stopSpeak() : speak(); }
+  if (e.target.closest('#listen')) { speaking ? stopSpeak() : speak(); return; }
+  const zb = e.target.closest('#zoom button');
+  if (zb) { zoom = zb.dataset.z; store.set('zoom', zoom); applyZoom(); return; }
+  if (e.target.closest('[data-reload]')) { load($('arch').value); return; }
+  if (e.target.closest('[data-latest]')) { $('arch').value = ''; stopSpeak(); load(); window.scrollTo(0, 0); return; }
+  if (e.target.closest('[data-top]')) { window.scrollTo(0, 0); $('levels').querySelector('[aria-pressed=true]').focus({ preventScroll: true }); return; }
+  if (e.target.closest('[data-goarch]')) { $('arch').scrollIntoView({ block: 'center' }); $('arch').focus({ preventScroll: true }); return; }
 });
 document.addEventListener('change', e => {
   if (e.target.dataset.sec) {
