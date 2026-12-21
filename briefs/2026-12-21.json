@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:46:01.841Z",
+  "today": {
+    "events": [
+      {
+        "time": "12:50 PM PT",
+        "title": "Winter solstice",
+        "detail": "Winter officially begins, and today is the shortest day and longest night of the year in the Northern Hemisphere."
+      },
+      {
+        "time": "Afternoon",
+        "title": "House votes on chip export-control package",
+        "detail": "The House is expected to take up the Senate-passed chip export bill under fast-track rules that need a two-thirds vote."
+      },
+      {
+        "time": "Tonight",
+        "title": "Ursid meteor shower peaks",
+        "detail": "The Ursids peak overnight into Tuesday, though a bright waxing moon will wash out fainter meteors."
+      }
+    ],
+    "on_this_day": {
+      "year": "1968",
+      "text": "Apollo 8 launched from Florida, carrying the first astronauts to leave Earth's orbit and circle the moon."
+    }
+  },
+  "sections": [
+    {
+      "id": "us",
+      "title": "United States",
+      "stories": [
+        {
+          "id": "ndaa-fails",
+          "headline": "Senate vote fails, leaving annual defense bill unpassed this year",
+          "standard": "A procedural vote on the $1.15 trillion National Defense Authorization Act failed 56-42 on Sunday, short of the 60 needed. Most Democrats demanded limits on funding offensive operations against Iran. With no more Senate sessions scheduled this year, it is the first time in 65 years Congress has not passed the bill.",
+          "plain": "The Senate could not pass the yearly bill that sets military policy and spending. Most Democrats wanted limits on the war with Iran added first. The bill now waits for the new Congress in January.",
+          "eli5": "Congress writes a big plan every year for how the military runs. This year they argued about the war with Iran and ran out of time, like a group project nobody finished before break.",
+          "why": "The bill sets troop pay raises and military policy; delays can hold up programs into next year.",
+          "terms": [
+            {
+              "term": "NDAA",
+              "def": "The National Defense Authorization Act, the yearly law that sets military policy and spending levels."
+            }
+          ],
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/"
+            }
+          ]
+        },
+        {
+          "id": "chip-export-bill",
+          "headline": "House takes up chip export bill after unanimous Senate passage",
+          "standard": "The Senate passed the Export Controls Modernization Act by unanimous consent early Sunday. It would give Congress a say over advanced AI chip exports, require tracking of chips to fight smuggling, and press allies to curb chipmaking-equipment sales to China. The House votes Monday under rules requiring two-thirds support.",
+          "plain": "The Senate agreed on a bill to tighten who can buy advanced American computer chips, mainly to limit China. The House votes on it today. If it passes unchanged, it goes to President Trump.",
+          "eli5": "America makes very powerful computer chips. This law is like a stricter checkout line that decides who is allowed to buy them, especially from other countries.",
+          "why": "Could shape the AI industry, tech company sales and U.S.-China relations.",
+          "terms": [
+            {
+              "term": "Export controls",
+              "def": "Government rules limiting which products can be sold to other countries."
+            }
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/amp/2026/12/21/briefing-room-chip-exports-nvidia.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-house-vote-set-for-monday-142919104.html"
+            }
+          ]
+        },
+        {
+          "id": "guantanamo-ruling",
+          "headline": "Judge rules migrants can't be held at Guantánamo Bay",
+          "standard": "Federal Judge Sparkle Sooknanan in Washington ruled Friday that immigration law does not allow the government to detain deportation-bound immigrants outside the country, setting aside the policy of holding them at Guantánamo. She also cited its high cost. The Department of Homeland Security criticized the ruling; an appeal was not immediately announced.",
+          "plain": "A judge said the government can't keep immigrants awaiting deportation at the U.S. Navy base in Cuba. She said the law doesn't allow it and the government didn't justify the cost.",
+          "eli5": "The government was keeping some people at a faraway base in Cuba. A judge said the rules don't allow that, like a referee saying a play broke the rulebook.",
+          "why": "Affects where immigrants are detained and how much taxpayers spend on it.",
+          "terms": [
+            {
+              "term": "Class action",
+              "def": "A lawsuit that covers a whole group of people in the same situation."
+            }
+          ],
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/"
+            },
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/us/articles/trump-administration-cannot-detain-migrants-223122237.html"
+            }
+          ]
+        },
+        {
+          "id": "epstein-veto-override",
+          "headline": "Congress overrides Trump veto, forcing more Epstein file releases",
+          "standard": "The House voted 415-5 and the Senate 98-1 last Thursday to override President Trump's veto of a second Epstein files transparency law. It lets survivors, state attorneys general and lawmakers sue the Justice Department if files are withheld. Attorney General Todd Blanche said the department will challenge parts of it in court.",
+          "plain": "Nearly all of Congress voted to make a law happen even though the president rejected it. The law pushes the Justice Department to release more files about Jeffrey Epstein.",
+          "eli5": "The president said no to a rule, but almost everyone in Congress said yes anyway. When that many agree, they win, like a vote where almost the whole class raises their hand.",
+          "why": "A rare rebuke of the president by his own party; more government records may become public.",
+          "terms": [
+            {
+              "term": "Veto override",
+              "def": "When two-thirds of both the House and Senate vote to make a bill law despite the president rejecting it."
+            }
+          ],
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto"
+            }
+          ]
+        },
+        {
+          "id": "christmas-week-storm",
+          "headline": "Northwest storm cuts power to 500,000, threatens holiday travel",
+          "standard": "A winter storm knocked out power to more than 500,000 customers in Washington, Oregon and northwestern California overnight, with about 240,000 out in King County alone. Hundreds of flights were canceled. Forecasters say the system could affect more than 35 states this week, with the worst East Coast weather on Christmas Eve.",
+          "plain": "A big storm hit the Northwest, knocking out power and canceling flights. It is expected to move east and could cause problems across much of the country right before Christmas.",
+          "eli5": "A giant storm is rolling across the country like a bowling ball, bringing snow, wind and rain. It turned off lights for lots of homes and could slow down trips to see family.",
+          "why": "Expect flight delays, road closures and possible outages during peak holiday travel.",
+          "terms": [],
+          "sources": [
+            {
+              "name": "Yahoo Weather",
+              "url": "https://www.yahoo.com/news/weather-news/articles/energy-providers-share-updates-storm-075807221.html"
+            },
+            {
+              "name": "Fox Weather",
+              "url": "https://www.foxweather.com/weather-news/christmas-week-storm-west-feet-snow-states-brace-impacts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "congo-ebola-truce",
+          "headline": "WHO chief urges truce as fighting slows Congo Ebola fight",
+          "standard": "WHO Director-General Tedros Adhanom Ghebreyesus ended a visit to eastern Congo calling for truces of at least six months so health workers can contain Ebola. He said spread has stopped in the four provinces without fighting but continues in four with armed conflict. Congo has reported 13,566 confirmed cases and 6,800 deaths.",
+          "plain": "The head of the World Health Organization says fighting in eastern Congo is keeping doctors from stopping a huge Ebola outbreak. He wants the sides to pause the fighting for months.",
+          "eli5": "Doctors are trying to stop a very dangerous sickness, but fighting keeps getting in the way. It's like trying to put out a fire while people keep blocking the firefighters.",
+          "why": "Large outbreaks abroad can spread through travel and strain global health funding.",
+          "terms": [
+            {
+              "term": "Ebola",
+              "def": "A severe, often deadly virus spread through contact with an infected person's body fluids."
+            }
+          ],
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+            },
+            {
+              "name": "U.S. News / AP",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-21/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-and-treatments-are-ready"
+            }
+          ]
+        },
+        {
+          "id": "serbia-factory-blast",
+          "headline": "Serbia seeks outside help probing deadly explosives factory blasts",
+          "standard": "Chain-reaction blasts at the state-owned Prva Iskra explosives plant near Belgrade killed 16 people and injured more than 1,700. Serbia is seeking international help with the investigation. The New York Times reported U.S. intelligence believes Russia's military spy agency was behind it; Russia denies involvement.",
+          "plain": "A series of explosions at a factory in Serbia killed 16 people. The cause is still unknown. A U.S. report suggests Russia may be involved, which Russia denies.",
+          "eli5": "A factory that makes explosives blew up in a chain, like dominoes falling. Investigators are trying to figure out if it was an accident or if someone did it on purpose.",
+          "why": "If sabotage is confirmed, it could raise tensions between Russia and Europe.",
+          "terms": [
+            {
+              "term": "Sabotage",
+              "def": "Deliberately damaging something to cause harm or disruption."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report"
+            }
+          ]
+        },
+        {
+          "id": "saudi-houthi-strikes",
+          "headline": "Saudi Arabia and Yemen's Houthis escalate strikes on ports",
+          "standard": "Saudi officials said a projectile hit a pier at Jazan port Sunday, killing one worker; the Saudi-led coalition blamed Yemen's Houthis. The Houthis had threatened Saudi Red Sea ports after coalition strikes on Yemen's Ras Isa port. Fighting between the two sides resumed in July after years of relative calm.",
+          "plain": "Saudi Arabia and the Houthi rebels in Yemen are attacking each other's ports and power stations. One worker died in an attack on a Saudi port Sunday.",
+          "eli5": "Two neighbors who stopped fighting a few years ago started again. Now they are aiming at each other's harbors, where ships bring in supplies.",
+          "why": "Red Sea attacks can disrupt shipping routes and push up oil and goods prices.",
+          "terms": [
+            {
+              "term": "Houthis",
+              "def": "An Iran-aligned rebel group that controls much of northern Yemen."
+            }
+          ],
+          "sources": [
+            {
+              "name": "U.S. News / Reuters",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-21/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "california",
+      "title": "California",
+      "stories": [
+        {
+          "id": "death-penalty-commutations",
+          "headline": "Newsom's death row commutation plan stalls at state Supreme Court",
+          "standard": "The California Supreme Court split 3-2 in favor of Gov. Newsom's request to commute death sentences, one vote short of the four needed for 382 people with multiple felony convictions. Newsom asked for temporary justices and nominated Darrell Steinberg to an open seat. He plans to commute 166 other sentences before leaving office.",
+          "plain": "Newsom wants to end death sentences for hundreds of people, but the state's top court is one vote short of allowing it for most of them. He can still act on 166 cases on his own.",
+          "eli5": "The governor needs four judges to say yes, but only three did. So he's trying to fill an empty judge's chair, like finding one more player so the team can play.",
+          "why": "Decides the fate of most of California's 548 death row prisoners before Newsom leaves office.",
+          "terms": [
+            {
+              "term": "Commute",
+              "def": "To reduce a criminal sentence, for example from death to life in prison."
+            }
+          ],
+          "sources": [
+            {
+              "name": "CalMatters",
+              "url": "https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/"
+            },
+            {
+              "name": "U.S. News / AP",
+              "url": "https://www.usnews.com/news/us/articles/2026-12-17/california-governor-says-he-will-commute-166-death-sentences-while-awaiting-court-decision-on-others"
+            }
+          ]
+        },
+        {
+          "id": "sierra-storm",
+          "headline": "Storm brings Sierra snow, North Coast outages, Highway 50 closure",
+          "standard": "The Christmas-week storm left more than 23,000 Californians without power, mostly in Del Norte and Humboldt counties. A winter storm warning covers the northern Sierra, with 10 to 20 inches of snow above 5,000 feet and gusts to 65 mph. Highway 50 near Echo Summit closed Monday morning after spinouts.",
+          "plain": "A big storm is dumping snow in the mountains and knocking out power on the far North Coast. Some mountain roads to Lake Tahoe are closed or require chains.",
+          "eli5": "The mountains are getting a huge blanket of snow and strong wind. That's fun for sledding later but makes driving there slippery and hard right now.",
+          "why": "Check chain controls and road closures before driving to the Sierra for the holidays.",
+          "terms": [],
+          "sources": [
+            {
+              "name": "SF Chronicle",
+              "url": "https://www.sfchronicle.com/bayarea/article/tahoe-highway-50-closure-winter-storm-spinouts-22591564.php"
+            },
+            {
+              "name": "Yahoo Weather",
+              "url": "https://www.yahoo.com/news/weather-news/articles/winter-weather-warning-20-inches-090100010.html"
+            }
+          ]
+        },
+        {
+          "id": "high-speed-rail-no-track",
+          "headline": "No high-speed rail track will be laid this year",
+          "standard": "California's high-speed rail project will lay no track by the end of 2026 despite earlier assurances, according to two rail authority employees cited by CalMatters. The delay is tied to a contractor's trouble with welding and safety testing of the rails.",
+          "plain": "California promised to start putting down tracks for its bullet train this year, but that won't happen. Problems with welding and safety tests caused the delay.",
+          "eli5": "The state is building a super-fast train, but the workers can't lay the rails yet because the pieces aren't passing their safety checks.",
+          "why": "More delays could raise costs for a project funded by California taxpayers.",
+          "terms": [],
+          "sources": [
+            {
+              "name": "CalMatters",
+              "url": "https://calmatters.org/politics/2026/12/california-high-speed-rail-track-end-of-year/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slo",
+      "title": "San Luis Obispo",
+      "stories": [
+        {
+          "id": "supervisors-pay-raise",
+          "headline": "SLO County supervisors approve $18,000 raise for themselves",
+          "standard": "San Luis Obispo County supervisors voted 3-2 to raise their own salaries by about $18,089, to $132,156 a year, starting Feb. 14, 2027. Gibson, Ortiz-Legg and Moreno voted yes; Peschong and Paulding voted no. A staff study found the board historically underpaid. Peschong said he will not accept the raise.",
+          "plain": "County supervisors gave themselves a raise of about $18,000 a year in a split vote. Supporters say better pay lets more people afford to run for office.",
+          "eli5": "The people who run the county voted to pay themselves more. Three said yes and two said no, kind of like a close vote in class.",
+          "why": "Costs the county about $141,000 a year; affects who can afford to run for supervisor.",
+          "terms": [],
+          "sources": [
+            {
+              "name": "New Times SLO",
+              "url": "https://www.newtimesslo.com/slo-county-supervisors-green-light-18000-raise-and-new-pay-benchmark/"
+            },
+            {
+              "name": "CalCoastNews",
+              "url": "https://calcoastnews.com/2026/12/slo-county-board-of-supervisors-votes-to-increase-their-pay/"
+            }
+          ]
+        },
+        {
+          "id": "data-center-moratorium",
+          "headline": "SLO County rejects emergency pause on large data centers",
+          "standard": "San Luis Obispo County supervisors voted 3-1 against an emergency moratorium on large commercial data centers in unincorporated areas. The ordinance will return to the board for reconsideration on Jan. 5.",
+          "plain": "The county board decided not to put a temporary stop on building big data centers outside cities for now. They will look at the idea again in early January.",
+          "eli5": "Data centers are huge buildings full of computers. Some people wanted to pause new ones while the county makes rules, but the board said not yet.",
+          "why": "Data centers use lots of power and water, which matters for local resources.",
+          "terms": [
+            {
+              "term": "Moratorium",
+              "def": "A temporary stop on an activity while officials study it or write rules."
+            }
+          ],
+          "sources": [
+            {
+              "name": "KSBY",
+              "url": "https://www.ksby.com/news/local-news/update-slo-county-supervisors-fail-to-pass-emergency-data-center-moratorium"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ahead": [
+    {
+      "when": "Thu Dec 24",
+      "title": "Christmas Eve storm peaks in the East",
+      "detail": "Forecasters expect the cross-country storm's most disruptive East Coast weather on Christmas Eve."
+    },
+    {
+      "when": "Fri Dec 25",
+      "title": "Christmas Day",
+      "detail": "Federal holiday; most government offices, banks and many stores are closed."
+    },
+    {
+      "when": "Mon Dec 28",
+      "title": "Steinberg confirmation hearing",
+      "detail": "Darrell Steinberg's hearing for the open California Supreme Court seat could affect Newsom's death penalty commutations."
+    }
+  ]
+}
