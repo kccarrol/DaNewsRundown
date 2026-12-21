@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DaNewsRundown</title>
+<meta name="claude:search" content="A daily current-events briefing app for the phone. It opens on today's scheduled happenings, then short story cards for the United States, the world, California and San Luis Obispo, and a look at the week ahead. Each card can be switched between standard, plain-English and explain-like-I'm-five wording, with tap-to-define terms and read-aloud. Styled as a dark newspaper-style app with baby blue accents and buttons.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121a29">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f17;--ink:#edf1f7;--mute:#9aa6b8;--line:#232b3a;--chip:#182131;--navy:#121a29;--acc:#89cff0;--accink:#0b1a26;--soft:#131a27}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--navy);color:#fff;border-bottom:1px solid var(--line);padding-top:max(18px,env(safe-area-inset-top));padding-bottom:18px}
+header h1{font-size:clamp(34px,9vw,48px);font-weight:800;letter-spacing:-.02em}
+.dl{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;color:#c9d3e8;font-size:15px}
+.dl b{color:#fff;font-weight:700}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.seg{display:flex;background:#0b0f17;border:1px solid #2a3547;border-radius:999px;padding:3px}
+.seg button{border:0;background:none;color:#c9d3e8;padding:0 14px;min-height:40px;border-radius:999px;cursor:pointer;font-size:15px;font-weight:500}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--accink);font-weight:700}
+.lis{border:1.5px solid var(--acc);background:none;color:var(--acc);border-radius:999px;padding:0 16px;min-height:46px;cursor:pointer;font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+.lis svg{width:16px;height:16px;fill:currentColor}
+.lis[aria-pressed=true]{background:var(--acc);color:var(--accink)}
+</style>
+<header>
+  <div class="wrap">
+    <h1>DaNewsRundown</h1>
+    <div class="dl"><b id="dateline">Loading…</b><span id="meta"></span></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Reading level" id="levels">
+        <button data-l="standard" aria-pressed="true">Standard</button>
+        <button data-l="plain" aria-pressed="false">Plain</button>
+        <button data-l="eli5" aria-pressed="false">ELI5</button>
+      </div>
+      <button class="lis" id="listen" aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M2 6h3l4-3v10l-4-3H2z M11 5.5a3.5 3.5 0 0 1 0 5 M12.8 3.6a6 6 0 0 1 0 8.8" stroke="currentColor" stroke-width="1.4" fill-rule="evenodd"/></svg><span>Listen</span></button>
+    </div>
+  </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--acc);background:var(--chip);border-radius:999px;padding:0 14px;min-height:38px;display:flex;align-items:center;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--mute);padding-top:12px}
+.note.warn{color:var(--acc);font-weight:500}
+</style>
+<nav><div class="wrap" id="jump"></div></nav>
+<div class="wrap"><div id="notes"></div></div>
+
+<style>
+section{padding:26px 0 8px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.sh h2{font-size:clamp(26px,6.5vw,34px);font-weight:800;letter-spacing:-.015em}
+.sh span{font-size:14px;color:var(--mute)}
+.ev{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ev .t{font-weight:700;color:var(--acc);font-size:15px;padding-top:2px}
+.ev h3{font-size:18px;font-weight:700}
+.ev p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.otd{margin:16px 0 4px;background:var(--soft);border-radius:14px;padding:16px}
+.otd .y{font-size:40px;font-weight:800;line-height:1;color:var(--acc)}
+.otd .k{font-size:14px;font-weight:700;margin-bottom:6px}
+.otd p{margin:8px 0 0}
+</style>
+<main class="wrap" id="app" aria-live="polite"></main>
+
+<style>
+.st{padding:18px 0 16px;border-bottom:1px solid var(--line)}
+.st h3{font-size:clamp(20px,5vw,23px);font-weight:800;letter-spacing:-.01em}
+.lvl{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--acc)}
+.st .tx{margin:6px 0 0}
+.why{margin:10px 0 0;font-size:16px}
+.why b{color:var(--acc)}
+.terms{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.terms button{border:0;background:var(--chip);border-radius:8px;padding:0 12px;min-height:38px;cursor:pointer;font-size:15px}
+.terms button[aria-expanded=true]{background:var(--acc);color:var(--accink)}
+.def{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--acc);background:var(--soft);font-size:16px}
+.ft{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px}
+.simp{border:1.5px solid var(--acc);color:var(--acc);background:none;border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:700;font-size:15px}
+.src{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
+.src a{text-underline-offset:3px}
+.ah{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ah .d{font-weight:800;font-size:15px;line-height:1.25}
+.ah h3{font-size:18px;font-weight:700}
+.ah p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.done{text-align:center;padding:44px 0 28px}
+.done .ck{width:64px;height:64px;border-radius:50%;background:var(--acc);display:grid;place-items:center;margin:0 auto 14px}
+.done .ck svg{width:30px;height:30px}
+.done h2{font-size:30px;font-weight:800}
+.done p{color:var(--mute);margin:6px 0 0}
+</style>
+
+<style>
+footer{background:var(--soft);border-top:1px solid var(--line);margin-top:8px;padding-bottom:max(28px,env(safe-area-inset-bottom))}
+footer .wrap{padding-top:22px}
+footer h2{font-size:20px;font-weight:800;margin-bottom:10px}
+footer label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:16px}
+footer input{width:22px;height:22px;accent-color:var(--acc)}
+select{width:100%;max-width:340px;min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;font-size:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+</style>
+<footer>
+  <div class="wrap grid2">
+    <div>
+      <h2>Earlier rundowns</h2>
+      <select id="arch" aria-label="Pick an earlier rundown"><option value="">Latest</option></select>
+    </div>
+    <div>
+      <h2>Sections</h2>
+      <div id="secs"></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const LV = ['standard', 'plain', 'eli5'];
+const LN = { standard: 'Standard', plain: 'Plain English', eli5: 'ELI5' };
+const SEC = [
+  { id: 'today', name: 'Today' },
+  { id: 'us', name: 'U.S.' },
+  { id: 'world', name: 'World' },
+  { id: 'california', name: 'California' },
+  { id: 'slo', name: 'SLO' },
+  { id: 'ahead', name: 'Ahead' }
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = u => /^https?:\/\//i.test(String(u || '')) ? String(u) : '';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('rd.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('rd.' + k, JSON.stringify(v)); } catch (e) {} }
+};
+
+let data = null;
+let level = store.get('level', 'standard');
+let hidden = new Set(store.get('hide', []));
+let over = {};
+let open = {};
+
+const localISO = (d = new Date()) => {
+  const p = n => String(n).padStart(2, '0');
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+};
+const fromISO = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const longDate = s => fromISO(s).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const shortDate = s => fromISO(s).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+
+function words() {
+  let n = 0;
+  for (const s of data.sections || []) for (const st of s.stories || []) n += String(st[level] || st.standard || '').split(/\s+/).length + 10;
+  return Math.max(1, Math.round(n / 220));
+}
+
+function storyHTML(sid, st) {
+  const key = sid + ':' + st.id;
+  const lv = over[key] || level;
+  const next = LV[(LV.indexOf(lv) + 1) % 3];
+  const terms = (st.terms || []).map((t, i) => {
+    const k = key + ':' + i;
+    return `<button data-term="${esc(k)}" aria-expanded="${open[k] ? 'true' : 'false'}">${esc(t.term)}</button>`;
+  }).join('');
+  const defs = (st.terms || []).map((t, i) => open[key + ':' + i] ? `<p class="def"><b>${esc(t.term)}:</b> ${esc(t.def)}</p>` : '').join('');
+  const src = (st.sources || []).map(s => {
+    const u = safeUrl(s.url);
+    return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : `<span>${esc(s.name)}</span>`;
+  }).join('');
+  return `<article class="st" id="${esc(key)}">
+    <h3>${esc(st.headline)}</h3>
+    ${lv !== 'standard' ? `<span class="lvl">${LN[lv]}</span>` : ''}
+    <p class="tx">${esc(st[lv] || st.standard)}</p>
+    ${st.why ? `<p class="why"><b>Why it matters:</b> ${esc(st.why)}</p>` : ''}
+    ${terms ? `<div class="terms">${terms}</div>${defs}` : ''}
+    <div class="ft">
+      <button class="simp" data-simp="${esc(key)}">${next === 'standard' ? 'Back to standard' : 'Simpler: ' + LN[next]}</button>
+      ${src ? `<div class="src">${src}</div>` : ''}
+    </div>
+  </article>`;
+}
+
+function render() {
+  if (!data) return;
+  const today = localISO();
+  $('dateline').textContent = longDate(data.date);
+  const t = data.generated_at ? new Date(data.generated_at).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) : '';
+  $('meta').textContent = `${words()} min read${t ? ' · ready ' + t : ''}`;
+
+  const notes = [];
+  if (data.sample) notes.push('<p class="note">Sample stories for preview. Real rundowns start once the morning job is set up.</p>');
+  else if (data.date < today && !$('arch').value) notes.push(`<p class="note warn">This is ${esc(shortDate(data.date))}'s rundown. Today's hasn't arrived yet.</p>`);
+  $('notes').innerHTML = notes.join('');
+
+  const show = SEC.filter(s => !hidden.has(s.id));
+  $('jump').innerHTML = show.map(s => `<a href="#s-${s.id}">${s.name}</a>`).join('');
+
+  let html = '';
+  for (const s of show) {
+    if (s.id === 'today') {
+      const tdy = data.today || {};
+      const ev = (tdy.events || []).map(e => `<div class="ev"><div class="t">${esc(e.time || 'All day')}</div><div><h3>${esc(e.title)}</h3>${e.detail ? `<p>${esc(e.detail)}</p>` : ''}</div></div>`).join('');
+      const o = tdy.on_this_day;
+      html += `<section id="s-today"><div class="sh"><h2>Today</h2><span>${esc(shortDate(data.date))}</span></div>
+        ${ev || '<p class="note">Nothing big on the calendar.</p>'}
+        ${o ? `<div class="otd"><div class="k">On this day</div><div class="y">${esc(o.year)}</div><p>${esc(o.text)}</p></div>` : ''}
+      </section>`;
+    } else if (s.id === 'ahead') {
+      const rows = (data.ahead || []).map(a => `<div class="ah"><div class="d">${esc(a.when)}</div><div><h3>${esc(a.title)}</h3>${a.detail ? `<p>${esc(a.detail)}</p>` : ''}</div></div>`).join('');
+      if (rows) html += `<section id="s-ahead"><div class="sh"><h2>Coming up</h2><span>Next 7 days</span></div>${rows}</section>`;
+    } else {
+      const sec = (data.sections || []).find(x => x.id === s.id);
+      if (!sec || !(sec.stories || []).length) continue;
+      html += `<section id="s-${s.id}"><div class="sh"><h2>${esc(sec.title)}</h2><span>${sec.stories.length} ${sec.stories.length === 1 ? 'story' : 'stories'}</span></div>
+        ${sec.stories.map(st => storyHTML(s.id, st)).join('')}</section>`;
+    }
+  }
+  html += `<div class="done"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1a26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>You're caught up.</h2><p>The next rundown is ready by 7:00 AM.</p></div>`;
+  $('app').innerHTML = html;
+
+  $('secs').innerHTML = SEC.map(s => `<label><input type="checkbox" id="sec-${s.id}" data-sec="${s.id}" ${hidden.has(s.id) ? '' : 'checked'}> ${s.name === 'Ahead' ? 'Coming up' : s.name === 'SLO' ? 'San Luis Obispo' : s.name}</label>`).join('');
+  for (const b of document.querySelectorAll('#levels button')) b.setAttribute('aria-pressed', b.dataset.l === level ? 'true' : 'false');
+}
+
+async function load(date) {
+  const url = date ? `briefs/${date}.json` : 'briefs/latest.json';
+  try {
+    const r = await fetch(url, { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+    over = {}; open = {};
+    render();
+  } catch (e) {
+    $('dateline').textContent = 'No rundown yet';
+    $('meta').textContent = '';
+    $('app').innerHTML = '<p class="note warn">Couldn\'t load the rundown. If you\'re offline, the last one you opened will show once you reconnect.</p>';
+  }
+}
+
+async function loadIndex() {
+  try {
+    const r = await fetch('briefs/index.json', { cache: 'no-store' });
+    if (!r.ok) return;
+    const list = await r.json();
+    $('arch').innerHTML = '<option value="">Latest</option>' + list.map(d => `<option value="${esc(d)}">${esc(shortDate(d))}</option>`).join('');
+  } catch (e) {}
+}
+
+// Read-aloud
+let speaking = false;
+function stopSpeak() {
+  speaking = false;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  $('listen').setAttribute('aria-pressed', 'false');
+  $('listen').querySelector('span').textContent = 'Listen';
+}
+function speak() {
+  if (!('speechSynthesis' in window)) { $('listen').querySelector('span').textContent = 'Not supported'; return; }
+  const parts = [`DaNewsRundown for ${longDate(data.date)}.`];
+  for (const s of SEC) {
+    if (hidden.has(s.id)) continue;
+    if (s.id === 'today') {
+      const ev = (data.today?.events || []);
+      if (ev.length) parts.push('Happening today. ' + ev.map(e => `${e.title}. ${e.detail || ''}`).join(' '));
+      if (data.today?.on_this_day) parts.push(`On this day in ${data.today.on_this_day.year}: ${data.today.on_this_day.text}`);
+    } else if (s.id === 'ahead') {
+      const a = data.ahead || [];
+      if (a.length) parts.push('Coming up. ' + a.map(x => `${x.when}: ${x.title}.`).join(' '));
+    } else {
+      const sec = (data.sections || []).find(x => x.id === s.id);
+      if (!sec) continue;
+      parts.push(sec.title + '.');
+      for (const st of sec.stories || []) {
+        const lv = over[s.id + ':' + st.id] || level;
+        parts.push(`${st.headline}. ${st[lv] || st.standard}`);
+      }
+    }
+  }
+  parts.push("That's the rundown. You're caught up.");
+  speaking = true;
+  $('listen').setAttribute('aria-pressed', 'true');
+  $('listen').querySelector('span').textContent = 'Stop';
+  try {
+    speechSynthesis.cancel();
+    parts.forEach((p, i) => {
+      const u = new SpeechSynthesisUtterance(p);
+      u.rate = 1.02;
+      if (i === parts.length - 1) u.onend = stopSpeak;
+      speechSynthesis.speak(u);
+    });
+  } catch (e) { stopSpeak(); }
+}
+
+document.addEventListener('click', e => {
+  const lb = e.target.closest('#levels button');
+  if (lb) { level = lb.dataset.l; over = {}; store.set('level', level); render(); return; }
+  const sb = e.target.closest('[data-simp]');
+  if (sb) {
+    const k = sb.dataset.simp;
+    over[k] = LV[(LV.indexOf(over[k] || level) + 1) % 3];
+    const el = $(k), sid = k.split(':')[0];
+    const st = (data.sections.find(x => x.id === sid).stories || []).find(x => sid + ':' + x.id === k);
+    el.outerHTML = storyHTML(sid, st);
+    $(k).querySelector('[data-simp]').focus();
+    return;
+  }
+  const tb = e.target.closest('[data-term]');
+  if (tb) {
+    const k = tb.dataset.term;
+    open[k] = !open[k];
+    const parts = k.split(':'), sid = parts[0], key = sid + ':' + parts[1];
+    const st = (data.sections.find(x => x.id === sid).stories || []).find(x => sid + ':' + x.id === key);
+    $(key).outerHTML = storyHTML(sid, st);
+    const nb = document.querySelector(`[data-term="${CSS.escape(k)}"]`);
+    if (nb) nb.focus();
+    return;
+  }
+  if (e.target.closest('#listen')) { speaking ? stopSpeak() : speak(); }
+});
+document.addEventListener('change', e => {
+  if (e.target.dataset.sec) {
+    const id = e.target.dataset.sec;
+    e.target.checked ? hidden.delete(id) : hidden.add(id);
+    store.set('hide', [...hidden]);
+    render();
+    const cb = $('sec-' + id); if (cb) cb.focus();
+  }
+  if (e.target.id === 'arch') { stopSpeak(); load(e.target.value); window.scrollTo(0, 0); }
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && data && !data.sample && !$('arch').value && data.date < localISO()) load();
+});
+
+render();
+load();
+loadIndex();
+try { if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {}
+}
+</script>
+</body>
+</html>

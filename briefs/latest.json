@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:14:00Z",
+  "sample": true,
+  "today": {
+    "events": [
+      { "time": "All day", "title": "Busiest holiday travel stretch begins", "detail": "Airports expect one of the heaviest Sundays of the year as winter break starts for most schools." },
+      { "time": "1:00 PM", "title": "NFL Week 16 Sunday slate", "detail": "Playoff spots are on the line in several divisions." },
+      { "time": "Tonight", "title": "Longest nights of the year", "detail": "The winter solstice arrives tomorrow; tonight is nearly as long." }
+    ],
+    "on_this_day": { "year": 1803, "text": "The U.S. formally took control of New Orleans in the Louisiana Purchase, roughly doubling the size of the country." }
+  },
+  "sections": [
+    {
+      "id": "us",
+      "title": "United States",
+      "stories": [
+        {
+          "id": "funding",
+          "headline": "Congress passes short-term bill to avoid a shutdown",
+          "standard": "Lawmakers approved a stopgap spending bill late Saturday that keeps federal agencies funded through mid-March. The vote came hours before the deadline after leaders dropped a disputed border provision.",
+          "plain": "The government was about to run out of money to operate. Congress agreed to keep paying for it until March, so they can keep arguing about the full-year budget.",
+          "eli5": "Imagine the grown-ups in charge forgot to agree on the allowance. They gave everyone a little allowance for now so nothing stops while they keep talking.",
+          "why": "Federal workers, parks and services keep running through the holidays.",
+          "terms": [ { "term": "Stopgap bill", "def": "A temporary law that keeps money flowing at current levels until a full budget is passed." } ],
+          "sources": [ { "name": "Sample source" } ]
+        },
+        {
+          "id": "fed",
+          "headline": "Mortgage rates dip to lowest level since spring",
+          "standard": "The average 30-year fixed rate fell for a third straight week, following the Federal Reserve's signal that it may hold rates steady into next year.",
+          "plain": "Borrowing money to buy a house got a little cheaper this week, partly because the central bank hinted it won't raise interest rates soon.",
+          "eli5": "When you borrow money for a house, you pay extra back. This week, the extra got a tiny bit smaller.",
+          "why": "Lower rates shrink monthly payments for new buyers and anyone refinancing.",
+          "terms": [ { "term": "Federal Reserve", "def": "The U.S. central bank. It sets a key interest rate that affects loans, savings and prices." } ],
+          "sources": [ { "name": "Sample source" } ]
+        },
+        {
+          "id": "storm",
+          "headline": "Winter storm snarls travel across the Midwest",
+          "standard": "Heavy snow and wind closed stretches of interstate in three states and led to hundreds of flight cancellations at Chicago's airports on Saturday.",
+          "plain": "A big snowstorm in the middle of the country shut some highways and canceled a lot of flights right as holiday travel starts.",
+          "eli5": "So much snow fell that cars and planes had to stop and wait until it was safe.",
+          "why": "Delays can ripple to West Coast flights through connecting hubs.",
+          "terms": [],
+          "sources": [ { "name": "Sample source" } ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "climate",
+          "headline": "Countries agree on new deal to cut methane leaks",
+          "standard": "More than 100 countries signed an agreement to cut methane leaks from oil and gas sites by 2030, with yearly progress reports to an international panel.",
+          "plain": "Many countries promised to stop a powerful warming gas from leaking out of oil and gas equipment, and to report how they're doing every year.",
+          "eli5": "Some machines leak an invisible gas that makes Earth hotter. Lots of countries promised to plug the leaks.",
+          "why": "Methane traps far more heat than carbon dioxide over the short term.",
+          "terms": [ { "term": "Methane", "def": "A gas released by oil and gas operations, farms and landfills. It warms the planet quickly." } ],
+          "sources": [ { "name": "Sample source" } ]
+        },
+        {
+          "id": "trade",
+          "headline": "Europe and Japan finalize trade pact on chips",
+          "standard": "The two economies agreed to share supply information and coordinate subsidies for computer-chip factories, aiming to avoid shortages like those seen in 2021.",
+          "plain": "Europe and Japan agreed to work together so they don't run short of the computer chips that go into cars, phones and appliances.",
+          "eli5": "Tiny chips are the brains inside phones and cars. Two big groups of countries promised to help each other always have enough.",
+          "why": "Chip shortages raised car and electronics prices worldwide a few years ago.",
+          "terms": [],
+          "sources": [ { "name": "Sample source" } ]
+        }
+      ]
+    },
+    {
+      "id": "california",
+      "title": "California",
+      "stories": [
+        {
+          "id": "snowpack",
+          "headline": "Early storms push Sierra snowpack above average",
+          "standard": "State surveyors measured snowpack at about 120% of normal for mid-December after back-to-back storms, an encouraging start to the water year.",
+          "plain": "There's more snow than usual in the mountains for this time of year. That snow melts in spring and fills the state's reservoirs.",
+          "eli5": "The mountains got a big snow blanket. In spring it melts into water we drink.",
+          "why": "Snowmelt supplies about a third of California's water.",
+          "terms": [ { "term": "Water year", "def": "California tracks rain and snow from October 1 to September 30 instead of the calendar year." } ],
+          "sources": [ { "name": "Sample source" } ]
+        }
+      ]
+    },
+    {
+      "id": "slo",
+      "title": "San Luis Obispo",
+      "stories": [
+        {
+          "id": "council",
+          "headline": "SLO council backs new downtown bike lanes",
+          "standard": "The City Council voted to move ahead with protected bike lanes on two downtown streets, with construction planned to start next summer.",
+          "plain": "The city decided to build bike lanes with barriers on two downtown streets. Work should start next summer.",
+          "eli5": "The town is making special safe paths just for bikes, with walls so cars can't drive in them.",
+          "why": "Some street parking on those blocks will change during construction.",
+          "terms": [],
+          "sources": [ { "name": "Sample source" } ]
+        }
+      ]
+    }
+  ],
+  "ahead": [
+    { "when": "Mon Dec 21", "title": "Winter solstice", "detail": "Shortest day of the year; days start getting longer." },
+    { "when": "Wed Dec 23", "title": "Weekly jobless claims report", "detail": "Released a day early because of the holiday." },
+    { "when": "Fri Dec 25", "title": "Christmas Day", "detail": "Federal holiday; markets, banks and post offices closed." }
+  ]
+}

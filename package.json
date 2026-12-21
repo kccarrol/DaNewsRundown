@@ -1,0 +1,7 @@
+{
+  "name": "danewsrundown",
+  "private": true,
+  "type": "module",
+  "scripts": { "save": "node scripts/save-brief.mjs" },
+  "engines": { "node": ">=20" }
+}
