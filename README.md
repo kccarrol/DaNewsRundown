@@ -4,7 +4,7 @@ A daily current-events briefing PWA. Every morning at about 4:45 AM Pacific, a s
 
 **Sections:** Today (scheduled events + on this day) → U.S. (5) → World (3) → California (3) → San Luis Obispo (2) → Coming up (next 7 days)
 
-**Each story:** Standard / Plain English / ELI5 wording, "why it matters", tap-to-define terms, and source links. Plus read-aloud, section toggles, and an archive of the last 60 days.
+**Each story:** Standard / Plain English / ELI5 wording, "why it matters", a More button (key details, background, what's next), tap-to-define terms, and source links. Plus read-aloud, section toggles, and an archive of the last 60 days.
 
 ## Setup
 

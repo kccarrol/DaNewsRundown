@@ -35,7 +35,8 @@ button:active,nav a:active{transform:scale(.97)}
 button,nav a{transition:background-color .15s,color .15s,border-color .15s,transform .1s}
 .wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-#app{zoom:var(--z,1)}
+/* no scroll anchoring: opening a panel must not move the button just tapped */
+#app{zoom:var(--z,1);overflow-anchor:none}
 </style>
 </head>
 <body>
@@ -116,6 +117,17 @@ section{padding:26px 0 8px}
 .def{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--acc);background:var(--soft);font-size:16px}
 .ft{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px}
 .simp{border:1px solid var(--acc-edge);color:var(--acc);background:var(--acc-tint);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:700;font-size:15px}
+.simp.mb{display:inline-flex;align-items:center;gap:8px}
+.simp.mb::after{content:'+';font-size:18px;line-height:1}
+.simp.mb[aria-expanded=true]::after{content:'\2212'}
+.simp.mb[aria-expanded=true]{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.more{flex:1 0 100%;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:16px}
+.more h4{margin:16px 0 4px;font-size:13px;line-height:1.3;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
+.more h4:first-child{margin-top:0}
+.more p{margin:0}
+.more ul{margin:0;padding-left:20px}
+.more li+li{margin-top:6px}
+.more li::marker{color:var(--acc)}
 .src{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
 .src a{text-underline-offset:3px;display:inline-flex;align-items:center;min-height:40px;color:var(--ink2)}
 .src a::after{content:'\2197';font-size:12px;margin-left:3px;color:var(--mute)}
@@ -141,7 +153,7 @@ footer input{width:22px;height:22px;accent-color:var(--acc)}
 select{width:100%;max-width:340px;min-height:46px;border:1px solid var(--line2);border-radius:10px;background:var(--bg);padding:0 10px;font-size:16px}
 @media (hover:hover){
   .seg button:not([aria-pressed=true]):hover,nav a:not([aria-current=true]):hover{color:var(--ink);background:var(--chip)}
-  .lis:not([aria-pressed=true]):hover,.simp:hover,.done .acts button:hover{background:var(--acc-tint);border-color:var(--acc);color:var(--acc-hi)}
+  .lis:not([aria-pressed=true]):hover,.simp:not([aria-expanded=true]):hover,.done .acts button:hover{background:var(--acc-tint);border-color:var(--acc);color:var(--acc-hi)}
   .terms button:not([aria-expanded=true]):hover{border-color:var(--acc-edge)}
   .src a:hover{color:var(--acc-hi)}
 }
@@ -208,6 +220,15 @@ function words() {
   return Math.max(1, Math.round(n / 220));
 }
 
+// Longer write-up behind the "More" button; older rundowns don't have one
+function moreHTML(m) {
+  if (!m) return '';
+  const points = (m.points || []).map(p => `<li>${esc(p)}</li>`).join('');
+  return (points ? `<h4>Key details</h4><ul>${points}</ul>` : '') +
+    (m.background ? `<h4>Background</h4><p>${esc(m.background)}</p>` : '') +
+    (m.next ? `<h4>What's next</h4><p>${esc(m.next)}</p>` : '');
+}
+
 function storyHTML(sid, st) {
   const key = sid + ':' + st.id;
   const lv = over[key] || level;
@@ -217,6 +238,7 @@ function storyHTML(sid, st) {
     return `<button aria-label="Define ${esc(t.term)}" data-term="${esc(k)}" aria-expanded="${open[k] ? 'true' : 'false'}">${esc(t.term)}</button>`;
   }).join('');
   const defs = (st.terms || []).map((t, i) => open[key + ':' + i] ? `<p class="def"><b>${esc(t.term)}:</b> ${esc(t.def)}</p>` : '').join('');
+  const more = moreHTML(st.more), mk = key + ':more', mo = !!open[mk];
   const src = (st.sources || []).map(s => {
     const u = safeUrl(s.url);
     return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : `<span>${esc(s.name)}</span>`;
@@ -228,7 +250,9 @@ function storyHTML(sid, st) {
     ${st.why ? `<p class="why"><b>Why it matters:</b> ${esc(st.why)}</p>` : ''}
     ${terms ? `<div class="terms"><span class="tl">Define</span>${terms}</div>${defs}` : ''}
     <div class="ft">
+      ${more ? `<button class="simp mb" data-more="${esc(mk)}" aria-expanded="${mo}" aria-label="${mo ? 'Less' : 'More'} about: ${esc(st.headline)}">${mo ? 'Less' : 'More'}</button>` : ''}
       <button class="simp" data-simp="${esc(key)}">${next === 'standard' ? 'Back to standard' : 'Simpler: ' + LN[next]}</button>
+      ${more && mo ? `<div class="more">${more}</div>` : ''}
       ${src ? `<div class="src"><span>Sources:</span>${src}</div>` : ''}
     </div>
   </article>`;
@@ -398,15 +422,15 @@ document.addEventListener('click', e => {
     $(k).querySelector('[data-simp]').focus();
     return;
   }
-  const tb = e.target.closest('[data-term]');
+  const tb = e.target.closest('[data-term],[data-more]');
   if (tb) {
-    const k = tb.dataset.term;
+    const k = tb.dataset.term || tb.dataset.more;
     open[k] = !open[k];
     const parts = k.split(':'), sid = parts[0], key = sid + ':' + parts[1];
     const st = (data.sections.find(x => x.id === sid).stories || []).find(x => sid + ':' + x.id === key);
     $(key).outerHTML = storyHTML(sid, st);
-    const nb = document.querySelector(`[data-term="${CSS.escape(k)}"]`);
-    if (nb) nb.focus();
+    const nb = document.querySelector(`[data-term="${CSS.escape(k)}"],[data-more="${CSS.escape(k)}"]`);
+    if (nb) nb.focus({ preventScroll: true });
     return;
   }
   if (e.target.closest('#listen')) { speaking ? stopSpeak() : speak(); return; }

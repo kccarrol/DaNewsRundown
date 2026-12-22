@@ -16,6 +16,16 @@ const str = (v, max = 600) => (typeof v === 'string' ? v : v == null ? '' : Stri
 const okUrl = u => /^https?:\/\//i.test(String(u || '')) ? String(u) : undefined;
 const TITLES = { us: 'United States', world: 'World', california: 'California', slo: 'San Luis Obispo' };
 
+// Longer write-up behind the app's "More" button. Undefined when there's nothing to show.
+function cleanMore(m) {
+  const out = {
+    points: (Array.isArray(m?.points) ? m.points : []).slice(0, 5).map(p => str(p, 400)).filter(Boolean),
+    background: str(m?.background, 1000),
+    next: str(m?.next, 600)
+  };
+  return out.points.length || out.background || out.next ? out : undefined;
+}
+
 export function clean(raw, date) {
   const out = { date, generated_at: new Date().toISOString(), today: { events: [] }, sections: [], ahead: [] };
   const t = raw.today || {};
@@ -39,6 +49,7 @@ export function clean(raw, date) {
         plain: str(st.plain) || standard,
         eli5: str(st.eli5) || str(st.plain) || standard,
         why: str(st.why, 200),
+        more: cleanMore(st.more),
         terms: (st.terms || []).slice(0, 3).map(x => ({ term: str(x.term, 60), def: str(x.def, 300) })).filter(x => x.term && x.def),
         sources: (st.sources || []).slice(0, 3).map(x => ({ name: str(x.name, 60) || 'Source', url: okUrl(x.url) })).filter(x => x.url)
       };
@@ -79,6 +90,8 @@ async function main() {
 
   console.log(`Saved rundown for ${date}: ` + brief.sections.map(s => `${s.id}=${s.stories.length}`).join(' ') +
     `, today=${brief.today.events.length}, ahead=${brief.ahead.length}`);
+  const noMore = brief.sections.flatMap(s => s.stories.filter(st => !st.more).map(st => st.id));
+  if (noMore.length) console.warn('Warning: no "more" details, so no More button, for: ' + noMore.join(', '));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
