@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T16:07:31.828Z",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T12:47:02.947Z",
   "today": {
     "events": [
       {
+        "time": "5:30 AM PT",
+        "title": "November PCE inflation and Q3 GDP",
+        "detail": "The government releases the Fed's preferred inflation gauge, personal income and spending, and its final estimate of summer economic growth."
+      },
+      {
         "time": "7:00 AM PT",
-        "title": "December consumer confidence report",
-        "detail": "The Conference Board releases its monthly survey of how Americans feel about the economy; forecasters expect a slight dip from November."
+        "title": "Kaiser nurses' strike set to end",
+        "detail": "The 48-hour strike by about 25,000 California Kaiser Permanente nurses over AI protections is scheduled to end."
       },
       {
-        "time": "All day",
-        "title": "Kaiser nurses' strike, day two",
-        "detail": "About 25,000 Kaiser Permanente nurses in California stay on strike until 7 a.m. Wednesday over protections from AI use."
-      },
-      {
-        "time": "Until 9:00 AM PT",
-        "title": "Winter storm warning on the Grapevine",
-        "detail": "Forecasters warned of snow and strong winds on Interstate 5 near the Grapevine, with possible delays and closures."
+        "time": "1:00 PM PT",
+        "title": "Trump signs farm bill",
+        "detail": "President Trump is scheduled to sign the first five-year farm bill since 2018 at an event at Mar-a-Lago."
       }
     ],
     "on_this_day": {
-      "year": "2010",
-      "text": "President Obama signed the repeal of \"Don't Ask, Don't Tell,\" allowing gay and lesbian Americans to serve openly in the military."
+      "year": "1913",
+      "text": "President Woodrow Wilson signed the Federal Reserve Act, creating the Federal Reserve, the nation's central bank."
     }
   },
   "sections": [
@@ -30,172 +30,162 @@
       "title": "United States",
       "stories": [
         {
-          "id": "chip-export-bill",
-          "headline": "House passes AI chip export limits 331-0, sending bill to Trump",
-          "standard": "The House voted 331-0 Monday to pass a package restricting exports of advanced AI chips to China and other countries of concern, a day after the Senate passed it unanimously. The White House has not said whether President Trump will sign it. China warned of countermeasures.",
-          "plain": "Congress passed a bill that limits selling powerful computer chips used for AI to China. Every House member who voted said yes. Now President Trump decides whether it becomes law.",
-          "eli5": "Some computer chips are super powerful brains for smart machines. Congress made a rule about not sharing them with some countries, like keeping your best toy away from a rival team.",
-          "why": "Could affect chip company stocks, retirement accounts, and trade relations with China.",
+          "id": "farm-bill-signing",
+          "headline": "Trump to sign first five-year farm bill since 2018",
+          "standard": "President Trump is scheduled to sign a nearly $1.4 trillion farm bill Wednesday at Mar-a-Lago, Reuters reported. It sets farm and nutrition policy through fiscal 2031, reauthorizes SNAP food aid, and allows year-round nationwide sales of E15 gasoline. It passed the House 376-43 and the Senate 88-9.",
+          "plain": "Trump is signing a big law about farms and food aid. It sets rules for farmers and the SNAP food program for the next five years and passed Congress with wide support.",
+          "eli5": "Every few years, the country writes a big rulebook for farmers and for helping families buy groceries. Today the president signs the new one, like a coach signing off on the season plan.",
+          "why": "Affects SNAP food benefits, crop prices, and which gasoline blends you can buy year-round.",
           "more": {
             "points": [
-              "The package includes the AI OVERWATCH Act and the Chip Security Act, which would require location-tracking technology in AI chips to deter diversion to blacklisted countries.",
-              "One report says the top civil fine for a violation would rise from $300,000 to $1.2 million.",
-              "The EU objected, and Dutch chip equipment maker ASML warned about effects on its China service business. Chip stocks fell Tuesday."
+              "The bill strengthens protections against steep drops in crop prices, raises federal farm loan limits and expands trade promotion money, Reuters reported.",
+              "It pushes back to October 2029 a requirement that states share SNAP benefit costs.",
+              "A White House official called the signing a \"Made in America Grown in America\" event with farmers attending."
             ],
-            "background": "Congress moved on the bill after hearings about chipmaker Nvidia's sales. Lawmakers in both parties have worried that advanced American chips could help China's military and AI programs. Trump previously told ABC News the White House was \"studying\" the controls.",
-            "next": "The president generally has 10 days, not counting Sundays, after receiving the bill to sign or veto it. Because this Congress ends Jan. 3, not signing it could kill it."
+            "background": "Farm bills usually pass about every five years. The last full one became law in 2018, and Congress had relied on three years of short-term extensions since it expired.",
+            "next": "Once signed, the law runs through fiscal year 2031."
           },
           "terms": [
             {
-              "term": "Export controls",
-              "def": "Government rules that limit which products can be sold to other countries."
+              "term": "SNAP",
+              "def": "The federal food aid program, once called food stamps, that helps low-income families buy groceries."
+            },
+            {
+              "term": "E15",
+              "def": "Gasoline mixed with 15% ethanol, a fuel made mostly from corn."
             }
           ],
           "sources": [
             {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+              "name": "U.S. News (Reuters)",
+              "url": "https://www.usnews.com/news/politics/articles/2026-12-23/trump-to-sign-first-farm-bill-since-2018-at-mar-a-lago"
             },
+            {
+              "name": "Investing.com (Reuters)",
+              "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098"
+            }
+          ]
+        },
+        {
+          "id": "somali-refugees-deadline",
+          "headline": "U.S. orders about 4,400 Somali refugees to leave by Feb. 15",
+          "standard": "The Department of Homeland Security said Somali refugees without green cards must leave the U.S. by Feb. 15 or face deportation, following a State Department determination by Secretary Marco Rubio. Reports say about 4,440 people are affected. Those leaving voluntarily are offered $3,000 and a free flight. A lawsuit challenges the order.",
+          "plain": "The government told about 4,400 Somali refugees who don't have green cards to leave by mid-February or be deported. It's offering money and a flight to those who go. Some refugees are suing.",
+          "eli5": "Some families came to America from Somalia to be safe. Now the government says many must leave by February and will pay for their plane tickets. Some families are asking a judge for help.",
+          "why": "Tests the limits of refugee protections and could affect Somali communities across the U.S.",
+          "more": {
+            "points": [
+              "The State Department said the refugees \"present serious adverse foreign policy consequences for the United States.\"",
+              "Officials cited terrorism concerns and welfare use but gave no specific evidence linking the refugees to armed groups.",
+              "Plaintiffs represented by Democracy Forward argue the directive violates due process and equal protection."
+            ],
+            "background": "DHS Secretary Markwayne Mullin announced the deadline Dec. 22. Refugees are people allowed into the U.S. because of danger at home; a green card gives permanent residency.",
+            "next": "DHS has not said whether deportations would go directly to Somalia or through other countries. The lawsuit is pending."
+          },
+          "terms": [
+            {
+              "term": "Green card",
+              "def": "A document that lets a non-citizen live and work in the U.S. permanently."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/us/articles/us-says-somali-refugees-must-045418758.html"
+            }
+          ]
+        },
+        {
+          "id": "chip-bill-trade-war",
+          "headline": "Trump warns chip export bill could spark 'large-scale trade war'",
+          "standard": "President Trump told The Wall Street Journal that a bill limiting AI chip exports to China would \"likely cause a large-scale trade war, and worse.\" Asked if he would sign it, he said \"We'll see.\" Congress passed it without a single no vote.",
+          "plain": "Trump said a bill to stop selling top computer chips to China could start a big trade fight. He hasn't said whether he'll sign it, even though every lawmaker who voted supported it.",
+          "eli5": "Congress made a rule about not sharing the best computer chips with China. The president worries China might get mad and stop sharing things too, like two kids trading toys.",
+          "why": "A trade war could raise prices on electronics and hit retirement accounts tied to tech stocks.",
+          "more": {
+            "points": [
+              "Trump said the U.S. should shield only Nvidia's Blackwell and future top chips: \"Sell them everything else. Be strong, but respectful of China.\"",
+              "He noted tech stocks slumped Tuesday after the bill passed.",
+              "Reuters reported China is considering rare earth export restrictions, including an outright ban, in retaliation for new U.S. chip curbs."
+            ],
+            "background": "The Senate passed the package by unanimous consent Dec. 20 and the House approved it 331-0 on Dec. 21. It would keep advanced AI chips such as Nvidia's Blackwell out of China and bar sales of chipmaking equipment there.",
+            "next": "Trump says he is studying the bill closely. If he takes no action and Congress adjourns, the bill could die without his signature."
+          },
+          "terms": [
+            {
+              "term": "Rare earths",
+              "def": "A group of metals needed to make magnets, electronics and batteries."
+            }
+          ],
+          "sources": [
             {
               "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+              "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
             },
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html"
             }
           ]
         },
         {
-          "id": "buffalo-shooter-convicted",
-          "headline": "Buffalo supermarket shooter convicted on all federal charges",
-          "standard": "A federal jury in Buffalo on Monday found Payton Gendron guilty on all 27 counts, including 14 hate crime charges, for the 2022 Tops supermarket shooting that killed 10 Black people. Prosecutors are seeking the death penalty. He is already serving life without parole on state charges.",
-          "plain": "The man who killed 10 Black shoppers at a Buffalo grocery store in 2022 was found guilty of federal hate crimes. The same jury will decide whether he gets the death penalty.",
-          "eli5": "A man hurt many people because of their skin color. A group of grown-ups called a jury listened carefully and decided he broke the law, like referees deciding a serious foul.",
-          "why": "Tests how the federal government uses the death penalty in hate crime cases.",
+          "id": "death-bets-act",
+          "headline": "Congress bans prediction-market bets on war, terrorism and deaths",
+          "standard": "The House passed the Death Bets Act by voice vote Monday after unanimous Senate approval, sending it to President Trump. It would bar federally regulated prediction markets like Kalshi and Polymarket from offering contracts on war, terrorism, assassinations, U.S. military operations, or outcomes that hinge on someone's death. Sports contracts are not affected.",
+          "plain": "Congress passed a law to stop betting websites from letting people bet on wars, attacks or someone dying. Sports bets are still allowed. Now the president needs to sign it.",
+          "eli5": "Some websites let people guess what will happen and win money. Congress said nobody should make money guessing about wars or people dying.",
+          "why": "Limits a fast-growing form of online betting that many Americans now use.",
           "more": {
             "points": [
-              "The jury deliberated for a little over an hour before reaching its verdict.",
-              "Gendron's lawyers say his youth and mental health should spare him a death sentence."
+              "The push followed the case of soldier Gannon Van Dyke, convicted of wire fraud after making more than $400,000 betting on Polymarket on the ouster of Venezuela's Nicolás Maduro.",
+              "Kalshi already bans bets on war, death and kidnapping; critics say current CFTC rules already cover such trades.",
+              "The law would not reach offshore prediction markets."
             ],
-            "background": "In May 2022, a gunman attacked the Tops Friendly Market in a mostly Black Buffalo neighborhood. Gendron pleaded guilty to state charges, including domestic terrorism, in 2023 and received a mandatory life sentence without parole. Federal prosecutors brought separate hate crime charges.",
-            "next": "Court reconvenes Jan. 11 for the penalty phase, when the same jury will decide whether he should be sentenced to death."
+            "background": "Prediction markets let people buy contracts that pay out based on real-world events. They are regulated by the Commodity Futures Trading Commission and have grown quickly, drawing pushback from states and lawmakers.",
+            "next": "The bill awaits President Trump's signature."
           },
           "terms": [
             {
-              "term": "Penalty phase",
-              "def": "The part of a trial, after a guilty verdict, when the jury decides the punishment."
+              "term": "Prediction market",
+              "def": "A website where people bet money on whether future events will happen."
             }
           ],
           "sources": [
             {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/"
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
             },
             {
-              "name": "WGRZ",
-              "url": "https://www.wgrz.com/article/news/crime/payton-gendron-found-guilty-on-all-federal-counts-in-buffalo-mass-shooting-case/71-3f4259e5-df67-4649-84ee-057a0a88a37e"
-            },
-            {
-              "name": "Washington Post",
-              "url": "https://www.washingtonpost.com/politics/2026/12/21/buffalo-shooter-convicted-federal-hate-crimes-prosecutors-seek-death-penalty/"
+              "name": "TechSpot",
+              "url": "https://www.techspot.com/news/115065-congress-passes-bill-banning-prediction-market-bets-war.html"
             }
           ]
         },
         {
-          "id": "red-cross-hq-sale",
-          "headline": "Administration agrees to sell Red Cross headquarters to Trump library",
-          "standard": "The General Services Administration agreed to sell the city block holding the American Red Cross headquarters in Washington to the Trump Presidential Library Foundation for $25 million, The Washington Post reported. The Red Cross said it was blindsided. Democrats say federal law requires the building to stay the Red Cross headquarters.",
-          "plain": "The government agreed to sell the Red Cross's historic Washington headquarters to President Trump's library group for $25 million. The Red Cross says it didn't know, and Democrats are trying to stop it.",
-          "eli5": "The Red Cross helps people after disasters. The government wants to sell the Red Cross's big home to a group building a museum for the president, and the Red Cross was surprised.",
-          "why": "Raises questions about how public property is sold and who decides.",
+          "id": "consumer-confidence-drop",
+          "headline": "Consumer confidence drops sharply in December",
+          "standard": "The Conference Board's consumer confidence index fell 10.2 points to 92.2 in December, below forecasts near 102. Its economist cited stock market losses, higher interest rates signaled by the Fed, persistent inflation and a weaker job market. Plans to buy cars and homes declined.",
+          "plain": "Americans felt a lot worse about the economy this month, a big survey found. People pointed to falling stocks, higher interest rates, rising prices and worries about jobs.",
+          "eli5": "Grown-ups were asked how they feel about money. More said they're worried, like feeling nervous before a test, so many are waiting to buy big things like cars.",
+          "why": "Gloomier shoppers can slow spending, which affects jobs and the wider economy.",
           "more": {
             "points": [
-              "The Post reported the price is less than a quarter of the property's assessed value; one Democratic lawmaker put that value at more than $111 million.",
-              "The GSA cites a law letting it sell federal property \"notwithstanding any other law\" and says the Red Cross can stay after the sale.",
-              "The Red Cross CEO called the potential sale \"terribly disappointing.\""
+              "The index measuring how people see current conditions fell 11.4 points; the one tracking expectations fell 9.2 points to 73.8.",
+              "Falling gas prices partly offset the gloom, economist Fergus McCormick said.",
+              "A separate University of Michigan survey found sentiment improved in December."
             ],
-            "background": "The white marble building near the White House is the Red Cross's historic national headquarters. The library foundation is led by Eric Trump. President Trump has suggested the property could expand the West Wing or become a library museum.",
-            "next": "The deal is expected to close in 90 days. Congressional Democrats say they will try to block it."
-          },
-          "terms": [
-            {
-              "term": "GSA",
-              "def": "The General Services Administration, the agency that manages federal buildings and property."
-            }
-          ],
-          "sources": [
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099"
-            },
-            {
-              "name": "The Hill",
-              "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/"
-            }
-          ]
-        },
-        {
-          "id": "peltola-lawsuit-dismissed",
-          "headline": "Appeals court tosses Trump administration suit over Peltola's Alaska win",
-          "standard": "A federal appeals court on Monday dismissed the Justice Department's lawsuit seeking to block certification of Democrat Mary Peltola's win in Alaska's U.S. Senate race, after the government said the case was moot. Republican Sen. Dan Sullivan, who lost, has said he accepts the results.",
-          "plain": "A court ended the Trump administration's lawsuit that tried to stop Mary Peltola's Senate win in Alaska from being made official. The senator she beat has accepted the result.",
-          "eli5": "After a vote, someone asked a court to pause the winner. The court said there's nothing left to argue about, like ending a game after everyone agrees on the score.",
-          "why": "Settles who represents Alaska in the Senate and the chamber's party balance.",
-          "more": {
-            "points": [
-              "The case centered on a second candidate on the ballot also named Dan Sullivan; the Justice Department argued voters may have been confused.",
-              "Alaska's Department of Public Safety closed its criminal case, saying it found no evidence of violations of state criminal law.",
-              "The court denied a government request to wipe out the lower court's earlier ruling."
-            ],
-            "background": "The Justice Department filed the suit before the Nov. 3 election, arguing Peltola's win should not be certified until it could investigate possible voter confusion. A separate Justice Department investigation is still ongoing.",
-            "next": "The Justice Department's separate investigation remains open; no next court date was reported."
-          },
-          "terms": [
-            {
-              "term": "Moot",
-              "def": "No longer a live dispute, so a court has nothing left to decide."
-            }
-          ],
-          "sources": [
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/politics/2026-election/appeals-court-dismisses-trump-administration-lawsuit-block-peltola-win-rcna615914"
-            },
-            {
-              "name": "The Hill",
-              "url": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/"
-            }
-          ]
-        },
-        {
-          "id": "winter-storm-travel",
-          "headline": "Winter storm leaves 200,000 without power as it heads east",
-          "standard": "A storm that dumped heavy snow on the Pacific Northwest cut power to more than 500,000 customers at its peak, mostly in Washington, Oregon and northwest California; about 200,000 were still out early Tuesday. Hundreds of flights were canceled. Forecasters expect the worst East Coast impacts on Christmas Eve.",
-          "plain": "A big snowstorm knocked out power for hundreds of thousands of homes in the Northwest and canceled many flights. It's moving east and could disrupt Christmas travel.",
-          "eli5": "A giant snowstorm is rolling across the country like a snowball, turning off lights in the Northwest and making airplanes wait on the ground.",
-          "why": "Could delay or cancel holiday flights and drives across much of the country.",
-          "more": {
-            "points": [
-              "Snow stranded travelers at Seattle's airport, and stuck cars and closed roads snarled Puget Sound traffic.",
-              "Forecasters predict heavy snow, thunderstorms and flooding across the northern and central U.S. as the system moves east."
-            ],
-            "background": "The storm arrived during one of the busiest travel weeks of the year, hitting the Pacific Northwest first before spreading east. Outage numbers fell from more than 500,000 at the peak to about 350,000 Monday afternoon.",
-            "next": "Forecasters say Thursday, Christmas Eve, will likely be the most disruptive day on the East Coast, with effects lasting until Christmas Day."
+            "background": "The drop erased most of the gain recorded after November's elections. The survey period included the Federal Reserve's Dec. 9 interest rate increase, and responses were counted through Dec. 16.",
+            "next": "Inflation, income and spending data come out Wednesday morning, the last major reports before the Fed's Jan. 26-27 meeting."
           },
           "terms": [],
           "sources": [
             {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932"
+              "name": "Quartz",
+              "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
             },
             {
-              "name": "ABC News",
-              "url": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
-            },
-            {
-              "name": "AP via Apple Valley News Now",
-              "url": "https://www.applevalleynewsnow.com/news/heavy-pacific-northwest-snow-snarls-christmas-travel-and-knocks-out-power-for-hundreds-of-thousands/article_59bba571-675c-57ae-97a2-87884575de51.html"
+              "name": "Advisor Perspectives",
+              "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
             }
           ]
         }
@@ -206,101 +196,99 @@
       "title": "World",
       "stories": [
         {
-          "id": "iraq-drone-strike",
-          "headline": "Iran blames U.S. for drone strike in Iraq that killed four",
-          "standard": "A drone strike Monday on a car in southern Iraq's Dhi Qar province killed a commander of the Iran-backed Kataib Hezbollah militia and three Iranian advisers, Iraqi officials told AP. Iran blamed the United States, which has not claimed the strike. Iraq's prime minister called it a violation of Iraqi sovereignty.",
-          "plain": "A drone attack in Iraq killed a militia leader and three Iranians. Iran says the U.S. did it; the U.S. hasn't said. Iraq's leader condemned the attack.",
-          "eli5": "A flying robot plane hit a car in Iraq. Iran is pointing at America, but America hasn't said anything yet. It's like a fight where no one admits throwing the ball.",
-          "why": "Raises the risk of wider conflict involving U.S. troops in the Middle East.",
+          "id": "russia-strikes-before-truce",
+          "headline": "Russian strikes kill at least 14 in Ukraine before Christmas truce",
+          "standard": "Russia launched a heavy overnight missile and drone attack on Kyiv and other Ukrainian cities hours before a planned Christmas ceasefire, killing at least 14 people, Reuters reported. Kyiv's mayor said at least two died in the capital, where a residential building collapsed. President Zelenskyy condemned the attack.",
+          "plain": "Russia fired many missiles and drones at Ukraine just before a planned holiday ceasefire. At least 14 people were killed, including two in Kyiv.",
+          "eli5": "Two countries at war agreed to stop fighting for the holidays. But right before the break, Russia launched a big attack, like a last shove before a timeout.",
+          "why": "Shows how fragile peace efforts are in a war the U.S. helps fund.",
           "more": {
             "points": [
-              "The car was on the highway linking Basra and Baghdad, AP reported.",
-              "Reports differ on details: some name the commander differently, and some say two Iranians, not three, were killed.",
-              "Iran's Revolutionary Guard separately said it targeted a U.S. Patriot missile defense system at a base in Kuwait."
+              "Kyiv's mayor said a fire broke out in a nine-story building and a five-story residential building collapsed.",
+              "Tolls vary by outlet: RFE/RL counted at least nine dead nationwide.",
+              "Zelenskyy said Russia was \"displaying its utterly senseless evil\" ahead of the truce."
             ],
-            "background": "Kataib Hezbollah is an Iraqi militia backed by Iran. On Dec. 15, Iraqi Prime Minister Ali al-Zaidi ordered three militia brigades linked to the group to disband and hand over their weapons.",
-            "next": "Watch for any U.S. statement on the strike and for responses from Iran or Iraqi militias."
+            "background": "Ukraine and Russia have agreed to three scheduled ceasefires over the Christmas and New Year's holidays. Separately, the IMF approved $1.6 billion for Ukraine this week.",
+            "next": "Watch whether the Christmas ceasefire holds once it begins."
           },
-          "terms": [
-            {
-              "term": "Revolutionary Guard",
-              "def": "A powerful branch of Iran's military that answers to the country's supreme leader."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
-              "name": "Scripps News (AP)",
-              "url": "https://www.scrippsnews.com/us-news/iran-war/iran-blames-us-for-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+              "name": "U.S. News (Reuters)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire"
             },
             {
-              "name": "The New Arab",
-              "url": "https://www.newarab.com/news/kataib-hezbollah-commander-3-iranians-killed-strike-iraq"
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
+            },
+            {
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/russia-ballistic-missile-attack-ukraine-christmas-ceasefire/33926273.html"
             }
           ]
         },
         {
-          "id": "un-caretaker-chief",
-          "headline": "Security Council picks Catherine Pollard as temporary UN chief",
-          "standard": "The UN Security Council unanimously recommended Catherine Pollard, a Guyanese UN official, as caretaker secretary-general for Jan. 1 to Feb. 28, 2027, after 11 failed votes on a permanent successor to António Guterres. If the General Assembly approves, she would be the first woman to lead the UN.",
-          "plain": "World leaders at the UN couldn't agree on a new boss, so they picked Catherine Pollard to fill in for two months. She'd be the first woman to run the UN.",
-          "eli5": "The UN is like a big club for countries, and its leader is leaving. They can't agree on a new one, so a helper will be the substitute teacher for two months.",
-          "why": "The UN's leader shapes responses to wars, disasters and humanitarian aid worldwide.",
+          "id": "trump-eisenkot-iran",
+          "headline": "After meeting Israel's new leader, Trump says no immediate Iran plan",
+          "standard": "President Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday, their first in-person meeting, and said there is \"no immediate plan\" for more military action against Iran. Former Prime Minister Benjamin Netanyahu had urged new strikes. Trump also said a Saudi-Israel deal was close.",
+          "plain": "Trump met Israel's new prime minister and said the U.S. isn't planning new attacks on Iran right now. He also said Israel and Saudi Arabia may soon make a deal.",
+          "eli5": "Two leaders who are friends met to talk. One said they aren't planning to fight Iran right now, like agreeing not to start a playground scuffle today.",
+          "why": "Signals for now a lower chance of a new U.S. military clash with Iran.",
           "more": {
             "points": [
-              "Under the resolution, Pollard cannot be considered for the permanent job.",
-              "She has worked at the UN since 1989 and now oversees management strategy, policy and compliance.",
-              "The resolution does not spell out what she would do as caretaker."
+              "\"There's no immediate plan. We're not looking for anything immediate,\" Trump said, adding \"Iran is doing very poorly.\"",
+              "Asked about Iranian strikes on Kuwait, Trump said \"Iran better behave themselves,\" The Washington Post reported.",
+              "Trump said Israel should decide how to approach disarming Hamas."
             ],
-            "background": "António Guterres's term as secretary-general is ending. The Security Council began voting on candidates in July but has failed 11 times to agree on a successor.",
-            "next": "The General Assembly must approve her appointment. The council will keep holding straw polls on a permanent pick during her term."
+            "background": "Eisenkot ousted Netanyahu in a parliamentary vote Dec. 10. Iran's top security official has vowed \"painful revenge\" after recent attacks in Iraq and Tehran killed several Iranians.",
+            "next": "No date has been announced for further U.S.-Israel talks."
           },
-          "terms": [
-            {
-              "term": "Straw poll",
-              "def": "An informal test vote to see which candidates have support."
-            }
-          ],
+          "terms": [],
           "sources": [
-            {
-              "name": "UN News",
-              "url": "https://news.un.org/en/story/2026/12/1169042"
-            },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+              "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
             }
           ]
         },
         {
-          "id": "israel-protests",
-          "headline": "Protests against Israel's new Eisenkot government turn violent",
-          "standard": "Thousands of protesters against Prime Minister Gadi Eisenkot's new government blocked a major Tel Aviv highway, set fires and clashed with police over the weekend in the largest demonstration since he took office. Police said 43 officers were hurt and 45 people arrested. Eisenkot condemned the violence.",
-          "plain": "Big protests against Israel's new prime minister turned rough in Tel Aviv, with fires, injured police and dozens of arrests. The prime minister said violence crosses a line.",
-          "eli5": "Many people in Israel are upset that their country got a new leader. Some protests got out of hand, like a game where players start shoving and the referees step in.",
-          "why": "Instability in a close U.S. ally can affect Middle East diplomacy and security.",
+          "id": "japan-hamaoka-reviews",
+          "headline": "Japan halts nuclear plant safety reviews over faked quake data",
+          "standard": "Japan's Nuclear Regulation Authority suspended safety reviews for restarting two reactors at Chubu Electric's Hamaoka plant after finding the company manipulated seismic data to understate earthquake risk. The regulator said extra inspections will take at least a year and it won't resume reviews meanwhile.",
+          "plain": "Japan stopped checking whether a nuclear plant can restart after learning its owner changed earthquake data to make the plant look safer. The extra checks will take at least a year.",
+          "eli5": "A power company fibbed about how strong earthquakes could shake its nuclear plant. Now the safety inspectors stopped everything to look closer, like a teacher rechecking a test.",
+          "why": "A reminder of nuclear safety oversight issues near Pacific earthquake faults, like California's.",
           "more": {
             "points": [
-              "Former Prime Minister Benjamin Netanyahu has called for the rallies and calls the new government illegitimate.",
-              "Some protesters targeted Arab citizens, with some shouting \"Death to Arabs,\" NPR reported.",
-              "Eisenkot said he supports the right to demonstrate but that violence should not be crossed."
+              "Investigators found the company fabricated and altered seismic records for Hamaoka units 3 and 4.",
+              "Earlier this month the regulator provisionally rated the misconduct at the highest level of its four-tier scale.",
+              "The regulator will ask Chubu Electric for a plan to prevent a repeat."
             ],
-            "background": "Eisenkot, a former military chief, ousted Netanyahu, Israel's longest-serving prime minister, in a parliamentary vote on Dec. 10. Arab-led parties backed him in that vote but are not part of his governing coalition.",
-            "next": "Netanyahu's supporters have signaled more demonstrations; no specific date was confirmed."
+            "background": "The probe began after a whistleblower said the utility had for years supplied fabricated data underestimating earthquake risk. Chubu Electric withdrew its review applications after an outside lawyers' report in September.",
+            "next": "Additional inspections are expected to take at least a year, leaving any restart timeline uncertain."
           },
           "terms": [
             {
-              "term": "Coalition",
-              "def": "A group of political parties that join together to govern."
+              "term": "Seismic",
+              "def": "Related to earthquakes and ground shaking."
             }
           ],
           "sources": [
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/asia-pacific/japan-freezes-nuclear-reactor-restart-reviews-over-seismic-data-manipulation/4167966"
             },
             {
-              "name": "PBS NewsHour",
-              "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+              "name": "Yahoo News (AP)",
+              "url": "https://www.yahoo.com/news/articles/watchdog-halts-japanese-nuclear-plants-114601958.html"
             }
           ]
         }
@@ -311,99 +299,101 @@
       "title": "California",
       "stories": [
         {
-          "id": "kaiser-nurses-strike",
-          "headline": "25,000 Kaiser nurses strike in California over AI concerns",
-          "standard": "About 25,000 Kaiser Permanente nurses and nurse practitioners at 22 facilities in Northern and Central California and Los Angeles began a 48-hour strike Monday. The California Nurses Association wants contract protections on artificial intelligence. Kaiser says AI does not replace nursing care and called the holiday-season strike irresponsible.",
-          "plain": "Thousands of Kaiser nurses across California walked off the job for two days. They want rules on how the hospitals use AI. Kaiser says AI won't replace nurses.",
-          "eli5": "Nurses are worried that computer helpers might make unsafe choices for patients. So they stopped working for two days, like a team sitting out to ask for fairer rules.",
-          "why": "Kaiser patients may see rescheduled appointments or replacement staff through Wednesday morning.",
+          "id": "cftc-sues-california",
+          "headline": "Federal regulator sues California over Kalshi betting crackdown",
+          "standard": "The Commodity Futures Trading Commission sued California on Tuesday, arguing federal law gives it exclusive authority over prediction markets like Kalshi. The suit responds to Attorney General Rob Bonta's case seeking to shut down Kalshi's sports contracts in the state. California is the 13th state the agency has sued.",
+          "plain": "A federal agency sued California, saying only Washington can regulate betting sites like Kalshi. California says Kalshi's sports bets are gambling and should follow state law.",
+          "eli5": "California and the national government are arguing over who gets to make the rules for a betting app, like two referees both wanting to blow the whistle.",
+          "why": "Decides whether Californians can keep using apps like Kalshi to bet on sports.",
           "more": {
             "points": [
-              "The union wants data safeguards, limits on nurses' liability when AI harms patients, and the right to opt out of AI they consider unsafe.",
-              "Kaiser says a full-time Northern California union nurse with five years of service earns about $220,000 a year before overtime.",
-              "Kaiser said the strike comes during peak respiratory virus season."
+              "Bonta's office says nearly $800 million is wagered on Kalshi every day and seeks $2,500 per violation.",
+              "The CFTC wants a court to declare California's law overridden for trades on federally regulated exchanges.",
+              "Federal appeals courts are split; the Supreme Court is considering whether to hear a related case."
             ],
-            "background": "In March 2026, about 2,400 Kaiser mental health workers struck over fears AI would replace therapists, and nurses held a one-day sympathy strike in support.",
-            "next": "The strike is set to end at 7 a.m. Wednesday, Dec. 23. No new bargaining date has been announced."
+            "background": "California sued Kalshi Dec. 2 in Sacramento Superior Court, and Kalshi moved the case to federal court Dec. 17. The state also sued DraftKings this week over daily fantasy sports.",
+            "next": "Both cases now head into federal court; no hearing date has been reported."
           },
           "terms": [
             {
-              "term": "Sympathy strike",
-              "def": "A walkout to support another group of workers who are on strike."
+              "term": "CFTC",
+              "def": "The Commodity Futures Trading Commission, the federal agency that oversees futures and prediction markets."
             }
           ],
           "sources": [
             {
-              "name": "ABC7 / AP",
-              "url": "https://abc7.com/post/ap-us-kaiser-nurses-strike/20186956/"
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting"
             },
             {
-              "name": "Patch",
-              "url": "https://patch.com/california/across-ca/thousands-kaiser-nurses-across-ca-begin-48-hour-strike-over-ai-concerns"
+              "name": "Covers",
+              "url": "https://www.covers.com/industry/cftc-sues-california-in-response-to-states-kalshi-lawsuit-dec-22-2026"
             }
           ]
         },
         {
-          "id": "california-sues-draftkings",
-          "headline": "California sues DraftKings, calling daily fantasy games illegal betting",
-          "standard": "Attorney General Rob Bonta sued DraftKings on Monday in Sacramento Superior Court, arguing its daily fantasy sports contests are illegal bookmaking under California law. The suit seeks to halt the games in the state, plus penalties and repayment of profits. DraftKings says its contests are legal games of skill and will fight the suit.",
-          "plain": "California's top lawyer sued DraftKings, saying its daily fantasy sports games are really illegal gambling. DraftKings says they're games of skill and plans to fight.",
-          "eli5": "DraftKings lets people pick sports players and win money. California says that's like betting, which isn't allowed there, so it asked a judge to make them stop.",
-          "why": "Californians who play daily fantasy sports could lose access if the state wins.",
+          "id": "nami-funding-cuts",
+          "headline": "Local mental health groups lose funding after Prop. 1 changes",
+          "standard": "Local chapters of the National Alliance on Mental Illness are losing county funding as counties shift money under Proposition 1, CalMatters reported. NAMI Orange County's budget fell from $15 million to $2 million, and San Diego's chapter cut staff from 163 to 87. The measure redirects 30% of a millionaire's-tax fund to housing.",
+          "plain": "Groups that help people with mental illness in California are losing money because a 2024 ballot measure moved some funds toward housing. Some chapters have cut most of their staff.",
+          "eli5": "California moved some money from helpers who support people with mental illness to building homes. Now some helper groups have less money, like a club losing part of its snack budget.",
+          "why": "Families seeking mental health support or classes could find fewer local programs.",
           "more": {
             "points": [
-              "The suit relies on a Penal Code section on bookmaking and the state's Unfair Competition Law.",
-              "The lawsuit came weeks after Bonta went after the prediction market company Kalshi."
+              "NAMI Monterey County kept adult programs but lost money for youth programs, including suicide prevention.",
+              "NAMI California's CEO said the group backed the measure after the Newsom administration said safeguards would protect affiliates.",
+              "A San Diego County spokesperson said counties had to adjust programs to comply, so some contracts ended."
             ],
-            "background": "In July 2025, Bonta issued a legal opinion saying daily fantasy sports are a game of chance and a form of betting under California law. This lawsuit builds on that opinion.",
-            "next": "DraftKings will respond in court; no hearing date has been reported."
+            "background": "Proposition 1, backed by Gov. Newsom, passed in 2024. It changed how counties spend money from a tax on millionaires that funds mental health services, sending 30% toward housing.",
+            "next": ""
           },
           "terms": [
             {
-              "term": "Daily fantasy sports",
-              "def": "Contests where players pick real athletes and win money based on how those athletes perform."
+              "term": "NAMI",
+              "def": "National Alliance on Mental Illness, a nonprofit that offers support groups and education."
             }
           ],
           "sources": [
             {
-              "name": "California Attorney General",
-              "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sues-draftkings-operating-illegal-sports-gambling"
+              "name": "CalMatters",
+              "url": "https://calmatters.org/health/mental-health/2026/12/nami-cuts-after-prop-1/"
             },
             {
-              "name": "ESPN",
-              "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests"
+              "name": "LAist",
+              "url": "https://laist.com/news/health/on-the-ground-mental-health-services-lose-funding-in-fallout-from-newsom-ballot-measure"
             }
           ]
         },
         {
-          "id": "usc-rankings-verdict",
-          "headline": "Jury orders USC to pay about $25 million over inflated rankings",
-          "standard": "A federal jury in Los Angeles found the University of Southern California liable Monday in a class action by former students of its Rossier School of Education, awarding about $25 million. Students said the school misreported data to boost its U.S. News ranking. USC says it expects the verdict won't stand.",
-          "plain": "A jury said USC tricked students by sending false numbers that made its education school look better in rankings. USC must pay about $25 million but plans to appeal.",
-          "eli5": "A school fibbed about its scores to look more impressive, like stretching the truth on a report card. A jury said the students it fooled should get money back.",
-          "why": "Could push colleges to report ranking data more carefully to prospective students.",
+          "id": "socal-cold-king-tides",
+          "headline": "Cold snap, wind and king tides grip Southern California",
+          "standard": "Freeze and cold weather advisories covered parts of Southern California Wednesday, with temperatures as low as 28 degrees in the Inland Empire. Forecasters warned of 7- to 8-foot waves on Los Angeles County beaches and king tides peaking near 8.5 feet through Friday, with coastal flooding possible.",
+          "plain": "Southern California is unusually cold this week, with frost inland and very high tides at the beach that could cause flooding. The chilly, windy weather lasts through Christmas.",
+          "eli5": "It's extra chilly in Southern California, cold enough for frost. The ocean is also coming up higher than usual, like a bathtub filled almost to the top.",
+          "why": "Protect plants, pets and pipes, and use caution at beaches and coastal roads.",
           "more": {
             "points": [
-              "Jurors awarded $20 million in punitive damages and about $4.6 million in compensatory damages to a class of more than 2,000 former students.",
-              "USC said the plaintiffs failed to show any harm to the quality or value of a Rossier degree."
+              "A freeze watch runs until 8 a.m. Thursday from Ventura to Santa Clarita.",
+              "Cold advisories also covered the Coachella Valley and San Diego County deserts, with lows of 31 to 35 degrees.",
+              "Earlier this week a winter storm warning brought snow concerns to the Grapevine on Interstate 5."
             ],
-            "background": "A 2022 outside investigation found that from at least 2013 to 2021, the school reported only its research-focused PhD program to U.S. News, leaving out its EdD. That made its doctoral programs look more selective and helped it reach a top-15 ranking.",
-            "next": "USC plans to appeal the verdict."
+            "background": "A cold storm system moved into California during Christmas week, bringing mountain snow, strong winds and below-normal temperatures across the southern half of the state.",
+            "next": "Forecasters expect wind, cold and coastal flood risk to last through Christmas."
           },
           "terms": [
             {
-              "term": "Punitive damages",
-              "def": "Money a court orders as punishment, beyond repaying actual losses."
+              "term": "King tides",
+              "def": "The highest tides of the year, caused by the alignment of the moon, sun and Earth."
             }
           ],
           "sources": [
             {
-              "name": "ABC News (AP)",
-              "url": "https://abcnews.com/US/wireStory/university-southern-california-found-liable-rankings-scandal-ordered-139105760"
+              "name": "ABC7 Los Angeles",
+              "url": "https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/"
             },
             {
-              "name": "CBS Los Angeles",
-              "url": "https://www.cbsnews.com/losangeles/news/usc-misled-students-on-education-school-rankings-jury-rules/"
+              "name": "KESQ",
+              "url": "https://kesq.com/weather/alerts-weather/2026/12/23/cold-weather-advisory-issued-december-23-at-400am-pst-until-december-23-at-900am-pst-by-nws-san-diego-ca/"
             }
           ]
         }
@@ -414,68 +404,57 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "gaea-powell-sentenced",
-          "headline": "Ex-Arroyo Grande mayoral candidate gets 364 days for election fraud",
-          "standard": "Gaea Powell, a former Arroyo Grande mayoral candidate, was sentenced Friday to 364 days in San Luis Obispo County Jail, probation and 75 days of community service. A jury convicted her in September of seven felonies and a misdemeanor tied to the 2022 and 2024 elections, including voter registration fraud.",
-          "plain": "A woman who ran for mayor of Arroyo Grande was sentenced to almost a year in jail. A jury found she lied about where she lived so she could vote and run.",
-          "eli5": "To vote or run for mayor in a town, you have to live there. A woman said she did when she didn't, like joining a team from a different school. Now she has jail time.",
-          "why": "Shows local election rules on residency are enforced in SLO County.",
+          "id": "slo-christmas-weather",
+          "headline": "High surf now, possible rain Christmas Day in SLO County",
+          "standard": "The National Weather Service issued a high surf advisory for the SLO County coast through Wednesday, with 12- to 16-foot breaking waves and dangerous rip currents, the Tribune reported. A coastal flood advisory runs through noon Saturday as king tides return, and rain could arrive early Christmas Day.",
+          "plain": "Big, dangerous waves are hitting SLO County beaches, and very high tides could flood low coastal spots. Rain may start early on Christmas morning.",
+          "eli5": "The ocean near SLO is making giant waves, taller than two grown-ups stacked up. Stay back from the water, and maybe have an umbrella ready for Christmas.",
+          "why": "Stay off rocks and jetties, and plan Christmas travel around possible rain.",
           "more": {
             "points": [
-              "Prosecutors said she registered to vote at an Arroyo Grande address where she did not live.",
-              "Judge Timothy Covello denied defense motions for a new trial and a delay, then sent her into custody immediately.",
-              "Powell has called the prosecution politically motivated, which District Attorney Dan Dow disputes."
+              "Forecasters say a bigger high surf and coastal flooding event is possible next weekend.",
+              "Beaches and inland areas will likely see rain over the holiday weekend, the Tribune reported."
             ],
-            "background": "Charges were filed in June 2025. While they were pending, Powell ran for San Luis Obispo County clerk-recorder, the office that runs the county's elections.",
-            "next": ""
+            "background": "A string of winter storms has brought high surf to the Central Coast this month, including a high surf warning on Monday with breaking waves forecast at 15 to 22 feet.",
+            "next": "Rain could begin in the early hours of Christmas Day, and the coastal flood advisory lasts through noon Saturday."
           },
           "terms": [
             {
-              "term": "Clerk-recorder",
-              "def": "The county official who runs elections and keeps official records."
+              "term": "Rip current",
+              "def": "A strong, narrow current that pulls water, and swimmers, away from shore."
             }
           ],
           "sources": [
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/news/local-news/gaea-powell-sentenced-to-364-days-in-jail-for-voter-fraud"
+              "name": "SLO Tribune via Yahoo",
+              "url": "https://www.yahoo.com/news/weather-news/articles/life-threatening-conditions-expected-slo-192535848.html"
             },
             {
-              "name": "SLO County District Attorney",
-              "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/former-arroyo-grande-mayoral-candidate-gaea-powell-sentenced-to-364-days-in-county-jail-for-election"
+              "name": "SLO Tribune via Yahoo",
+              "url": "https://www.yahoo.com/news/weather-news/articles/christmas-weekend-could-bring-rain-185134496.html"
             }
           ]
         },
         {
-          "id": "pismo-pier-sentencing",
-          "headline": "Man gets 3 years for role in fatal Pismo Beach Pier shooting",
-          "standard": "Daniel Jacob Santillana, 22, of Hanford was sentenced Monday to three years in state prison for aiding the 2023 shooting that killed Gustavo Aquino on the Pismo Beach Pier. Judge Rita Federman declined a five-year gang enhancement the jury found true. District Attorney Dan Dow said he was \"deeply disappointed.\"",
-          "plain": "A Hanford man got three years in prison for helping in a deadly 2023 shooting at the Pismo Beach Pier. Prosecutors wanted eight years and criticized the judge's decision.",
-          "eli5": "A man helped someone who hurt another person very badly at the pier. A judge decided his punishment, but the people who argued against him wanted it to be longer.",
-          "why": "Raises questions locally about sentencing in violent gang cases.",
+          "id": "colony-square-atascadero",
+          "headline": "Atascadero's Colony Square still largely vacant after 20 years",
+          "standard": "Parcels at Colony Square in downtown Atascadero remain undeveloped despite plans dating to 2005, the Tribune reported. City economic development manager Loreli Cappel said the barriers are \"not always related to city regulations, market demand or a lack of investment interest.\"",
+          "plain": "A prime downtown spot in Atascadero has sat mostly empty for about 20 years even though there were plans to build there. City leaders say the holdup isn't just rules or demand.",
+          "eli5": "In Atascadero, there's a big empty space downtown where people planned to build shops years ago. It's still mostly weeds, like a puzzle that never got finished.",
+          "why": "Empty downtown lots mean fewer shops, jobs and housing for North County residents.",
           "more": {
             "points": [
-              "Santillana did not fire the shot, but prosecutors said the gun was believed to be in his possession earlier that day.",
-              "Prosecutors and the Probation Department urged eight years; the judge cited his young age and childhood trauma.",
-              "He was on probation for a firearm conviction at the time, prosecutors said."
+              "The city has repeatedly signaled interest in the Hilf Company developing the site, without success, Cappel said.",
+              "The Hilf Company did not respond to the Tribune's requests for comment."
             ],
-            "background": "Aquino was shot on Feb. 18, 2023, on the pier promenade and died the next morning. A jury convicted Santillana in November of assault with a semiautomatic firearm.",
-            "next": "A restitution hearing is set for Feb. 23, 2027."
+            "background": "Plans for Colony Square date back to 2005. As of Dec. 9, four of the property's lots remained undeveloped, the Tribune reported.",
+            "next": ""
           },
-          "terms": [
-            {
-              "term": "Enhancement",
-              "def": "Extra prison time added to a sentence because of special circumstances, such as gang ties."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/pismo-beach/man-sentenced-to-3-years-in-prison-for-role-in-deadly-pismo-beach-pier-shooting"
-            },
-            {
-              "name": "SLO County District Attorney",
-              "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+              "name": "SLO Tribune via Yahoo",
+              "url": "https://www.yahoo.com/news/articles/colony-square-stalled-atascadero-20-130000090.html"
             }
           ]
         }
@@ -484,16 +463,6 @@
   ],
   "ahead": [
     {
-      "when": "Wed Dec 23",
-      "title": "Kaiser nurses' strike ends",
-      "detail": "The 48-hour strike by about 25,000 California Kaiser nurses is scheduled to end at 7 a.m."
-    },
-    {
-      "when": "Wed Dec 23",
-      "title": "Third-quarter GDP and inflation data",
-      "detail": "At 5:30 a.m. PT the government releases its final estimate of summer economic growth, plus personal income, spending and durable goods data."
-    },
-    {
       "when": "Thu Dec 24",
       "title": "Christmas Eve storm peaks in the East",
       "detail": "Forecasters expect the cross-country storm's most disruptive East Coast weather on Christmas Eve."
@@ -501,7 +470,12 @@
     {
       "when": "Fri Dec 25",
       "title": "Christmas Day",
-      "detail": "Federal holiday; most government offices, banks and many stores are closed."
+      "detail": "Federal holiday; most government offices, banks and many stores are closed. Rain is possible in SLO County."
+    },
+    {
+      "when": "Sat Dec 26",
+      "title": "SLO County coastal flood advisory ends",
+      "detail": "The king tide coastal flood advisory for the SLO County coast runs through noon."
     },
     {
       "when": "Mon Dec 28",
