@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:47:02.947Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:47:49.217Z",
   "today": {
     "events": [
       {
-        "time": "5:30 AM PT",
-        "title": "November PCE inflation and Q3 GDP",
-        "detail": "The government releases the Fed's preferred inflation gauge, personal income and spending, and its final estimate of summer economic growth."
+        "time": "All day",
+        "title": "Christmas Eve storm hits the East Coast",
+        "detail": "Heavy rain, strong winds and flood risk are expected from the Northeast down the coast; New Jersey is under a state of emergency."
       },
       {
-        "time": "7:00 AM PT",
-        "title": "Kaiser nurses' strike set to end",
-        "detail": "The 48-hour strike by about 25,000 California Kaiser Permanente nurses over AI protections is scheduled to end."
+        "time": "10:00 AM PT",
+        "title": "Stock markets close early",
+        "detail": "U.S. stock markets close early for Christmas Eve and stay closed Friday."
       },
       {
-        "time": "1:00 PM PT",
-        "title": "Trump signs farm bill",
-        "detail": "President Trump is scheduled to sign the first five-year farm bill since 2018 at an event at Mar-a-Lago."
+        "time": "All day",
+        "title": "Ukraine-Russia Christmas truce",
+        "detail": "A U.S.-brokered 48-hour ceasefire that began late Wednesday runs through the end of Friday."
       }
     ],
     "on_this_day": {
-      "year": "1913",
-      "text": "President Woodrow Wilson signed the Federal Reserve Act, creating the Federal Reserve, the nation's central bank."
+      "year": "1814",
+      "text": "U.S. and British negotiators signed the Treaty of Ghent in Belgium, ending the War of 1812."
     }
   },
   "sections": [
@@ -30,57 +30,84 @@
       "title": "United States",
       "stories": [
         {
-          "id": "farm-bill-signing",
-          "headline": "Trump to sign first five-year farm bill since 2018",
-          "standard": "President Trump is scheduled to sign a nearly $1.4 trillion farm bill Wednesday at Mar-a-Lago, Reuters reported. It sets farm and nutrition policy through fiscal 2031, reauthorizes SNAP food aid, and allows year-round nationwide sales of E15 gasoline. It passed the House 376-43 and the Senate 88-9.",
-          "plain": "Trump is signing a big law about farms and food aid. It sets rules for farmers and the SNAP food program for the next five years and passed Congress with wide support.",
-          "eli5": "Every few years, the country writes a big rulebook for farmers and for helping families buy groceries. Today the president signs the new one, like a coach signing off on the season plan.",
-          "why": "Affects SNAP food benefits, crop prices, and which gasoline blends you can buy year-round.",
+          "id": "christmas-eve-storm-east",
+          "headline": "Christmas Eve storm snarls flights, prompts New Jersey emergency",
+          "standard": "A powerful winter storm reached the East Coast on Christmas Eve after crossing the country. FlightAware counted about 10,200 U.S. flight delays and 1,096 cancellations by late Wednesday. New Jersey Gov. Mikie Sherrill declared a statewide emergency, and forecasters expect 2 to 4 inches of rain and gusts up to 50 mph near the coast.",
+          "plain": "A big storm reached the East Coast on Christmas Eve, delaying thousands of flights. New Jersey declared an emergency, and heavy rain and strong winds are expected.",
+          "eli5": "A giant storm traveled all the way across the country and reached the East Coast for Christmas Eve. Lots of airplanes have to wait, like cars stuck at a long red light.",
+          "why": "Holiday flights and drives in the East may be delayed; check your airline before leaving.",
           "more": {
             "points": [
-              "The bill strengthens protections against steep drops in crop prices, raises federal farm loan limits and expands trade promotion money, Reuters reported.",
-              "It pushes back to October 2029 a requirement that states share SNAP benefit costs.",
-              "A White House official called the signing a \"Made in America Grown in America\" event with farmers attending."
+              "American, Delta, JetBlue, Southwest and United are waiving change fees, ABC News reported.",
+              "New Jersey's order does not ban travel, and NJ Transit planned a normal schedule Thursday.",
+              "Forecasters said New York could see its wettest Christmas Eve on record."
             ],
-            "background": "Farm bills usually pass about every five years. The last full one became law in 2018, and Congress had relied on three years of short-term extensions since it expired.",
-            "next": "Once signed, the law runs through fiscal year 2031."
+            "background": "The storm first hit the Pacific Northwest over the weekend, knocking out power to hundreds of thousands, then brought heavy snow to the Midwest before moving east during the busiest travel week of the year.",
+            "next": "Sherrill's emergency order lasts through Thursday; she urged residents to travel on Christmas Day instead if possible."
           },
-          "terms": [
-            {
-              "term": "SNAP",
-              "def": "The federal food aid program, once called food stamps, that helps low-income families buy groceries."
-            },
-            {
-              "term": "E15",
-              "def": "Gasoline mixed with 15% ethanol, a fuel made mostly from corn."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
-              "name": "U.S. News (Reuters)",
-              "url": "https://www.usnews.com/news/politics/articles/2026-12-23/trump-to-sign-first-farm-bill-since-2018-at-mar-a-lago"
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
             },
             {
-              "name": "Investing.com (Reuters)",
-              "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126"
+            },
+            {
+              "name": "ABC7 New York",
+              "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751"
             }
           ]
         },
         {
-          "id": "somali-refugees-deadline",
-          "headline": "U.S. orders about 4,400 Somali refugees to leave by Feb. 15",
-          "standard": "The Department of Homeland Security said Somali refugees without green cards must leave the U.S. by Feb. 15 or face deportation, following a State Department determination by Secretary Marco Rubio. Reports say about 4,440 people are affected. Those leaving voluntarily are offered $3,000 and a free flight. A lawsuit challenges the order.",
-          "plain": "The government told about 4,400 Somali refugees who don't have green cards to leave by mid-February or be deported. It's offering money and a flight to those who go. Some refugees are suing.",
-          "eli5": "Some families came to America from Somalia to be safe. Now the government says many must leave by February and will pay for their plane tickets. Some families are asking a judge for help.",
-          "why": "Tests the limits of refugee protections and could affect Somali communities across the U.S.",
+          "id": "china-trade-truce-extended",
+          "headline": "U.S. and China extend trade truce six more months",
+          "standard": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday the U.S.-China trade truce, set to expire Jan. 10, will be extended through July 10. It is the second extension this year. China had not confirmed the extension, and officials did not say whether Beijing made new concessions.",
+          "plain": "The U.S. and China agreed to keep a pause on their trade fight for six more months, so tariffs won't jump in January. China hasn't confirmed it yet.",
+          "eli5": "The U.S. and China had agreed to stop arguing about trade for a while. Now they've made the break longer, like extending recess so nobody starts fighting again.",
+          "why": "Helps keep prices on imported goods from China from rising sharply early next year.",
           "more": {
             "points": [
-              "The State Department said the refugees \"present serious adverse foreign policy consequences for the United States.\"",
-              "Officials cited terrorism concerns and welfare use but gave no specific evidence linking the refugees to armed groups.",
-              "Plaintiffs represented by Democracy Forward argue the directive violates due process and equal protection."
+              "The truce, known as the Busan Agreement, eased tensions in October 2025 after tariffs had reached 145%.",
+              "The extension came as President Trump weighs whether to sign a bill limiting AI chip and chipmaking equipment sales to China."
             ],
-            "background": "DHS Secretary Markwayne Mullin announced the deadline Dec. 22. Refugees are people allowed into the U.S. because of danger at home; a green card gives permanent residency.",
-            "next": "DHS has not said whether deportations would go directly to Somalia or through other countries. The lawsuit is pending."
+            "background": "The U.S. and China raised tariffs on each other sharply in 2025 before agreeing to a truce. The deal has been extended before to avoid a return to the higher tariffs.",
+            "next": "The truce now runs to July 10, 2027. Watch for China's official response and Trump's decision on the chip bill."
+          },
+          "terms": [
+            {
+              "term": "Tariff",
+              "def": "A tax on imported goods, usually paid by the importing business and often passed on to shoppers."
+            }
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+            }
+          ]
+        },
+        {
+          "id": "somali-deportations-blocked",
+          "headline": "Judge temporarily blocks plan to deport about 4,400 Somali refugees",
+          "standard": "U.S. District Judge Myong Joun in Boston on Wednesday temporarily blocked the Trump administration's plan to deport more than 4,400 Somali refugees who arrived since 2021 and lack green cards. The order lasts until Jan. 8 while the court weighs a lawsuit by advocacy groups.",
+          "plain": "A judge paused the government's plan to deport thousands of Somali refugees until early January while the court looks at a lawsuit against it.",
+          "eli5": "The government wanted many families from Somalia to leave. A judge said \"wait\" for a couple of weeks so the court can decide if that's fair, like a referee pausing the game.",
+          "why": "Thousands of refugee families stay protected from removal at least into January.",
+          "more": {
+            "points": [
+              "Groups including African Communities Together sued, represented by Democracy Forward and the International Refugee Assistance Project, calling the directive \"brazen, cruel, and patently unlawful.\"",
+              "ICE had said removal operations for Somali nationals with refugee status were beginning.",
+              "Homeland Security had set a Feb. 15 deadline to leave voluntarily with a $3,000 payment."
+            ],
+            "background": "The policy followed a determination by Secretary of State Marco Rubio that the refugees' presence carries serious foreign policy consequences for the U.S. Officials cited terrorism and welfare concerns without giving specific evidence.",
+            "next": "The pause lasts until Jan. 8, 2027, while the judge considers the challenge."
           },
           "terms": [
             {
@@ -90,102 +117,68 @@
           ],
           "sources": [
             {
-              "name": "Yahoo News",
-              "url": "https://www.yahoo.com/news/us/articles/us-says-somali-refugees-must-045418758.html"
-            }
-          ]
-        },
-        {
-          "id": "chip-bill-trade-war",
-          "headline": "Trump warns chip export bill could spark 'large-scale trade war'",
-          "standard": "President Trump told The Wall Street Journal that a bill limiting AI chip exports to China would \"likely cause a large-scale trade war, and worse.\" Asked if he would sign it, he said \"We'll see.\" Congress passed it without a single no vote.",
-          "plain": "Trump said a bill to stop selling top computer chips to China could start a big trade fight. He hasn't said whether he'll sign it, even though every lawmaker who voted supported it.",
-          "eli5": "Congress made a rule about not sharing the best computer chips with China. The president worries China might get mad and stop sharing things too, like two kids trading toys.",
-          "why": "A trade war could raise prices on electronics and hit retirement accounts tied to tech stocks.",
-          "more": {
-            "points": [
-              "Trump said the U.S. should shield only Nvidia's Blackwell and future top chips: \"Sell them everything else. Be strong, but respectful of China.\"",
-              "He noted tech stocks slumped Tuesday after the bill passed.",
-              "Reuters reported China is considering rare earth export restrictions, including an outright ban, in retaliation for new U.S. chip curbs."
-            ],
-            "background": "The Senate passed the package by unanimous consent Dec. 20 and the House approved it 331-0 on Dec. 21. It would keep advanced AI chips such as Nvidia's Blackwell out of China and bar sales of chipmaking equipment there.",
-            "next": "Trump says he is studying the bill closely. If he takes no action and Congress adjourns, the bill could die without his signature."
-          },
-          "terms": [
-            {
-              "term": "Rare earths",
-              "def": "A group of metals needed to make magnets, electronics and batteries."
-            }
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+              "name": "U.S. News (Reuters)",
+              "url": "https://www.usnews.com/news/politics/articles/2026-12-23/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html"
+              "name": "Spokesman-Review",
+              "url": "https://www.spokesman.com/stories/2026/dec/23/judge-blocks-trump-administrations-push-to-deport-/"
             }
           ]
         },
         {
-          "id": "death-bets-act",
-          "headline": "Congress bans prediction-market bets on war, terrorism and deaths",
-          "standard": "The House passed the Death Bets Act by voice vote Monday after unanimous Senate approval, sending it to President Trump. It would bar federally regulated prediction markets like Kalshi and Polymarket from offering contracts on war, terrorism, assassinations, U.S. military operations, or outcomes that hinge on someone's death. Sports contracts are not affected.",
-          "plain": "Congress passed a law to stop betting websites from letting people bet on wars, attacks or someone dying. Sports bets are still allowed. Now the president needs to sign it.",
-          "eli5": "Some websites let people guess what will happen and win money. Congress said nobody should make money guessing about wars or people dying.",
-          "why": "Limits a fast-growing form of online betting that many Americans now use.",
+          "id": "trump-cuba-options",
+          "headline": "Trump weighs military options on Cuba as advisers urge caution, WSJ reports",
+          "standard": "President Trump is weighing military options against Cuba, from targeting officials to striking military assets, The Wall Street Journal reported, citing officials. No decision has been made. Secretary of State Marco Rubio and other advisers reportedly voiced reservations. Trump told Politico there was \"no immediate situation\" requiring military action.",
+          "plain": "A newspaper reported that Trump is thinking about military action against Cuba, but hasn't decided. Some of his own advisers are reportedly worried about it.",
+          "eli5": "The president is thinking about whether to use the army against Cuba, a nearby island country. His helpers are saying \"be careful,\" and he hasn't made up his mind.",
+          "why": "Any U.S. military action against Cuba could affect American troops, migration and the region.",
           "more": {
             "points": [
-              "The push followed the case of soldier Gannon Van Dyke, convicted of wire fraud after making more than $400,000 betting on Polymarket on the ouster of Venezuela's Nicolás Maduro.",
-              "Kalshi already bans bets on war, death and kidnapping; critics say current CFTC rules already cover such trades.",
-              "The law would not reach offshore prediction markets."
+              "Rubio reportedly questioned using force without a clear goal and exit plan.",
+              "Republican Sen. Jerry Moran said there is no sign Cuba poses an imminent threat and that Congress should authorize any military action.",
+              "Trump acknowledged the island offers little economic payoff, saying \"Cuba doesn't have oil.\""
             ],
-            "background": "Prediction markets let people buy contracts that pay out based on real-world events. They are regulated by the Commodity Futures Trading Commission and have grown quickly, drawing pushback from states and lawmakers.",
-            "next": "The bill awaits President Trump's signature."
-          },
-          "terms": [
-            {
-              "term": "Prediction market",
-              "def": "A website where people bet money on whether future events will happen."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
-            },
-            {
-              "name": "TechSpot",
-              "url": "https://www.techspot.com/news/115065-congress-passes-bill-banning-prediction-market-bets-war.html"
-            }
-          ]
-        },
-        {
-          "id": "consumer-confidence-drop",
-          "headline": "Consumer confidence drops sharply in December",
-          "standard": "The Conference Board's consumer confidence index fell 10.2 points to 92.2 in December, below forecasts near 102. Its economist cited stock market losses, higher interest rates signaled by the Fed, persistent inflation and a weaker job market. Plans to buy cars and homes declined.",
-          "plain": "Americans felt a lot worse about the economy this month, a big survey found. People pointed to falling stocks, higher interest rates, rising prices and worries about jobs.",
-          "eli5": "Grown-ups were asked how they feel about money. More said they're worried, like feeling nervous before a test, so many are waiting to buy big things like cars.",
-          "why": "Gloomier shoppers can slow spending, which affects jobs and the wider economy.",
-          "more": {
-            "points": [
-              "The index measuring how people see current conditions fell 11.4 points; the one tracking expectations fell 9.2 points to 73.8.",
-              "Falling gas prices partly offset the gloom, economist Fergus McCormick said.",
-              "A separate University of Michigan survey found sentiment improved in December."
-            ],
-            "background": "The drop erased most of the gain recorded after November's elections. The survey period included the Federal Reserve's Dec. 9 interest rate increase, and responses were counted through Dec. 16.",
-            "next": "Inflation, income and spending data come out Wednesday morning, the last major reports before the Fed's Jan. 26-27 meeting."
+            "background": "The reported discussions are at an early stage and rely on anonymous officials; the details have not been independently confirmed.",
+            "next": ""
           },
           "terms": [],
           "sources": [
             {
-              "name": "Quartz",
-              "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+              "name": "Yahoo News (WSJ report)",
+              "url": "https://sg.news.yahoo.com/trump-mulls-military-action-cuba-045055621.html"
             },
             {
-              "name": "Advisor Perspectives",
-              "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+              "name": "To Vima (WSJ)",
+              "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution"
+            }
+          ]
+        },
+        {
+          "id": "ice-officer-fired-maine",
+          "headline": "ICE fires officer who fatally shot man at Maine traffic stop",
+          "standard": "Homeland Security fired ICE officer David Brouillette, who fatally shot Johan Sebastián Durán Guerrero during a July traffic stop in Biddeford, Maine. DHS told NBC News the firing was for misusing a government database, not the shooting. Maine's attorney general is investigating whether the shooting broke state law.",
+          "plain": "An immigration officer who shot and killed a man in Maine this summer was fired. The government says it was for misusing a database, not for the shooting itself.",
+          "eli5": "An officer shot a man during a car stop. Now he lost his job, but his bosses say it's because he broke a different rule about using computer records.",
+          "why": "Raises questions about how immigration officers are vetted and held accountable.",
+          "more": {
+            "points": [
+              "DHS has said the vehicle tried to flee and the officer fired \"fearing for public safety.\"",
+              "The victim's lawyer says he was shot four times in the face and neck and was not the target of ICE's operation that day.",
+              "An outside background check was finished at the time of the shooting but had not been reviewed by ICE supervisors."
+            ],
+            "background": "The shooting happened July 13, 2026. The New York Times reported the officer was near the end of a one-year probationary period.",
+            "next": "The Maine Attorney General's investigation into the shooting is ongoing."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136"
+            },
+            {
+              "name": "WMTW",
+              "url": "https://www.wmtw.com/article/homeland-security-fires-agent-who-shot-and-killed-biddeford-man/74776348"
             }
           ]
         }
@@ -196,99 +189,95 @@
       "title": "World",
       "stories": [
         {
-          "id": "russia-strikes-before-truce",
-          "headline": "Russian strikes kill at least 14 in Ukraine before Christmas truce",
-          "standard": "Russia launched a heavy overnight missile and drone attack on Kyiv and other Ukrainian cities hours before a planned Christmas ceasefire, killing at least 14 people, Reuters reported. Kyiv's mayor said at least two died in the capital, where a residential building collapsed. President Zelenskyy condemned the attack.",
-          "plain": "Russia fired many missiles and drones at Ukraine just before a planned holiday ceasefire. At least 14 people were killed, including two in Kyiv.",
-          "eli5": "Two countries at war agreed to stop fighting for the holidays. But right before the break, Russia launched a big attack, like a last shove before a timeout.",
-          "why": "Shows how fragile peace efforts are in a war the U.S. helps fund.",
+          "id": "christmas-ceasefire-begins",
+          "headline": "Ukraine-Russia Christmas ceasefire begins after deadly strikes",
+          "standard": "A U.S.-brokered 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday and runs through Friday. It began hours after Russian missile and drone attacks killed at least 20 people across Ukraine. It is the first of three holiday pauses.",
+          "plain": "Russia and Ukraine started a two-day Christmas ceasefire, right after Russian attacks killed at least 20 people. Two more short pauses are planned for the holidays.",
+          "eli5": "Two countries fighting a war agreed to stop for Christmas, like a timeout in a game. But just before the timeout, there was a lot of fighting.",
+          "why": "Tests whether U.S.-led diplomacy can lead toward a longer peace in a war the U.S. helps fund.",
           "more": {
             "points": [
-              "Kyiv's mayor said a fire broke out in a nine-story building and a five-story residential building collapsed.",
-              "Tolls vary by outlet: RFE/RL counted at least nine dead nationwide.",
-              "Zelenskyy said Russia was \"displaying its utterly senseless evil\" ahead of the truce."
+              "Ukraine said Russia fired dozens of missiles and more than 240 drones in the barrage before the truce.",
+              "Ukraine said it would \"respond in kind\" to violations; the Kremlin said Russia would observe the truce as long as Ukraine did.",
+              "U.S.-led talks have not produced progress toward a permanent end to the war, Al Jazeera reported."
             ],
-            "background": "Ukraine and Russia have agreed to three scheduled ceasefires over the Christmas and New Year's holidays. Separately, the IMF approved $1.6 billion for Ukraine this week.",
-            "next": "Watch whether the Christmas ceasefire holds once it begins."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "U.S. News (Reuters)",
-              "url": "https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
-            },
-            {
-              "name": "RFE/RL",
-              "url": "https://www.rferl.org/a/russia-ballistic-missile-attack-ukraine-christmas-ceasefire/33926273.html"
-            }
-          ]
-        },
-        {
-          "id": "trump-eisenkot-iran",
-          "headline": "After meeting Israel's new leader, Trump says no immediate Iran plan",
-          "standard": "President Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday, their first in-person meeting, and said there is \"no immediate plan\" for more military action against Iran. Former Prime Minister Benjamin Netanyahu had urged new strikes. Trump also said a Saudi-Israel deal was close.",
-          "plain": "Trump met Israel's new prime minister and said the U.S. isn't planning new attacks on Iran right now. He also said Israel and Saudi Arabia may soon make a deal.",
-          "eli5": "Two leaders who are friends met to talk. One said they aren't planning to fight Iran right now, like agreeing not to start a playground scuffle today.",
-          "why": "Signals for now a lower chance of a new U.S. military clash with Iran.",
-          "more": {
-            "points": [
-              "\"There's no immediate plan. We're not looking for anything immediate,\" Trump said, adding \"Iran is doing very poorly.\"",
-              "Asked about Iranian strikes on Kuwait, Trump said \"Iran better behave themselves,\" The Washington Post reported.",
-              "Trump said Israel should decide how to approach disarming Hamas."
-            ],
-            "background": "Eisenkot ousted Netanyahu in a parliamentary vote Dec. 10. Iran's top security official has vowed \"painful revenge\" after recent attacks in Iraq and Tehran killed several Iranians.",
-            "next": "No date has been announced for further U.S.-Israel talks."
+            "background": "Russia and Ukraine agreed to three U.S.-brokered holiday pauses. An Al Jazeera analysis noted that history suggests such truces rarely hold.",
+            "next": "More 48-hour pauses are planned around New Year's (Dec. 30–Jan. 1) and Orthodox Christmas in early January."
           },
           "terms": [],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
             },
             {
-              "name": "ABC News",
-              "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
             },
             {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"
             }
           ]
         },
         {
-          "id": "japan-hamaoka-reviews",
-          "headline": "Japan halts nuclear plant safety reviews over faked quake data",
-          "standard": "Japan's Nuclear Regulation Authority suspended safety reviews for restarting two reactors at Chubu Electric's Hamaoka plant after finding the company manipulated seismic data to understate earthquake risk. The regulator said extra inspections will take at least a year and it won't resume reviews meanwhile.",
-          "plain": "Japan stopped checking whether a nuclear plant can restart after learning its owner changed earthquake data to make the plant look safer. The extra checks will take at least a year.",
-          "eli5": "A power company fibbed about how strong earthquakes could shake its nuclear plant. Now the safety inspectors stopped everything to look closer, like a teacher rechecking a test.",
-          "why": "A reminder of nuclear safety oversight issues near Pacific earthquake faults, like California's.",
+          "id": "pakistan-funeral-bombing",
+          "headline": "Suicide bomber kills at least 18 at funeral in northwest Pakistan",
+          "standard": "A suicide bomber struck mourners at a funeral in the Khyber district of Pakistan's Khyber Pakhtunkhwa province on Thursday, killing at least 18 people, according to updated reports; one outlet put the toll at 27. The Pakistani Taliban denied involvement, and no group immediately claimed responsibility.",
+          "plain": "A bomber attacked a funeral in northwest Pakistan, killing at least 18 people. No group has said it did it, and the Pakistani Taliban denied any role.",
+          "eli5": "People gathered to say goodbye to someone who died, and a man set off a bomb there. Many people were killed, and police are trying to find out who sent him.",
+          "why": "Rising militant violence in Pakistan can affect security across South Asia.",
           "more": {
             "points": [
-              "Investigators found the company fabricated and altered seismic records for Hamaoka units 3 and 4.",
-              "Earlier this month the regulator provisionally rated the misconduct at the highest level of its four-tier scale.",
-              "The regulator will ask Chubu Electric for a plan to prevent a repeat."
+              "A police official said the funeral was for a member of a local peace committee that negotiates with militants; gunmen killed him and his police guard Wednesday night.",
+              "Interior Minister Mohsin Naqvi condemned the attack.",
+              "Earlier reports put the death toll at 14; numbers have risen through the day."
             ],
-            "background": "The probe began after a whistleblower said the utility had for years supplied fabricated data underestimating earthquake risk. Chubu Electric withdrew its review applications after an outside lawyers' report in September.",
-            "next": "Additional inspections are expected to take at least a year, leaving any restart timeline uncertain."
+            "background": "Pakistan accuses Afghanistan of sheltering the Pakistani Taliban, which has waged attacks in the northwest. A 2011 funeral bombing in the same region killed at least 37 people.",
+            "next": "Watch for a claim of responsibility and an updated death toll."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "France 24 (AFP)",
+              "url": "https://www.france24.com/en/live-news/20261224-suicide-bomber-kills-at-least-14-in-northwest-pakistan-govt"
+            },
+            {
+              "name": "Kuwait Times",
+              "url": "https://kuwaittimes.com/article/56117/world/suicide-bomber-kills-at-least-18-at-funeral-in-northwest-pakistan/"
+            }
+          ]
+        },
+        {
+          "id": "qatar-lng-carrier-iran",
+          "headline": "Qatar blames Iran after third gas tanker hit this month",
+          "standard": "Qatar's Foreign Ministry blamed Iran for a strike on the liquefied natural gas carrier Al Shamal in the Gulf on Tuesday, the third Qatari LNG tanker hit this month. Operator Nakilat said no crew were hurt. Iran has not acknowledged firing on the vessels.",
+          "plain": "Qatar says Iran attacked one of its ships carrying natural gas, the third such attack this month. Nobody on board was hurt, and Iran hasn't commented.",
+          "eli5": "Qatar sends big ships full of gas around the world. One got hit, and Qatar says Iran did it. It's like someone throwing rocks at a delivery truck.",
+          "why": "Attacks on Gulf gas shipping can push up global energy prices.",
+          "more": {
+            "points": [
+              "Doha called the attack a serious threat to shipping and energy supplies and said it reserves the right to take further measures.",
+              "Qatar also blamed Iran for a Dec. 7 strike on the tanker Umm Slal; another tanker, Al Kharsaah, was struck about a week later.",
+              "Qatar has kept diplomatic channels open with Tehran throughout the conflict."
+            ],
+            "background": "Most of Qatar's liquefied natural gas exports pass through the Strait of Hormuz, a narrow waterway next to Iran, and supply markets in Asia and Europe.",
+            "next": ""
           },
           "terms": [
             {
-              "term": "Seismic",
-              "def": "Related to earthquakes and ground shaking."
+              "term": "LNG",
+              "def": "Liquefied natural gas: natural gas cooled into a liquid so it can be shipped by sea."
             }
           ],
           "sources": [
             {
               "name": "Anadolu Agency",
-              "url": "https://aa.com.tr/en/asia-pacific/japan-freezes-nuclear-reactor-restart-reviews-over-seismic-data-manipulation/4167966"
+              "url": "https://aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
             },
             {
-              "name": "Yahoo News (AP)",
-              "url": "https://www.yahoo.com/news/articles/watchdog-halts-japanese-nuclear-plants-114601958.html"
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/"
             }
           ]
         }
@@ -299,101 +288,100 @@
       "title": "California",
       "stories": [
         {
-          "id": "cftc-sues-california",
-          "headline": "Federal regulator sues California over Kalshi betting crackdown",
-          "standard": "The Commodity Futures Trading Commission sued California on Tuesday, arguing federal law gives it exclusive authority over prediction markets like Kalshi. The suit responds to Attorney General Rob Bonta's case seeking to shut down Kalshi's sports contracts in the state. California is the 13th state the agency has sued.",
-          "plain": "A federal agency sued California, saying only Washington can regulate betting sites like Kalshi. California says Kalshi's sports bets are gambling and should follow state law.",
-          "eli5": "California and the national government are arguing over who gets to make the rules for a betting app, like two referees both wanting to blow the whistle.",
-          "why": "Decides whether Californians can keep using apps like Kalshi to bet on sports.",
+          "id": "state-ai-oversight",
+          "headline": "Lawmakers to probe state agencies over unreported high-risk AI",
+          "standard": "California Assembly leaders plan oversight hearings after state agencies left high-risk AI systems out of required reports, CalMatters reported. A state report this year found six high-risk systems in use after a report a year earlier listed none. A bill introduced last week would reform the annual AI inventory.",
+          "plain": "California lawmakers want answers from state agencies that didn't report using risky AI tools. Hearings are expected in the coming weeks.",
+          "eli5": "State offices were supposed to tell lawmakers when they use computer programs that make important decisions. Some didn't, so lawmakers want to ask why, like a teacher checking homework.",
+          "why": "AI tools can affect decisions on benefits, services and other matters for Californians.",
           "more": {
             "points": [
-              "Bonta's office says nearly $800 million is wagered on Kalshi every day and seeks $2,500 per violation.",
-              "The CFTC wants a court to declare California's law overridden for trades on federally regulated exchanges.",
-              "Federal appeals courts are split; the Supreme Court is considering whether to hear a related case."
+              "The California Department of Technology said it found more systems by questioning agencies more closely.",
+              "The law requiring the inventory excludes the courts and the University of California.",
+              "A bill introduced last week would reform how the annual AI inventory is done."
             ],
-            "background": "California sued Kalshi Dec. 2 in Sacramento Superior Court, and Kalshi moved the case to federal court Dec. 17. The state also sued DraftKings this week over daily fantasy sports.",
-            "next": "Both cases now head into federal court; no hearing date has been reported."
+            "background": "A state law requires an annual inventory of high-risk automated decision systems used by agencies. The first report found none among nearly 200 agencies that responded; a 2026 report named six.",
+            "next": "Oversight hearings are expected in the coming weeks."
           },
           "terms": [
             {
-              "term": "CFTC",
-              "def": "The Commodity Futures Trading Commission, the federal agency that oversees futures and prediction markets."
-            }
-          ],
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting"
-            },
-            {
-              "name": "Covers",
-              "url": "https://www.covers.com/industry/cftc-sues-california-in-response-to-states-kalshi-lawsuit-dec-22-2026"
-            }
-          ]
-        },
-        {
-          "id": "nami-funding-cuts",
-          "headline": "Local mental health groups lose funding after Prop. 1 changes",
-          "standard": "Local chapters of the National Alliance on Mental Illness are losing county funding as counties shift money under Proposition 1, CalMatters reported. NAMI Orange County's budget fell from $15 million to $2 million, and San Diego's chapter cut staff from 163 to 87. The measure redirects 30% of a millionaire's-tax fund to housing.",
-          "plain": "Groups that help people with mental illness in California are losing money because a 2024 ballot measure moved some funds toward housing. Some chapters have cut most of their staff.",
-          "eli5": "California moved some money from helpers who support people with mental illness to building homes. Now some helper groups have less money, like a club losing part of its snack budget.",
-          "why": "Families seeking mental health support or classes could find fewer local programs.",
-          "more": {
-            "points": [
-              "NAMI Monterey County kept adult programs but lost money for youth programs, including suicide prevention.",
-              "NAMI California's CEO said the group backed the measure after the Newsom administration said safeguards would protect affiliates.",
-              "A San Diego County spokesperson said counties had to adjust programs to comply, so some contracts ended."
-            ],
-            "background": "Proposition 1, backed by Gov. Newsom, passed in 2024. It changed how counties spend money from a tax on millionaires that funds mental health services, sending 30% toward housing.",
-            "next": ""
-          },
-          "terms": [
-            {
-              "term": "NAMI",
-              "def": "National Alliance on Mental Illness, a nonprofit that offers support groups and education."
+              "term": "Automated decision system",
+              "def": "A computer program that helps make or makes decisions about people, such as eligibility for services."
             }
           ],
           "sources": [
             {
               "name": "CalMatters",
-              "url": "https://calmatters.org/health/mental-health/2026/12/nami-cuts-after-prop-1/"
+              "url": "https://calmatters.org/economy/technology/2026/12/california-lawmakers-to-probe-risky-ai/"
             },
             {
-              "name": "LAist",
-              "url": "https://laist.com/news/health/on-the-ground-mental-health-services-lose-funding-in-fallout-from-newsom-ballot-measure"
+              "name": "inewsource",
+              "url": "https://inewsource.org/2026/12/23/san-diego-california-lawmakers-ai-use/"
             }
           ]
         },
         {
-          "id": "socal-cold-king-tides",
-          "headline": "Cold snap, wind and king tides grip Southern California",
-          "standard": "Freeze and cold weather advisories covered parts of Southern California Wednesday, with temperatures as low as 28 degrees in the Inland Empire. Forecasters warned of 7- to 8-foot waves on Los Angeles County beaches and king tides peaking near 8.5 feet through Friday, with coastal flooding possible.",
-          "plain": "Southern California is unusually cold this week, with frost inland and very high tides at the beach that could cause flooding. The chilly, windy weather lasts through Christmas.",
-          "eli5": "It's extra chilly in Southern California, cold enough for frost. The ocean is also coming up higher than usual, like a bathtub filled almost to the top.",
-          "why": "Protect plants, pets and pipes, and use caution at beaches and coastal roads.",
+          "id": "minimum-wage-2027",
+          "headline": "California minimum wage rises to $17.40 on Jan. 1",
+          "standard": "California's statewide minimum wage rises Jan. 1 to $17.40 an hour from $16.90, a 2.99% inflation adjustment, the state said. The minimum annual salary for overtime-exempt workers rises to $72,384. Some cities have higher local minimums, and fast-food workers' $20 minimum is unchanged.",
+          "plain": "The lowest hourly pay allowed in California goes up 50 cents to $17.40 on New Year's Day. Some cities require even more.",
+          "eli5": "There's a rule about the smallest amount a worker can be paid each hour. On New Year's Day, it goes up a little, like getting a slightly bigger allowance.",
+          "why": "Many low-wage California workers get a raise starting New Year's Day.",
           "more": {
             "points": [
-              "A freeze watch runs until 8 a.m. Thursday from Ventura to Santa Clarita.",
-              "Cold advisories also covered the Coachella Valley and San Diego County deserts, with lows of 31 to 35 degrees.",
-              "Earlier this week a winter storm warning brought snow concerns to the Grapevine on Interstate 5."
+              "San Jose's local minimum will be $19 and Mountain View's $20.25, among cities with higher rates starting Jan. 1.",
+              "The state says it will be the highest statewide minimum wage in the country; many states remain at the federal $7.25."
             ],
-            "background": "A cold storm system moved into California during Christmas week, bringing mountain snow, strong winds and below-normal temperatures across the southern half of the state.",
-            "next": "Forecasters expect wind, cold and coastal flood risk to last through Christmas."
+            "background": "California law adjusts the minimum wage each year for inflation. The state Department of Finance certified this increase on July 31.",
+            "next": "The new rate takes effect Friday, Jan. 1, 2027."
           },
           "terms": [
             {
-              "term": "King tides",
-              "def": "The highest tides of the year, caused by the alignment of the moon, sun and Earth."
+              "term": "Overtime-exempt",
+              "def": "Salaried jobs that don't earn extra pay for working more than 40 hours a week."
             }
           ],
           "sources": [
             {
-              "name": "ABC7 Los Angeles",
-              "url": "https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/"
+              "name": "Calif. Dept. of Industrial Relations",
+              "url": "https://dir.ca.gov/DIRNews/2026/2026-66.html"
             },
             {
-              "name": "KESQ",
-              "url": "https://kesq.com/weather/alerts-weather/2026/12/23/cold-weather-advisory-issued-december-23-at-400am-pst-until-december-23-at-900am-pst-by-nws-san-diego-ca/"
+              "name": "KTVU",
+              "url": "https://www.ktvu.com/news/california-minimum-wage-increase-2027"
+            }
+          ]
+        },
+        {
+          "id": "california-jobs-november",
+          "headline": "California adds 21,500 jobs; unemployment steady at 5%",
+          "standard": "California added 21,500 nonfarm jobs in November and its unemployment rate held at 5.0%, down from 5.5% a year earlier, the Employment Development Department reported. Jobs rose by 167,500 over the past year. October's gain was revised down to 40,900.",
+          "plain": "California employers added about 21,500 jobs in November. The share of people looking for work but without a job stayed at 5%, lower than a year ago.",
+          "eli5": "California counted how many grown-ups have jobs. A bit more than last month, and fewer people are looking for work than a year ago.",
+          "why": "A steady job market helps Californians looking for work.",
+          "more": {
+            "points": [
+              "Private education and health services led job growth, according to the EDD release.",
+              "Los Angeles County's rate was 4.6% and Orange County's 3.6%.",
+              "Gov. Newsom's office said California accounted for 21.1% of the nation's net job growth through November."
+            ],
+            "background": "The state's unemployment rate fell to 5.0% in October, its lowest since November 2023. California has added an average of about 14,900 jobs a month in 2026.",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "Nonfarm jobs",
+              "def": "Paid jobs in all industries except farming, the standard measure of employment."
+            }
+          ],
+          "sources": [
+            {
+              "name": "California EDD",
+              "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-november-2026/"
+            },
+            {
+              "name": "Office of the Governor",
+              "url": "https://www.gov.ca.gov/2026/12/23/california-is-an-economic-powerhouse/"
             }
           ]
         }
@@ -404,57 +392,62 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "slo-christmas-weather",
-          "headline": "High surf now, possible rain Christmas Day in SLO County",
-          "standard": "The National Weather Service issued a high surf advisory for the SLO County coast through Wednesday, with 12- to 16-foot breaking waves and dangerous rip currents, the Tribune reported. A coastal flood advisory runs through noon Saturday as king tides return, and rain could arrive early Christmas Day.",
-          "plain": "Big, dangerous waves are hitting SLO County beaches, and very high tides could flood low coastal spots. Rain may start early on Christmas morning.",
-          "eli5": "The ocean near SLO is making giant waves, taller than two grown-ups stacked up. Stay back from the water, and maybe have an umbrella ready for Christmas.",
-          "why": "Stay off rocks and jetties, and plan Christmas travel around possible rain.",
+          "id": "cambria-tree-poisoning",
+          "headline": "County says someone likely poisoned trees at Cambria's Shamel Park",
+          "standard": "San Luis Obispo County Parks says several young trees at Shamel Park in Cambria appear to have been deliberately poisoned. Staff found spray patterns in near-perfect circles around every tree planted there in the past five years. The newest tree, planted Dec. 5, began dying soon after. The county is asking for tips.",
+          "plain": "Someone may be poisoning young trees at a Cambria park on purpose. County workers found odd spray rings around the trees and want help finding who did it.",
+          "eli5": "Someone may be sneaking into a park and spraying something bad on baby trees. The park workers saw dead circles of grass around them and want people to help solve the mystery.",
+          "why": "Damaged park trees cost taxpayers staff time and money to replace.",
           "more": {
             "points": [
-              "Forecasters say a bigger high surf and coastal flooding event is possible next weekend.",
-              "Beaches and inland areas will likely see rain over the holiday weekend, the Tribune reported."
+              "Parks Superintendent Kali Beard said limbs were dying in an odd pattern and the grass beneath them was dying too.",
+              "The newest tree was donated by a volunteer group, but the county still pays staff time to plant it.",
+              "Tips can go to Beard at 805-781-5957."
             ],
-            "background": "A string of winter storms has brought high surf to the Central Coast this month, including a high surf warning on Monday with breaking waves forecast at 15 to 22 feet.",
-            "next": "Rain could begin in the early hours of Christmas Day, and the coastal flood advisory lasts through noon Saturday."
-          },
-          "terms": [
-            {
-              "term": "Rip current",
-              "def": "A strong, narrow current that pulls water, and swimmers, away from shore."
-            }
-          ],
-          "sources": [
-            {
-              "name": "SLO Tribune via Yahoo",
-              "url": "https://www.yahoo.com/news/weather-news/articles/life-threatening-conditions-expected-slo-192535848.html"
-            },
-            {
-              "name": "SLO Tribune via Yahoo",
-              "url": "https://www.yahoo.com/news/weather-news/articles/christmas-weekend-could-bring-rain-185134496.html"
-            }
-          ]
-        },
-        {
-          "id": "colony-square-atascadero",
-          "headline": "Atascadero's Colony Square still largely vacant after 20 years",
-          "standard": "Parcels at Colony Square in downtown Atascadero remain undeveloped despite plans dating to 2005, the Tribune reported. City economic development manager Loreli Cappel said the barriers are \"not always related to city regulations, market demand or a lack of investment interest.\"",
-          "plain": "A prime downtown spot in Atascadero has sat mostly empty for about 20 years even though there were plans to build there. City leaders say the holdup isn't just rules or demand.",
-          "eli5": "In Atascadero, there's a big empty space downtown where people planned to build shops years ago. It's still mostly weeds, like a puzzle that never got finished.",
-          "why": "Empty downtown lots mean fewer shops, jobs and housing for North County residents.",
-          "more": {
-            "points": [
-              "The city has repeatedly signaled interest in the Hilf Company developing the site, without success, Cappel said.",
-              "The Hilf Company did not respond to the Tribune's requests for comment."
-            ],
-            "background": "Plans for Colony Square date back to 2005. As of Dec. 9, four of the property's lots remained undeveloped, the Tribune reported.",
+            "background": "Tree poisoning has drawn national attention in recent years after a string of mysterious cases near Lake Tahoe.",
             "next": ""
           },
           "terms": [],
           "sources": [
             {
+              "name": "KSBY",
+              "url": "https://www.ksby.com/cambria/county-seeks-information-on-suspected-tree-poisoning-in-cambria"
+            },
+            {
               "name": "SLO Tribune via Yahoo",
-              "url": "https://www.yahoo.com/news/articles/colony-square-stalled-atascadero-20-130000090.html"
+              "url": "https://www.yahoo.com/news/articles/someone-likely-poisoned-trees-slo-230000684.html"
+            }
+          ]
+        },
+        {
+          "id": "paso-storm-drain-fire",
+          "headline": "Paso Robles storm drain fire leaves $264,000 in damage",
+          "standard": "A Dec. 7 fire inside a storm drain near Navajo Avenue and South River Road in Paso Robles damaged about 120 feet of drainpipe, with repairs estimated at nearly $264,000, the city said. The city warned the damage could lead to flooding if not repaired.",
+          "plain": "A fire inside an underground storm drain in Paso Robles damaged a long stretch of pipe. Fixing it will cost about $264,000, and the city says it could cause flooding if left alone.",
+          "eli5": "Under the street there are big pipes that carry rainwater away. One caught fire inside, and now it's broken, like a straw with a hole in it.",
+          "why": "Repairs cost city money, and the damaged drain raises flood risk during winter rains.",
+          "more": {
+            "points": [
+              "The fire sent up large amounts of black smoke and closed South River Road, KSBY reported.",
+              "The repair estimate covers roughly 120 feet of damaged storm drainpipe."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "Storm drain",
+              "def": "Underground pipes that carry rainwater off streets to creeks or rivers."
+            }
+          ],
+          "sources": [
+            {
+              "name": "KSBY",
+              "url": "https://ksby.com/paso-robles/paso-robles-storm-drain-fire-leaves-264k-in-damage-road-closures"
+            },
+            {
+              "name": "KSBY",
+              "url": "https://www.ksby.com/paso-robles/storm-drain-fire-forces-closure-of-south-river-road-in-paso-robles"
             }
           ]
         }
@@ -463,14 +456,9 @@
   ],
   "ahead": [
     {
-      "when": "Thu Dec 24",
-      "title": "Christmas Eve storm peaks in the East",
-      "detail": "Forecasters expect the cross-country storm's most disruptive East Coast weather on Christmas Eve."
-    },
-    {
       "when": "Fri Dec 25",
       "title": "Christmas Day",
-      "detail": "Federal holiday; most government offices, banks and many stores are closed. Rain is possible in SLO County."
+      "detail": "Federal holiday; most government offices, banks and stock markets are closed. Rain is possible in SLO County."
     },
     {
       "when": "Sat Dec 26",
@@ -481,6 +469,11 @@
       "when": "Mon Dec 28",
       "title": "Steinberg confirmation hearing",
       "detail": "Darrell Steinberg's hearing for the open California Supreme Court seat could affect Newsom's death penalty commutations."
+    },
+    {
+      "when": "Wed Dec 30",
+      "title": "New Year's truce in Ukraine",
+      "detail": "The second of three U.S.-brokered 48-hour holiday ceasefires is scheduled to begin, running to Jan. 1."
     }
   ]
 }
