@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T12:47:49.217Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T12:48:07.373Z",
   "today": {
     "events": [
       {
         "time": "All day",
-        "title": "Christmas Eve storm hits the East Coast",
-        "detail": "Heavy rain, strong winds and flood risk are expected from the Northeast down the coast; New Jersey is under a state of emergency."
+        "title": "Christmas Day",
+        "detail": "Federal holiday; government offices, banks, post offices and stock markets are closed."
       },
       {
-        "time": "10:00 AM PT",
-        "title": "Stock markets close early",
-        "detail": "U.S. stock markets close early for Christmas Eve and stay closed Friday."
+        "time": "Until about 1 PM PT",
+        "title": "Ukraine Christmas truce winds down",
+        "detail": "The first U.S.-brokered 48-hour holiday ceasefire runs until the end of Friday, Kyiv time."
       },
       {
         "time": "All day",
-        "title": "Ukraine-Russia Christmas truce",
-        "detail": "A U.S.-brokered 48-hour ceasefire that began late Wednesday runs through the end of Friday."
+        "title": "Storm's final act in the Northeast",
+        "detail": "Rain and possible snowflakes wind down in the Northeast as Great Lakes snow tapers off."
       }
     ],
     "on_this_day": {
-      "year": "1814",
-      "text": "U.S. and British negotiators signed the Treaty of Ghent in Belgium, ending the War of 1812."
+      "year": "1776",
+      "text": "George Washington led Continental Army troops across the icy Delaware River on Christmas night before a surprise attack on Trenton, New Jersey."
     }
   },
   "sections": [
@@ -30,155 +30,165 @@
       "title": "United States",
       "stories": [
         {
-          "id": "christmas-eve-storm-east",
-          "headline": "Christmas Eve storm snarls flights, prompts New Jersey emergency",
-          "standard": "A powerful winter storm reached the East Coast on Christmas Eve after crossing the country. FlightAware counted about 10,200 U.S. flight delays and 1,096 cancellations by late Wednesday. New Jersey Gov. Mikie Sherrill declared a statewide emergency, and forecasters expect 2 to 4 inches of rain and gusts up to 50 mph near the coast.",
-          "plain": "A big storm reached the East Coast on Christmas Eve, delaying thousands of flights. New Jersey declared an emergency, and heavy rain and strong winds are expected.",
-          "eli5": "A giant storm traveled all the way across the country and reached the East Coast for Christmas Eve. Lots of airplanes have to wait, like cars stuck at a long red light.",
-          "why": "Holiday flights and drives in the East may be delayed; check your airline before leaving.",
+          "id": "trump-will-sign-chip-bill",
+          "headline": "Trump says he will sign AI chip export limits despite concerns",
+          "standard": "President Trump told NBC News on Christmas Eve he will sign a bill limiting exports of advanced AI chips and chipmaking equipment to China, saying \"it's a bill that can cause lots of problems but I'm going to sign it.\" Days earlier he had said \"we'll see\" and warned of a trade war. China has threatened countermeasures.",
+          "plain": "Trump now says he will sign a law limiting sales of powerful computer chips to China, even though he worries it could cause problems. China says it will push back.",
+          "eli5": "Congress made a rule about not sharing the best computer chips with China. The president first wasn't sure, but now he says he'll sign it, like a parent agreeing to a new house rule.",
+          "why": "Could affect tech stocks, retirement accounts and prices on electronics if trade tensions rise.",
           "more": {
             "points": [
-              "American, Delta, JetBlue, Southwest and United are waiving change fees, ABC News reported.",
-              "New Jersey's order does not ban travel, and NJ Transit planned a normal schedule Thursday.",
-              "Forecasters said New York could see its wettest Christmas Eve on record."
+              "Trump said he would sign it \"soon, as it gets sent to me\" and \"I'm not going to do a veto.\"",
+              "The bill would also tighten safeguards against chip smuggling and give Congress more oversight of export licenses.",
+              "The U.S. and China agreed this week to extend their trade truce to July 10."
             ],
-            "background": "The storm first hit the Pacific Northwest over the weekend, knocking out power to hundreds of thousands, then brought heavy snow to the Midwest before moving east during the busiest travel week of the year.",
-            "next": "Sherrill's emergency order lasts through Thursday; she urged residents to travel on Christmas Day instead if possible."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126"
-            },
-            {
-              "name": "ABC7 New York",
-              "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751"
-            }
-          ]
-        },
-        {
-          "id": "china-trade-truce-extended",
-          "headline": "U.S. and China extend trade truce six more months",
-          "standard": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday the U.S.-China trade truce, set to expire Jan. 10, will be extended through July 10. It is the second extension this year. China had not confirmed the extension, and officials did not say whether Beijing made new concessions.",
-          "plain": "The U.S. and China agreed to keep a pause on their trade fight for six more months, so tariffs won't jump in January. China hasn't confirmed it yet.",
-          "eli5": "The U.S. and China had agreed to stop arguing about trade for a while. Now they've made the break longer, like extending recess so nobody starts fighting again.",
-          "why": "Helps keep prices on imported goods from China from rising sharply early next year.",
-          "more": {
-            "points": [
-              "The truce, known as the Busan Agreement, eased tensions in October 2025 after tariffs had reached 145%.",
-              "The extension came as President Trump weighs whether to sign a bill limiting AI chip and chipmaking equipment sales to China."
-            ],
-            "background": "The U.S. and China raised tariffs on each other sharply in 2025 before agreeing to a truce. The deal has been extended before to avoid a return to the higher tariffs.",
-            "next": "The truce now runs to July 10, 2027. Watch for China's official response and Trump's decision on the chip bill."
+            "background": "The Senate passed the Export Controls Modernization Act unanimously, and the House approved it 331-0 on Dec. 21. Trump had told The Wall Street Journal the bill could harm the U.S. chip industry and spark a trade war.",
+            "next": "The bill becomes law once Trump signs it. Watch for China's response."
           },
           "terms": [
             {
-              "term": "Tariff",
-              "def": "A tax on imported goods, usually paid by the importing business and often passed on to shoppers."
+              "term": "Export controls",
+              "def": "Government rules that limit which products can be sold to other countries."
             }
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+              "name": "Quartz",
+              "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+            },
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/politics/articles/trump-says-sign-ai-chip-202744897.html"
             }
           ]
         },
         {
-          "id": "somali-deportations-blocked",
-          "headline": "Judge temporarily blocks plan to deport about 4,400 Somali refugees",
-          "standard": "U.S. District Judge Myong Joun in Boston on Wednesday temporarily blocked the Trump administration's plan to deport more than 4,400 Somali refugees who arrived since 2021 and lack green cards. The order lasts until Jan. 8 while the court weighs a lawsuit by advocacy groups.",
-          "plain": "A judge paused the government's plan to deport thousands of Somali refugees until early January while the court looks at a lawsuit against it.",
-          "eli5": "The government wanted many families from Somalia to leave. A judge said \"wait\" for a couple of weeks so the court can decide if that's fair, like a referee pausing the game.",
-          "why": "Thousands of refugee families stay protected from removal at least into January.",
+          "id": "ice-detainee-locator",
+          "headline": "Judge orders ICE to restore detainees to its online locator",
+          "standard": "U.S. District Judge Allison Burroughs in Boston on Thursday ordered ICE to pause a policy of dropping detainees with final deportation orders from its public Online Detainee Locator. She said the unannounced change hid thousands of people. Plaintiffs estimated it removed about 32% of people in ICE custody, likely over 20,000.",
+          "plain": "A judge told immigration officials to put back thousands of detained people they had removed from a public website that families and lawyers use to find them.",
+          "eli5": "There's a website that shows where people held by immigration officers are. Some names were taken off. A judge said put them back so families can find their loved ones.",
+          "why": "Helps families and lawyers locate detained relatives before they are deported.",
           "more": {
             "points": [
-              "Groups including African Communities Together sued, represented by Democracy Forward and the International Refugee Assistance Project, calling the directive \"brazen, cruel, and patently unlawful.\"",
-              "ICE had said removal operations for Somali nationals with refugee status were beginning.",
-              "Homeland Security had set a Feb. 15 deadline to leave voluntarily with a $3,000 payment."
+              "The judge wrote that other ways to find detainees \"are often delayed, unreliable, or ineffective in practice, resulting in harm.\"",
+              "DHS argued courts shouldn't interfere with how the executive branch runs itself.",
+              "The order does not cancel removal orders, stop deportations or require anyone's release."
             ],
-            "background": "The policy followed a determination by Secretary of State Marco Rubio that the refugees' presence carries serious foreign policy consequences for the U.S. Officials cited terrorism and welfare concerns without giving specific evidence.",
-            "next": "The pause lasts until Jan. 8, 2027, while the judge considers the challenge."
+            "background": "ICE began leaving people with final removal orders off the locator in September. Four legal service providers sued on Oct. 28.",
+            "next": "The government can appeal to the First Circuit; the lawsuit continues."
           },
           "terms": [
             {
-              "term": "Green card",
-              "def": "A document that lets a non-citizen live and work in the U.S. permanently."
+              "term": "Final removal order",
+              "def": "A completed legal decision that a person must be deported."
             }
           ],
           "sources": [
             {
-              "name": "U.S. News (Reuters)",
-              "url": "https://www.usnews.com/news/politics/articles/2026-12-23/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees"
+              "name": "Boston Globe",
+              "url": "https://bostonglobe.com/2026/12/24/metro/ice-detainees-locations-dhs-immigration"
             },
             {
-              "name": "Spokesman-Review",
-              "url": "https://www.spokesman.com/stories/2026/dec/23/judge-blocks-trump-administrations-push-to-deport-/"
+              "name": "SFGATE (AP)",
+              "url": "https://www.sfgate.com/news/article/a-judge-orders-ice-to-restore-detainee-locations-22597045.php"
             }
           ]
         },
         {
-          "id": "trump-cuba-options",
-          "headline": "Trump weighs military options on Cuba as advisers urge caution, WSJ reports",
-          "standard": "President Trump is weighing military options against Cuba, from targeting officials to striking military assets, The Wall Street Journal reported, citing officials. No decision has been made. Secretary of State Marco Rubio and other advisers reportedly voiced reservations. Trump told Politico there was \"no immediate situation\" requiring military action.",
-          "plain": "A newspaper reported that Trump is thinking about military action against Cuba, but hasn't decided. Some of his own advisers are reportedly worried about it.",
-          "eli5": "The president is thinking about whether to use the army against Cuba, a nearby island country. His helpers are saying \"be careful,\" and he hasn't made up his mind.",
-          "why": "Any U.S. military action against Cuba could affect American troops, migration and the region.",
+          "id": "pentagon-deportation-flights",
+          "headline": "Pentagon approves up to nine military flights a week for deportations",
+          "standard": "The Pentagon approved up to nine military flights a week to support immigration enforcement, with 800 flight hours through September 2027, according to a December memo obtained by AP. The military would pay for up to six weekly flights within the U.S. A separate memo approved up to 5,000 National Guard troops for support at ICE facilities.",
+          "plain": "The military will fly up to nine planes a week to help move detained immigrants, a government memo shows. National Guard troops will also help at immigration detention sites.",
+          "eli5": "The army's airplanes will help immigration officers move people they've detained, like extra buses added to a busy route.",
+          "why": "Expands the military's role in immigration enforcement and uses defense funds.",
           "more": {
             "points": [
-              "Rubio reportedly questioned using force without a clear goal and exit plan.",
-              "Republican Sen. Jerry Moran said there is no sign Cuba poses an imminent threat and that Congress should authorize any military action.",
-              "Trump acknowledged the island offers little economic payoff, saying \"Cuba doesn't have oil.\""
+              "The memo bars putting minors, pregnant people or those with serious medical or psychological conditions on military planes.",
+              "Military Times reported flights would connect U.S. facilities with ICE's deportation hub in Honduras.",
+              "The Pentagon declined to discuss internal documents."
             ],
-            "background": "The reported discussions are at an early stage and rely on anonymous officials; the details have not been independently confirmed.",
+            "background": "Military deportation flights paused in September 2025 and resumed in June 2026. The National Guard memo, approved in September, covers administrative and processing work.",
             "next": ""
           },
           "terms": [],
           "sources": [
             {
-              "name": "Yahoo News (WSJ report)",
-              "url": "https://sg.news.yahoo.com/trump-mulls-military-action-cuba-045055621.html"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
             },
             {
-              "name": "To Vima (WSJ)",
-              "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution"
+              "name": "Military Times",
+              "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
+            },
+            {
+              "name": "Courthouse News (AP)",
+              "url": "https://www.courthousenews.com/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say"
             }
           ]
         },
         {
-          "id": "ice-officer-fired-maine",
-          "headline": "ICE fires officer who fatally shot man at Maine traffic stop",
-          "standard": "Homeland Security fired ICE officer David Brouillette, who fatally shot Johan Sebastián Durán Guerrero during a July traffic stop in Biddeford, Maine. DHS told NBC News the firing was for misusing a government database, not the shooting. Maine's attorney general is investigating whether the shooting broke state law.",
-          "plain": "An immigration officer who shot and killed a man in Maine this summer was fired. The government says it was for misusing a database, not for the shooting itself.",
-          "eli5": "An officer shot a man during a car stop. Now he lost his job, but his bosses say it's because he broke a different rule about using computer records.",
-          "why": "Raises questions about how immigration officers are vetted and held accountable.",
+          "id": "interior-reorganization",
+          "headline": "Democrats seek to halt overhaul of national parks, public lands agencies",
+          "standard": "Sen. Jeff Merkley and Rep. Chellie Pingree, top Democrats on Interior funding panels, asked Interior Secretary Doug Burgum to halt a reorganization of four agencies overseeing parks, wildlife and public lands. The plan would affect almost 8,800 employees. Burgum says it streamlines an \"outdated bureaucracy\"; critics say it weakens care of parks.",
+          "plain": "Two Democratic leaders want the Interior Department to stop reshaping the agencies that run national parks and public lands until Congress gets answers.",
+          "eli5": "The government wants to rearrange the teams that take care of national parks. Some lawmakers said, \"Wait, tell us why first,\" like asking before moving furniture around.",
+          "why": "Changes could affect national park visits, wildlife protection and drilling or grazing rules.",
           "more": {
             "points": [
-              "DHS has said the vehicle tried to flee and the officer fired \"fearing for public safety.\"",
-              "The victim's lawyer says he was shot four times in the face and neck and was not the target of ICE's operation that day.",
-              "An outside background check was finished at the time of the shooting but had not been reviewed by ICE supervisors."
+              "The lawmakers argue reorganizations need committee approval and asked for the plan's cost and justification.",
+              "They cited a federal law barring agency funding from being \"reprogrammed\" for other purposes.",
+              "Burgum announced the plan Monday and says it will benefit taxpayers."
             ],
-            "background": "The shooting happened July 13, 2026. The New York Times reported the officer was near the end of a one-year probationary period.",
-            "next": "The Maine Attorney General's investigation into the shooting is ongoing."
+            "background": "The Interior Department oversees agencies including the National Park Service. Critics say recent changes have hurt the government's ability to manage parks, drilling, grazing and recreation on public lands.",
+            "next": "The administration has not publicly responded to the letter."
           },
           "terms": [],
           "sources": [
             {
-              "name": "NBC News",
-              "url": "https://nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136"
+              "name": "ABC News (AP)",
+              "url": "https://abcnews.com/US/wireStory/democrats-seek-halt-trumps-overhaul-agencies-oversee-national-139154404"
             },
             {
-              "name": "WMTW",
-              "url": "https://www.wmtw.com/article/homeland-security-fires-agent-who-shot-and-killed-biddeford-man/74776348"
+              "name": "Bangor Daily News (AP)",
+              "url": "https://www.bangordailynews.com/2026/12/23/nation/democrats-seek-to-halt-trumps-overhaul-of-agencies-that-oversee-national-parks-wildlife-and-energy/"
+            }
+          ]
+        },
+        {
+          "id": "christmas-storm-outages",
+          "headline": "Christmas storm leaves about 200,000 without power in Northeast",
+          "standard": "A storm drenched the Northeast on Christmas Eve, leaving roughly 200,000 customers without power, with Connecticut and Maine hardest hit. About 7,400 U.S. flights were delayed and more than 740 canceled Christmas Day. Parts of western New York could see up to 2 feet of snow by Friday morning.",
+          "plain": "A big storm brought heavy rain and wind to the Northeast, knocking out power for about 200,000 homes and delaying thousands of Christmas flights.",
+          "eli5": "A huge storm brought lots of rain and wind on Christmas Eve. Some houses lost their lights, and some planes had to wait, like when recess is moved inside because of rain.",
+          "why": "Travelers heading home after Christmas should check flights and road conditions.",
+          "more": {
+            "points": [
+              "Connecticut had more than 45,000 homes and businesses without power at one point, the most of any state.",
+              "More than 4,000 customers were out on Cape Cod early Christmas morning.",
+              "Snow in the Midwest and Great Lakes was expected to end by Saturday."
+            ],
+            "background": "The storm crossed the country over the past week, first hitting the Pacific Northwest, then bringing snow to the Midwest and heavy rain to the East Coast during the year's busiest travel stretch.",
+            "next": "Forecasters say a new system could strengthen into a nor'easter Sunday night and Monday."
+          },
+          "terms": [
+            {
+              "term": "Nor'easter",
+              "def": "A strong storm along the East Coast with winds blowing from the northeast."
+            }
+          ],
+          "sources": [
+            {
+              "name": "WISN (Hearst)",
+              "url": "https://www.wisn.com/article/winter-storm-flooding-outages-northeast-disrupt-flights-nationwide/74792864"
+            },
+            {
+              "name": "Fox Weather",
+              "url": "https://foxweather.com/weather-news/northeast-drenched-christmas-storm-flooding-winds-disrupt-travel"
             }
           ]
         }
@@ -189,95 +199,98 @@
       "title": "World",
       "stories": [
         {
-          "id": "christmas-ceasefire-begins",
-          "headline": "Ukraine-Russia Christmas ceasefire begins after deadly strikes",
-          "standard": "A U.S.-brokered 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday and runs through Friday. It began hours after Russian missile and drone attacks killed at least 20 people across Ukraine. It is the first of three holiday pauses.",
-          "plain": "Russia and Ukraine started a two-day Christmas ceasefire, right after Russian attacks killed at least 20 people. Two more short pauses are planned for the holidays.",
-          "eli5": "Two countries fighting a war agreed to stop for Christmas, like a timeout in a game. But just before the timeout, there was a lot of fighting.",
-          "why": "Tests whether U.S.-led diplomacy can lead toward a longer peace in a war the U.S. helps fund.",
+          "id": "pope-leo-christmas",
+          "headline": "Pope Leo's Christmas message decries war's toll and urges 'wake-up' on AI",
+          "standard": "Pope Leo XIV, in his Christmas \"Urbi et Orbi\" message from St. Peter's Basilica, decried the suffering of civilians in Sudan, Ukraine and Gaza, saying people in Gaza were not receiving enough aid, Reuters reported. He also urged the world to \"wake up\" to the risks of artificial intelligence.",
+          "plain": "On Christmas, Pope Leo asked the world to help people suffering in wars in Sudan, Ukraine and Gaza. He also warned people to think carefully about AI.",
+          "eli5": "The pope, leader of the Catholic Church, gave a Christmas talk. He asked people to help kids hurt by wars and to be careful with smart computers.",
+          "why": "Draws attention to civilians in wars the U.S. is involved in or helps fund.",
           "more": {
             "points": [
-              "Ukraine said Russia fired dozens of missiles and more than 240 drones in the barrage before the truce.",
-              "Ukraine said it would \"respond in kind\" to violations; the Kremlin said Russia would observe the truce as long as Ukraine did.",
-              "U.S.-led talks have not produced progress toward a permanent end to the war, Al Jazeera reported."
+              "He said the pace of technology \"demands an awakening of our consciences,\" NPR reported.",
+              "He quoted St. Leo the Great: \"The Lord's birth is the birth of peace.\"",
+              "In his Christmas Eve sermon, he compared today's tensions to the height of the Cold War."
             ],
-            "background": "Russia and Ukraine agreed to three U.S.-brokered holiday pauses. An Al Jazeera analysis noted that history suggests such truces rarely hold.",
-            "next": "More 48-hour pauses are planned around New Year's (Dec. 30–Jan. 1) and Orthodox Christmas in early January."
+            "background": "\"Urbi et Orbi\" means \"to the city and the world.\" This is Leo XIV's second Christmas leading the Catholic Church.",
+            "next": ""
           },
           "terms": [],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+              "name": "U.S. News (Reuters)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-25/pope-leo-sounds-alarm-about-ai-in-christmas-sermon"
             },
             {
-              "name": "RFE/RL",
-              "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+              "name": "NPR",
+              "url": "https://www.ualrpublicradio.org/npr-news/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message"
             },
             {
-              "name": "The Defense Post",
-              "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
             }
           ]
         },
         {
-          "id": "pakistan-funeral-bombing",
-          "headline": "Suicide bomber kills at least 18 at funeral in northwest Pakistan",
-          "standard": "A suicide bomber struck mourners at a funeral in the Khyber district of Pakistan's Khyber Pakhtunkhwa province on Thursday, killing at least 18 people, according to updated reports; one outlet put the toll at 27. The Pakistani Taliban denied involvement, and no group immediately claimed responsibility.",
-          "plain": "A bomber attacked a funeral in northwest Pakistan, killing at least 18 people. No group has said it did it, and the Pakistani Taliban denied any role.",
-          "eli5": "People gathered to say goodbye to someone who died, and a man set off a bomb there. Many people were killed, and police are trying to find out who sent him.",
-          "why": "Rising militant violence in Pakistan can affect security across South Asia.",
+          "id": "truce-violations",
+          "headline": "Ukraine and Russia trade accusations as Christmas truce mostly holds",
+          "standard": "The 48-hour Christmas ceasefire appeared to be broadly holding, with Ukraine saying Russia launched no missiles, long-range drones or glide bombs. Both sides accused each other of front-line violations, and Ukrainian police said Russian attacks killed two people in Donetsk on Christmas Eve. The Kremlin rejected calls to extend the truce.",
+          "plain": "The holiday ceasefire mostly held, with no big missile attacks. But both sides say the other broke the rules along the front lines, and Russia won't make it longer.",
+          "eli5": "The two sides agreed to a Christmas timeout. Mostly it worked, but each side says the other snuck in a few pokes along the edge.",
+          "why": "A holding truce could build momentum for U.S.-led peace talks.",
           "more": {
             "points": [
-              "A police official said the funeral was for a member of a local peace committee that negotiates with militants; gunmen killed him and his police guard Wednesday night.",
-              "Interior Minister Mohsin Naqvi condemned the attack.",
-              "Earlier reports put the death toll at 14; numbers have risen through the day."
+              "Russia's Defense Ministry claimed 3,210 Ukrainian violations in 24 hours; neither side's numbers were independently verified.",
+              "Zelenskyy said \"virtually all the violations have occurred in frontline communities and along the line of contact.\"",
+              "The Kremlin said Putin had not received \"any concrete proposals\" to prolong the truce."
             ],
-            "background": "Pakistan accuses Afghanistan of sheltering the Pakistani Taliban, which has waged attacks in the northwest. A 2011 funeral bombing in the same region killed at least 37 people.",
-            "next": "Watch for a claim of responsibility and an updated death toll."
+            "background": "The truce began late Dec. 23 after Russian strikes killed at least 20 people across Ukraine. It is the first of three U.S.-brokered holiday pauses.",
+            "next": "The truce ends Friday. More pauses are planned around New Year's Eve and Orthodox Christmas in January."
           },
           "terms": [],
           "sources": [
             {
-              "name": "France 24 (AFP)",
-              "url": "https://www.france24.com/en/live-news/20261224-suicide-bomber-kills-at-least-14-in-northwest-pakistan-govt"
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
             },
             {
-              "name": "Kuwait Times",
-              "url": "https://kuwaittimes.com/article/56117/world/suicide-bomber-kills-at-least-18-at-funeral-in-northwest-pakistan/"
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
             }
           ]
         },
         {
-          "id": "qatar-lng-carrier-iran",
-          "headline": "Qatar blames Iran after third gas tanker hit this month",
-          "standard": "Qatar's Foreign Ministry blamed Iran for a strike on the liquefied natural gas carrier Al Shamal in the Gulf on Tuesday, the third Qatari LNG tanker hit this month. Operator Nakilat said no crew were hurt. Iran has not acknowledged firing on the vessels.",
-          "plain": "Qatar says Iran attacked one of its ships carrying natural gas, the third such attack this month. Nobody on board was hurt, and Iran hasn't commented.",
-          "eli5": "Qatar sends big ships full of gas around the world. One got hit, and Qatar says Iran did it. It's like someone throwing rocks at a delivery truck.",
-          "why": "Attacks on Gulf gas shipping can push up global energy prices.",
+          "id": "sudan-blue-nile-displacement",
+          "headline": "Fighting in Sudan's Blue Nile state drives a surge in displacement, UN says",
+          "standard": "The number of people displaced inside Sudan's southeastern Blue Nile state has jumped by more than 50% since late November, when about 251,000 were recorded, UN News reported. The UN's humanitarian coordinator called for more international support as fighting spreads.",
+          "plain": "More and more people in Sudan's Blue Nile region are fleeing their homes because of fighting. The UN says the number jumped by more than half in a month and asked for more help.",
+          "eli5": "In Sudan, a war is making many families leave their homes to stay safe. Many more had to move this month, and the UN is asking other countries to help.",
+          "why": "Shows the human cost of a war that keeps spreading across Sudan.",
           "more": {
             "points": [
-              "Doha called the attack a serious threat to shipping and energy supplies and said it reserves the right to take further measures.",
-              "Qatar also blamed Iran for a Dec. 7 strike on the tanker Umm Slal; another tanker, Al Kharsaah, was struck about a week later.",
-              "Qatar has kept diplomatic channels open with Tehran throughout the conflict."
+              "Blue Nile state hosted more than 553,000 displaced people at the end of November, the UN said.",
+              "Pope Leo also named Sudan among the conflicts he decried in his Christmas message."
             ],
-            "background": "Most of Qatar's liquefied natural gas exports pass through the Strait of Hormuz, a narrow waterway next to Iran, and supply markets in Asia and Europe.",
+            "background": "Sudan's army and the paramilitary Rapid Support Forces are fighting a war that has driven millions of people from their homes.",
             "next": ""
           },
           "terms": [
             {
-              "term": "LNG",
-              "def": "Liquefied natural gas: natural gas cooled into a liquid so it can be shipped by sea."
+              "term": "Displaced",
+              "def": "Forced to leave home, often to escape fighting, while staying inside the country."
             }
           ],
           "sources": [
             {
-              "name": "Anadolu Agency",
-              "url": "https://aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
+              "name": "UN News",
+              "url": "https://news.un.org/en/node/386502"
             },
             {
-              "name": "The Defense Post",
-              "url": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/"
+              "name": "AP via ClickOnDetroit",
+              "url": "https://www.clickondetroit.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
             }
           ]
         }
@@ -288,100 +301,99 @@
       "title": "California",
       "stories": [
         {
-          "id": "state-ai-oversight",
-          "headline": "Lawmakers to probe state agencies over unreported high-risk AI",
-          "standard": "California Assembly leaders plan oversight hearings after state agencies left high-risk AI systems out of required reports, CalMatters reported. A state report this year found six high-risk systems in use after a report a year earlier listed none. A bill introduced last week would reform the annual AI inventory.",
-          "plain": "California lawmakers want answers from state agencies that didn't report using risky AI tools. Hearings are expected in the coming weeks.",
-          "eli5": "State offices were supposed to tell lawmakers when they use computer programs that make important decisions. Some didn't, so lawmakers want to ask why, like a teacher checking homework.",
-          "why": "AI tools can affect decisions on benefits, services and other matters for Californians.",
+          "id": "colorado-river-mwd",
+          "headline": "Southern California says it can cover most of a Colorado River cut, for now",
+          "standard": "The Metropolitan Water District of Southern California says it has enough surplus to absorb 818,000 acre-feet of the 1.25 million acre-foot cut the federal government requires of Lower Basin states, NPR reported. Officials called it a one-time contribution made possible by wet conditions and Northern California supplies.",
+          "plain": "Southern California's biggest water agency says it has extra water saved up and can handle most of a required cut in Colorado River water, but only once.",
+          "eli5": "Many states share water from one big river, and there isn't enough. Southern California saved extra water, like a piggy bank, and can share it this time.",
+          "why": "Helps protect Southern California tap water supplies during the Colorado River shortage.",
           "more": {
             "points": [
-              "The California Department of Technology said it found more systems by questioning agencies more closely.",
-              "The law requiring the inventory excludes the courts and the University of California.",
-              "A bill introduced last week would reform how the annual AI inventory is done."
+              "The 1.25 million acre-foot cut is enough water to supply roughly five million households.",
+              "District officials urged all seven river states to adopt similar conservation, including paying farmers and ranchers to use less water."
             ],
-            "background": "A state law requires an annual inventory of high-risk automated decision systems used by agencies. The first report found none among nearly 200 agencies that responded; a 2026 report named six.",
-            "next": "Oversight hearings are expected in the coming weeks."
+            "background": "Seven Western states use the Colorado River. The federal government is requiring the Lower Basin states, at the end of the river, to give up 1.25 million acre-feet of water.",
+            "next": "The seven states are set to return to negotiations in January over cuts in 2029, the Interior Department said."
           },
           "terms": [
             {
-              "term": "Automated decision system",
-              "def": "A computer program that helps make or makes decisions about people, such as eligibility for services."
+              "term": "Acre-foot",
+              "def": "The amount of water that would cover one acre one foot deep, about 326,000 gallons."
             }
           ],
           "sources": [
             {
-              "name": "CalMatters",
-              "url": "https://calmatters.org/economy/technology/2026/12/california-lawmakers-to-probe-risky-ai/"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis"
             },
             {
-              "name": "inewsource",
-              "url": "https://inewsource.org/2026/12/23/san-diego-california-lawmakers-ai-use/"
+              "name": "KPBS",
+              "url": "https://www.kpbs.org/news/environment/2026/12/24/california-encourages-colorado-river-states-to-follow-its-lead"
             }
           ]
         },
         {
-          "id": "minimum-wage-2027",
-          "headline": "California minimum wage rises to $17.40 on Jan. 1",
-          "standard": "California's statewide minimum wage rises Jan. 1 to $17.40 an hour from $16.90, a 2.99% inflation adjustment, the state said. The minimum annual salary for overtime-exempt workers rises to $72,384. Some cities have higher local minimums, and fast-food workers' $20 minimum is unchanged.",
-          "plain": "The lowest hourly pay allowed in California goes up 50 cents to $17.40 on New Year's Day. Some cities require even more.",
-          "eli5": "There's a rule about the smallest amount a worker can be paid each hour. On New Year's Day, it goes up a little, like getting a slightly bigger allowance.",
-          "why": "Many low-wage California workers get a raise starting New Year's Day.",
+          "id": "chiquita-canyon-emergency",
+          "headline": "Newsom declares emergency over smoldering Chiquita Canyon Landfill",
+          "standard": "Gov. Gavin Newsom proclaimed a state of emergency in Los Angeles County on Christmas Eve over the Chiquita Canyon Landfill near Santa Clarita, where an underground heat reaction has grown since about May 2022. The order expands air monitoring, starts a health-effects study and directs a review of state landfill laws. He also declared storm emergencies in San Diego and Imperial counties.",
+          "plain": "The governor declared an emergency over a landfill near Santa Clarita that has been heating up underground for years. The state will check the air and study health effects on neighbors.",
+          "eli5": "Deep inside a big pile of trash, something is getting very hot and smelly. The governor said it's an emergency so the state can help neighbors and check the air.",
+          "why": "Nearby residents have faced odors and health worries; the order speeds state help.",
           "more": {
             "points": [
-              "San Jose's local minimum will be $19 and Mountain View's $20.25, among cities with higher rates starting Jan. 1.",
-              "The state says it will be the highest statewide minimum wage in the country; many states remain at the federal $7.25."
+              "State agencies have 90 days to expand real-time air monitoring and study odor health effects, one report said.",
+              "Newsom's office said liquid waste from the site must be treated as \"hazardous waste.\"",
+              "Supervisor Kathryn Barger welcomed the help and said the operator remains responsible; the operator denied off-site impacts were found."
             ],
-            "background": "California law adjusts the minimum wage each year for inflation. The state Department of Finance certified this increase on July 31.",
-            "next": "The new rate takes effect Friday, Jan. 1, 2027."
+            "background": "The state toxic substances department and Attorney General Rob Bonta sued the landfill's operators on Oct. 27. A small explosion at the site in November added to concerns.",
+            "next": "Hotel assistance from the landfill for affected residents is currently set to end the morning of Dec. 27."
           },
           "terms": [
             {
-              "term": "Overtime-exempt",
-              "def": "Salaried jobs that don't earn extra pay for working more than 40 hours a week."
+              "term": "Leachate",
+              "def": "Contaminated liquid that drains out of a landfill."
             }
           ],
           "sources": [
             {
-              "name": "Calif. Dept. of Industrial Relations",
-              "url": "https://dir.ca.gov/DIRNews/2026/2026-66.html"
+              "name": "Office of the Governor",
+              "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill-in-los-angeles-county/"
+            },
+            {
+              "name": "CBS Los Angeles",
+              "url": "https://www.cbsnews.com/losangeles/news/newsom-declares-state-of-emergency-for-chiquita-canyon-landfill-in-los-angeles-county/"
+            },
+            {
+              "name": "Signal (Santa Clarita)",
+              "url": "https://signalscv.com/2026/12/newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill-in-la-county/"
+            }
+          ]
+        },
+        {
+          "id": "new-laws-2027",
+          "headline": "Child marriage ban, booster seat rules among new laws Jan. 1",
+          "standard": "Hundreds of new California laws take effect Jan. 1. They include a ban on marriage for anyone under 18, a requirement that children 8 through 15 pass a fit test before riding without a booster seat, and limits on personalized feeds and autoplay video for social media users under 16.",
+          "plain": "Many new California laws start on New Year's Day. Kids under 18 can no longer marry, some older kids may need booster seats, and social apps must change for young teens.",
+          "eli5": "California made new rules that start on New Year's Day, like making sure car seat belts fit kids right and keeping some apps from showing endless videos to young teens.",
+          "why": "Parents, drivers, online users and shoppers will notice changes starting next week.",
+          "more": {
+            "points": [
+              "AB 2346 lets cities and counties set e-bike speed limits on paths and enforce a 10 mph cap on sidewalks.",
+              "AB 566 requires web browsers to offer a setting telling websites not to sell or share your personal information.",
+              "The statewide minimum wage also rises to $17.40 an hour."
+            ],
+            "background": "Counts of new laws taking effect vary by tracker, from about 280 to more than 900, depending on how they're counted. More laws start July 1, 2027.",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "KCRA",
+              "url": "https://www.kcra.com/article/new-california-laws-2027-january-1/74654913"
             },
             {
               "name": "KTVU",
-              "url": "https://www.ktvu.com/news/california-minimum-wage-increase-2027"
-            }
-          ]
-        },
-        {
-          "id": "california-jobs-november",
-          "headline": "California adds 21,500 jobs; unemployment steady at 5%",
-          "standard": "California added 21,500 nonfarm jobs in November and its unemployment rate held at 5.0%, down from 5.5% a year earlier, the Employment Development Department reported. Jobs rose by 167,500 over the past year. October's gain was revised down to 40,900.",
-          "plain": "California employers added about 21,500 jobs in November. The share of people looking for work but without a job stayed at 5%, lower than a year ago.",
-          "eli5": "California counted how many grown-ups have jobs. A bit more than last month, and fewer people are looking for work than a year ago.",
-          "why": "A steady job market helps Californians looking for work.",
-          "more": {
-            "points": [
-              "Private education and health services led job growth, according to the EDD release.",
-              "Los Angeles County's rate was 4.6% and Orange County's 3.6%.",
-              "Gov. Newsom's office said California accounted for 21.1% of the nation's net job growth through November."
-            ],
-            "background": "The state's unemployment rate fell to 5.0% in October, its lowest since November 2023. California has added an average of about 14,900 jobs a month in 2026.",
-            "next": ""
-          },
-          "terms": [
-            {
-              "term": "Nonfarm jobs",
-              "def": "Paid jobs in all industries except farming, the standard measure of employment."
-            }
-          ],
-          "sources": [
-            {
-              "name": "California EDD",
-              "url": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-november-2026/"
-            },
-            {
-              "name": "Office of the Governor",
-              "url": "https://www.gov.ca.gov/2026/12/23/california-is-an-economic-powerhouse/"
+              "url": "https://www.ktvu.com/news/new-california-laws-taking-effect-2027"
             }
           ]
         }
@@ -392,62 +404,72 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "cambria-tree-poisoning",
-          "headline": "County says someone likely poisoned trees at Cambria's Shamel Park",
-          "standard": "San Luis Obispo County Parks says several young trees at Shamel Park in Cambria appear to have been deliberately poisoned. Staff found spray patterns in near-perfect circles around every tree planted there in the past five years. The newest tree, planted Dec. 5, began dying soon after. The county is asking for tips.",
-          "plain": "Someone may be poisoning young trees at a Cambria park on purpose. County workers found odd spray rings around the trees and want help finding who did it.",
-          "eli5": "Someone may be sneaking into a park and spraying something bad on baby trees. The park workers saw dead circles of grass around them and want people to help solve the mystery.",
-          "why": "Damaged park trees cost taxpayers staff time and money to replace.",
+          "id": "oceano-infant-death",
+          "headline": "Oceano parents charged with felony child abuse in baby's death",
+          "standard": "Rebekah Davis, 36, and Mikael Nelson, 30, of Oceano were arrested Wednesday after sheriff's detectives ruled their 2½-month-old daughter's death a homicide. Davis was arrested on suspicion of murder, but prosecutors on Thursday filed felony child abuse charges against both, with an allegation of willful harm resulting in death.",
+          "plain": "An Oceano couple was arrested after investigators said their baby's death was a homicide. Prosecutors charged both with felony child abuse.",
+          "eli5": "A tiny baby in Oceano died, and investigators believe someone hurt her. Her parents were arrested, and a judge will hear the case.",
+          "why": "A serious local criminal case; the parents are presumed innocent until proven guilty.",
           "more": {
             "points": [
-              "Parks Superintendent Kali Beard said limbs were dying in an odd pattern and the grass beneath them was dying too.",
-              "The newest tree was donated by a volunteer group, but the county still pays staff time to plant it.",
-              "Tips can go to Beard at 805-781-5957."
-            ],
-            "background": "Tree poisoning has drawn national attention in recent years after a string of mysterious cases near Lake Tahoe.",
-            "next": ""
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/cambria/county-seeks-information-on-suspected-tree-poisoning-in-cambria"
-            },
-            {
-              "name": "SLO Tribune via Yahoo",
-              "url": "https://www.yahoo.com/news/articles/someone-likely-poisoned-trees-slo-230000684.html"
-            }
-          ]
-        },
-        {
-          "id": "paso-storm-drain-fire",
-          "headline": "Paso Robles storm drain fire leaves $264,000 in damage",
-          "standard": "A Dec. 7 fire inside a storm drain near Navajo Avenue and South River Road in Paso Robles damaged about 120 feet of drainpipe, with repairs estimated at nearly $264,000, the city said. The city warned the damage could lead to flooding if not repaired.",
-          "plain": "A fire inside an underground storm drain in Paso Robles damaged a long stretch of pipe. Fixing it will cost about $264,000, and the city says it could cause flooding if left alone.",
-          "eli5": "Under the street there are big pipes that carry rainwater away. One caught fire inside, and now it's broken, like a straw with a hole in it.",
-          "why": "Repairs cost city money, and the damaged drain raises flood risk during winter rains.",
-          "more": {
-            "points": [
-              "The fire sent up large amounts of black smoke and closed South River Road, KSBY reported.",
-              "The repair estimate covers roughly 120 feet of damaged storm drainpipe."
+              "Davis also faces allegations of personally inflicting great bodily injury and concealing evidence.",
+              "Nelson was initially arrested on a $300,000 child endangerment warrant.",
+              "The investigation began in July."
             ],
             "background": "",
-            "next": ""
+            "next": "Arraignment is scheduled for Monday."
           },
           "terms": [
             {
-              "term": "Storm drain",
-              "def": "Underground pipes that carry rainwater off streets to creeks or rivers."
+              "term": "Arraignment",
+              "def": "A first court hearing where charges are read and the defendant enters a plea."
             }
           ],
           "sources": [
             {
               "name": "KSBY",
-              "url": "https://ksby.com/paso-robles/paso-robles-storm-drain-fire-leaves-264k-in-damage-road-closures"
+              "url": "https://www.ksby.com/oceano/two-arrested-in-connection-with-babys-death-in-oceano-mother-charged-with-murder"
             },
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/paso-robles/storm-drain-fire-forces-closure-of-south-river-road-in-paso-robles"
+              "name": "Noozhawk",
+              "url": "https://noozhawk.com/central-coast-babys-death-ruled-a-homicide-now-the-parents-have-been-arrested"
+            },
+            {
+              "name": "Hanford Sentinel (AP)",
+              "url": "https://hanfordsentinel.com/news/national/california-parents-face-new-charges-after-arrests-on-suspicion-of-murder-in-their-baby-s/article_0dc3a4d5-a30f-5310-a5c7-a41c35ef81d5.html"
+            }
+          ]
+        },
+        {
+          "id": "oceano-dunes-night-riding",
+          "headline": "SLO County asks state to revisit nighttime riding at Oceano Dunes",
+          "standard": "SLO County supervisors voted 3-2 to send a letter asking state leaders to revisit nighttime off-highway vehicle riding at Oceano Dunes, while keeping overnight camping, New Times reported. Supervisor Jimmy Paulding pushed for it after years of noise complaints. Riding is now allowed 24 hours a day.",
+          "plain": "The county asked the state to think about limiting off-road vehicle riding at Oceano Dunes at night because neighbors complain about the noise. Camping would still be allowed.",
+          "eli5": "People ride loud dune buggies on the sand all night, and neighbors can't sleep. The county asked the state to think about a bedtime for the buggies.",
+          "why": "Could affect dune visitors and nighttime noise for Oceano residents.",
+          "more": {
+            "points": [
+              "The letter gave 10 p.m. to 6 a.m. as an example window, not a final curfew.",
+              "State Parks says the noise doesn't exceed the county's legal threshold; opponents dispute that.",
+              "Off-roading advocates say State Parks has not published nighttime noise monitoring results for the dunes."
+            ],
+            "background": "Oceano Dunes is managed by State Parks, so the county is asking state officials and lawmakers to act. Supervisors approved the amended letter on Dec. 15.",
+            "next": "It is up to state lawmakers and State Parks whether to act; no response has been reported."
+          },
+          "terms": [
+            {
+              "term": "OHV",
+              "def": "Off-highway vehicle, such as a dune buggy, ATV or dirt bike."
+            }
+          ],
+          "sources": [
+            {
+              "name": "New Times SLO",
+              "url": "https://www.newtimesslo.com/slo-county-supervisors-approach-state-leaders-for-limits-on-nighttime-ohv-riding/"
+            },
+            {
+              "name": "BlueRibbon Coalition",
+              "url": "https://blueribboncoalition.org/oceano-dunes-night-riding-could-end-under-slo-county-letter-to-sacramento/"
             }
           ]
         }
@@ -456,14 +478,19 @@
   ],
   "ahead": [
     {
-      "when": "Fri Dec 25",
-      "title": "Christmas Day",
-      "detail": "Federal holiday; most government offices, banks and stock markets are closed. Rain is possible in SLO County."
-    },
-    {
       "when": "Sat Dec 26",
       "title": "SLO County coastal flood advisory ends",
       "detail": "The king tide coastal flood advisory for the SLO County coast runs through noon."
+    },
+    {
+      "when": "Sun Dec 27",
+      "title": "Possible nor'easter",
+      "detail": "Forecasters say a new system could bring strong winds and rain or snow to the Northeast Sunday night into Monday."
+    },
+    {
+      "when": "Mon Dec 28",
+      "title": "Oceano parents' arraignment",
+      "detail": "Rebekah Davis and Mikael Nelson are scheduled to be arraigned in their infant daughter's death."
     },
     {
       "when": "Mon Dec 28",
@@ -473,7 +500,12 @@
     {
       "when": "Wed Dec 30",
       "title": "New Year's truce in Ukraine",
-      "detail": "The second of three U.S.-brokered 48-hour holiday ceasefires is scheduled to begin, running to Jan. 1."
+      "detail": "The second of three U.S.-brokered holiday ceasefires is scheduled to begin."
+    },
+    {
+      "when": "Fri Jan 1",
+      "title": "New California laws take effect",
+      "detail": "Hundreds of state laws start, including a $17.40 minimum wage and a ban on marriage under 18."
     }
   ]
 }
