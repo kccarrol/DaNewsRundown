@@ -1,6 +1,65 @@
 {
   "date": "2026-12-26",
   "generated_at": "2026-12-26T12:47:58.863Z",
+  "weather": {
+    "place": "San Luis Obispo",
+    "today": {
+      "date": "2026-12-26",
+      "rain": 91,
+      "high": 61,
+      "summary": "Light Rain",
+      "detail": "Rain. Mostly cloudy, with a high near 61. South southwest wind 5 to 15 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
+      "wind": "SSW 5 to 15 mph",
+      "low": 47,
+      "icon": "🌧️"
+    },
+    "days": [
+      {
+        "date": "2026-12-27",
+        "rain": 4,
+        "high": 68,
+        "summary": "Sunny",
+        "low": 46,
+        "icon": "☀️"
+      },
+      {
+        "date": "2026-12-28",
+        "rain": 92,
+        "high": 63,
+        "summary": "Light Rain",
+        "low": 44,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2026-12-29",
+        "rain": 100,
+        "high": 59,
+        "summary": "Light Rain",
+        "low": 55,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2026-12-30",
+        "rain": 100,
+        "high": 62,
+        "summary": "Rain",
+        "low": 56,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2026-12-31",
+        "rain": 99,
+        "high": 61,
+        "summary": "Rain",
+        "low": 49,
+        "icon": "🌧️"
+      }
+    ],
+    "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=35.2828&lon=-120.6596"
+    }
+  },
   "today": {
     "events": [
       {
