@@ -1,27 +1,22 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:48:07.373Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T12:47:58.863Z",
   "today": {
     "events": [
       {
-        "time": "All day",
-        "title": "Christmas Day",
-        "detail": "Federal holiday; government offices, banks, post offices and stock markets are closed."
-      },
-      {
-        "time": "Until about 1 PM PT",
-        "title": "Ukraine Christmas truce winds down",
-        "detail": "The first U.S.-brokered 48-hour holiday ceasefire runs until the end of Friday, Kyiv time."
+        "time": "Until noon PT",
+        "title": "SLO County coastal flood advisory",
+        "detail": "The king tide coastal flood advisory for the SLO County coast ends at noon; high surf advisories run until 4 p.m. Monday."
       },
       {
         "time": "All day",
-        "title": "Storm's final act in the Northeast",
-        "detail": "Rain and possible snowflakes wind down in the Northeast as Great Lakes snow tapers off."
+        "title": "PCH closed near county line",
+        "detail": "Pacific Coast Highway stays fully closed between Las Posas Road and Sycamore Canyon Road after a landslide, with no reopening date."
       }
     ],
     "on_this_day": {
       "year": "1776",
-      "text": "George Washington led Continental Army troops across the icy Delaware River on Christmas night before a surprise attack on Trenton, New Jersey."
+      "text": "Washington's troops defeated Hessian forces at the Battle of Trenton, a morale-boosting win for the American Revolution."
     }
   },
   "sections": [
@@ -30,150 +25,20 @@
       "title": "United States",
       "stories": [
         {
-          "id": "trump-will-sign-chip-bill",
-          "headline": "Trump says he will sign AI chip export limits despite concerns",
-          "standard": "President Trump told NBC News on Christmas Eve he will sign a bill limiting exports of advanced AI chips and chipmaking equipment to China, saying \"it's a bill that can cause lots of problems but I'm going to sign it.\" Days earlier he had said \"we'll see\" and warned of a trade war. China has threatened countermeasures.",
-          "plain": "Trump now says he will sign a law limiting sales of powerful computer chips to China, even though he worries it could cause problems. China says it will push back.",
-          "eli5": "Congress made a rule about not sharing the best computer chips with China. The president first wasn't sure, but now he says he'll sign it, like a parent agreeing to a new house rule.",
-          "why": "Could affect tech stocks, retirement accounts and prices on electronics if trade tensions rise.",
+          "id": "noreaster-after-christmas",
+          "headline": "Nor'easter to hit Northeast as Christmas storm outages linger",
+          "standard": "A nor'easter is expected to form near the Delmarva Peninsula Sunday night and strengthen toward New England on Monday, bringing wind-driven rain to coastal cities and 6 to 12 inches of snow in parts of upstate New York and northern New England. Christmas Day storms left more than 130,000 without power in Maine.",
+          "plain": "Another strong storm is coming to the Northeast early next week, with heavy rain on the coast and snow inland, right after a Christmas storm knocked out power.",
+          "eli5": "Right after one big storm, another is coming to the Northeast, like a second wave at the beach. Cities will get rain, and mountain towns may get lots of snow.",
+          "why": "Could disrupt return trips after Christmas; check flights and roads Sunday through Tuesday.",
           "more": {
             "points": [
-              "Trump said he would sign it \"soon, as it gets sent to me\" and \"I'm not going to do a veto.\"",
-              "The bill would also tighten safeguards against chip smuggling and give Congress more oversight of export licenses.",
-              "The U.S. and China agreed this week to extend their trade truce to July 10."
+              "AccuWeather forecast peak gusts up to 75 mph; FOX Weather predicted 40 to 50 mph gusts along the coast.",
+              "Heavy rain could bring flash flooding to the Mid-Atlantic and Northeast.",
+              "Christmas Day storms caused more than 360 U.S. flight cancellations and about 1,900 delays."
             ],
-            "background": "The Senate passed the Export Controls Modernization Act unanimously, and the House approved it 331-0 on Dec. 21. Trump had told The Wall Street Journal the bill could harm the U.S. chip industry and spark a trade war.",
-            "next": "The bill becomes law once Trump signs it. Watch for China's response."
-          },
-          "terms": [
-            {
-              "term": "Export controls",
-              "def": "Government rules that limit which products can be sold to other countries."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Quartz",
-              "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
-            },
-            {
-              "name": "Fox Business",
-              "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
-            },
-            {
-              "name": "Yahoo News",
-              "url": "https://www.yahoo.com/news/politics/articles/trump-says-sign-ai-chip-202744897.html"
-            }
-          ]
-        },
-        {
-          "id": "ice-detainee-locator",
-          "headline": "Judge orders ICE to restore detainees to its online locator",
-          "standard": "U.S. District Judge Allison Burroughs in Boston on Thursday ordered ICE to pause a policy of dropping detainees with final deportation orders from its public Online Detainee Locator. She said the unannounced change hid thousands of people. Plaintiffs estimated it removed about 32% of people in ICE custody, likely over 20,000.",
-          "plain": "A judge told immigration officials to put back thousands of detained people they had removed from a public website that families and lawyers use to find them.",
-          "eli5": "There's a website that shows where people held by immigration officers are. Some names were taken off. A judge said put them back so families can find their loved ones.",
-          "why": "Helps families and lawyers locate detained relatives before they are deported.",
-          "more": {
-            "points": [
-              "The judge wrote that other ways to find detainees \"are often delayed, unreliable, or ineffective in practice, resulting in harm.\"",
-              "DHS argued courts shouldn't interfere with how the executive branch runs itself.",
-              "The order does not cancel removal orders, stop deportations or require anyone's release."
-            ],
-            "background": "ICE began leaving people with final removal orders off the locator in September. Four legal service providers sued on Oct. 28.",
-            "next": "The government can appeal to the First Circuit; the lawsuit continues."
-          },
-          "terms": [
-            {
-              "term": "Final removal order",
-              "def": "A completed legal decision that a person must be deported."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Boston Globe",
-              "url": "https://bostonglobe.com/2026/12/24/metro/ice-detainees-locations-dhs-immigration"
-            },
-            {
-              "name": "SFGATE (AP)",
-              "url": "https://www.sfgate.com/news/article/a-judge-orders-ice-to-restore-detainee-locations-22597045.php"
-            }
-          ]
-        },
-        {
-          "id": "pentagon-deportation-flights",
-          "headline": "Pentagon approves up to nine military flights a week for deportations",
-          "standard": "The Pentagon approved up to nine military flights a week to support immigration enforcement, with 800 flight hours through September 2027, according to a December memo obtained by AP. The military would pay for up to six weekly flights within the U.S. A separate memo approved up to 5,000 National Guard troops for support at ICE facilities.",
-          "plain": "The military will fly up to nine planes a week to help move detained immigrants, a government memo shows. National Guard troops will also help at immigration detention sites.",
-          "eli5": "The army's airplanes will help immigration officers move people they've detained, like extra buses added to a busy route.",
-          "why": "Expands the military's role in immigration enforcement and uses defense funds.",
-          "more": {
-            "points": [
-              "The memo bars putting minors, pregnant people or those with serious medical or psychological conditions on military planes.",
-              "Military Times reported flights would connect U.S. facilities with ICE's deportation hub in Honduras.",
-              "The Pentagon declined to discuss internal documents."
-            ],
-            "background": "Military deportation flights paused in September 2025 and resumed in June 2026. The National Guard memo, approved in September, covers administrative and processing work.",
-            "next": ""
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
-            },
-            {
-              "name": "Military Times",
-              "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
-            },
-            {
-              "name": "Courthouse News (AP)",
-              "url": "https://www.courthousenews.com/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say"
-            }
-          ]
-        },
-        {
-          "id": "interior-reorganization",
-          "headline": "Democrats seek to halt overhaul of national parks, public lands agencies",
-          "standard": "Sen. Jeff Merkley and Rep. Chellie Pingree, top Democrats on Interior funding panels, asked Interior Secretary Doug Burgum to halt a reorganization of four agencies overseeing parks, wildlife and public lands. The plan would affect almost 8,800 employees. Burgum says it streamlines an \"outdated bureaucracy\"; critics say it weakens care of parks.",
-          "plain": "Two Democratic leaders want the Interior Department to stop reshaping the agencies that run national parks and public lands until Congress gets answers.",
-          "eli5": "The government wants to rearrange the teams that take care of national parks. Some lawmakers said, \"Wait, tell us why first,\" like asking before moving furniture around.",
-          "why": "Changes could affect national park visits, wildlife protection and drilling or grazing rules.",
-          "more": {
-            "points": [
-              "The lawmakers argue reorganizations need committee approval and asked for the plan's cost and justification.",
-              "They cited a federal law barring agency funding from being \"reprogrammed\" for other purposes.",
-              "Burgum announced the plan Monday and says it will benefit taxpayers."
-            ],
-            "background": "The Interior Department oversees agencies including the National Park Service. Critics say recent changes have hurt the government's ability to manage parks, drilling, grazing and recreation on public lands.",
-            "next": "The administration has not publicly responded to the letter."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "ABC News (AP)",
-              "url": "https://abcnews.com/US/wireStory/democrats-seek-halt-trumps-overhaul-agencies-oversee-national-139154404"
-            },
-            {
-              "name": "Bangor Daily News (AP)",
-              "url": "https://www.bangordailynews.com/2026/12/23/nation/democrats-seek-to-halt-trumps-overhaul-of-agencies-that-oversee-national-parks-wildlife-and-energy/"
-            }
-          ]
-        },
-        {
-          "id": "christmas-storm-outages",
-          "headline": "Christmas storm leaves about 200,000 without power in Northeast",
-          "standard": "A storm drenched the Northeast on Christmas Eve, leaving roughly 200,000 customers without power, with Connecticut and Maine hardest hit. About 7,400 U.S. flights were delayed and more than 740 canceled Christmas Day. Parts of western New York could see up to 2 feet of snow by Friday morning.",
-          "plain": "A big storm brought heavy rain and wind to the Northeast, knocking out power for about 200,000 homes and delaying thousands of Christmas flights.",
-          "eli5": "A huge storm brought lots of rain and wind on Christmas Eve. Some houses lost their lights, and some planes had to wait, like when recess is moved inside because of rain.",
-          "why": "Travelers heading home after Christmas should check flights and road conditions.",
-          "more": {
-            "points": [
-              "Connecticut had more than 45,000 homes and businesses without power at one point, the most of any state.",
-              "More than 4,000 customers were out on Cape Cod early Christmas morning.",
-              "Snow in the Midwest and Great Lakes was expected to end by Saturday."
-            ],
-            "background": "The storm crossed the country over the past week, first hitting the Pacific Northwest, then bringing snow to the Midwest and heavy rain to the East Coast during the year's busiest travel stretch.",
-            "next": "Forecasters say a new system could strengthen into a nor'easter Sunday night and Monday."
+            "background": "A storm crossed the country over the past week, hitting the Pacific Northwest first and then soaking the East Coast on Christmas Eve, knocking out power to roughly 200,000 customers.",
+            "next": "Rain is expected to last into Tuesday, with dry weather returning to much of the Northeast for New Year's Eve."
           },
           "terms": [
             {
@@ -183,12 +48,134 @@
           ],
           "sources": [
             {
-              "name": "WISN (Hearst)",
-              "url": "https://www.wisn.com/article/winter-storm-flooding-outages-northeast-disrupt-flights-nationwide/74792864"
+              "name": "Fox Weather",
+              "url": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
             },
             {
-              "name": "Fox Weather",
-              "url": "https://foxweather.com/weather-news/northeast-drenched-christmas-storm-flooding-winds-disrupt-travel"
+              "name": "AccuWeather via Yahoo",
+              "url": "https://www.yahoo.com/news/weather-news/articles/nasty-noreaster-unleash-wind-driven-185057664.html"
+            }
+          ]
+        },
+        {
+          "id": "warship-off-cuba",
+          "headline": "U.S. Navy ship spotted off Cuba as Trump weighs military options",
+          "standard": "Reuters verified video, filmed by cruise passengers on Christmas Eve, showing the USS Hershel \"Woody\" Williams about 12 km off Cuba's coast. U.S. Southern Command has not said what the ship was doing. President Trump has said he will decide within \"the next couple of weeks\" whether military action against Cuba is necessary.",
+          "plain": "A U.S. Navy ship was seen near Cuba's coast as Trump says he'll soon decide whether to take military action there. The military hasn't said why the ship was there.",
+          "eli5": "People on a cruise ship saw a big Navy ship near Cuba. The president is deciding whether to use the military there, and lots of people are watching closely.",
+          "why": "Any U.S. military action against Cuba could affect American troops, migration and the region.",
+          "more": {
+            "points": [
+              "Reuters matched the ship's stern and deck to archive images; passengers reported helicopters on deck.",
+              "The U.S. military has held maritime and amphibious drills in the Caribbean, including near Guantánamo Bay, and Cuba has updated its defense plans.",
+              "Trump told NBC the U.S. would not let Cuba have weapons that could threaten the United States."
+            ],
+            "background": "The Wall Street Journal reported this week that Trump is weighing options from targeting Cuban officials to striking military assets, while Secretary of State Marco Rubio and other advisers urged caution.",
+            "next": "Trump's own timeline points to a decision in early January."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "France 24 (Reuters)",
+              "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+            }
+          ]
+        },
+        {
+          "id": "epstein-files-doj-garcia",
+          "headline": "Justice Department rejects Democrat's demand for more Epstein records",
+          "standard": "The Justice Department on Thursday rejected Rep. Robert Garcia's request to give House Oversight staff more Epstein records, offering reading-room access instead. Garcia, the panel's incoming chair, accused the department of withholding 2.5 million pages and called it a \"cover-up\"; the department called that \"performative political theatre.\"",
+          "plain": "A top House Democrat says the Justice Department is hiding millions of pages of Epstein files. The department refused to hand them over and says he can read them in a special room.",
+          "eli5": "Lawmakers asked for a big stack of papers about a crime case. The people holding the papers said, \"You can read them here, but you can't take copies,\" and now they're arguing.",
+          "why": "Tests a new law meant to force public release of Epstein-related government records.",
+          "more": {
+            "points": [
+              "Associate Attorney General Stanley Woodward said many documents collected were unrelated to the Epstein investigations.",
+              "The department said Garcia had visited the reading room twice in 11 months.",
+              "The new law lets victims, state officials and members of Congress sue the department if it doesn't comply."
+            ],
+            "background": "Congress passed the Epstein Files Transparency Act II over President Trump's veto, 415-5 in the House and 98-1 in the Senate.",
+            "next": "Democrats have promised subpoenas, hearings and possible contempt proceedings once they take the House majority in January."
+          },
+          "terms": [
+            {
+              "term": "Contempt of Congress",
+              "def": "A finding that someone illegally refused to cooperate with a congressional investigation."
+            }
+          ],
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+            },
+            {
+              "name": "KCRA",
+              "url": "https://www.kcra.com/article/democrats-doj-epstein-files-fight-christmas-eve/74794357"
+            }
+          ]
+        },
+        {
+          "id": "apa-accreditation-limits",
+          "headline": "Education Department restricts psychology accreditor over antisemitism",
+          "standard": "The Education Department barred the American Psychological Association's accreditation arm from accrediting new programs for 12 months, saying it failed to address antisemitism allegations in programs it oversees. The commission keeps its federal recognition but must survey members quarterly and certify compliance monthly. The APA condemned antisemitism but disputed that it is widespread in its programs.",
+          "plain": "The government stopped the main group that approves psychology training programs from approving new ones for a year, citing complaints about antisemitism.",
+          "eli5": "A group checks whether schools that train psychologists are doing a good job. The government told it to pause approving new schools for a year because of complaints about unfair treatment of Jewish students.",
+          "why": "New psychology training programs, and future therapists, could face delays in approval.",
+          "more": {
+            "points": [
+              "Dozens of programs with pending applications are affected by the freeze.",
+              "A federal advisory panel voted 7-4 in September to recommend suspending the accreditor's recognition for a year.",
+              "The move came two weeks after the department revoked federal recognition of the American Bar Association's accrediting arm."
+            ],
+            "background": "The APA had urged the department to keep the commission's federal recognition, warning that losing it could jeopardize some federal grants for psychology training.",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "Accreditation",
+              "def": "An official approval that a school or program meets quality standards."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Inside Higher Ed",
+              "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/us-restricts-psych-associations-accreditation-arm-due-to-handling-of-antisemitism/"
+            }
+          ]
+        },
+        {
+          "id": "reston-doctor-attack",
+          "headline": "Virginia doctor shot and beaten by ex-patient, police say",
+          "standard": "A 42-year-old doctor was shot in the back and beaten with a hammer outside Reston Hospital Center in Virginia on Christmas Eve, allegedly by a former patient who waited hours for him, police said. Jonathan John Heiser, 58, faces charges including malicious wounding. Police found an apparent manifesto blaming the doctor for complications in his recovery.",
+          "plain": "A man police say was an unhappy former patient attacked a doctor outside a Virginia hospital. The doctor is in critical but stable condition.",
+          "eli5": "A man who was angry about his medical care hurt a doctor in a hospital parking lot. Police caught him, and the doctor is being cared for.",
+          "why": "Adds to concerns about violence against health care workers.",
+          "more": {
+            "points": [
+              "Police said he shot the doctor from his car around 3:45 p.m., then got out and attacked him with a small hammer.",
+              "Officers found several guns and the manifesto at his Loudoun County home; it named others he had grievances against, police said.",
+              "Charges also include use of a firearm in a felony and shooting from a vehicle."
+            ],
+            "background": "Details come from early police briefings and may be revised. The suspect is presumed innocent until proven guilty.",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "FFXnow",
+              "url": "https://www.ffxnow.com/2026/12/24/new-man-who-shot-reston-hospital-doctor-lay-in-wait-left-manifesto-fcpd-says/"
+            },
+            {
+              "name": "FOX 5 DC",
+              "url": "https://www.fox5dc.com/news/reston-hospital-shooting-suspect-was-disgruntled-patient-waited-5-hours-attack-doctor-police"
             }
           ]
         }
@@ -199,98 +186,104 @@
       "title": "World",
       "stories": [
         {
-          "id": "pope-leo-christmas",
-          "headline": "Pope Leo's Christmas message decries war's toll and urges 'wake-up' on AI",
-          "standard": "Pope Leo XIV, in his Christmas \"Urbi et Orbi\" message from St. Peter's Basilica, decried the suffering of civilians in Sudan, Ukraine and Gaza, saying people in Gaza were not receiving enough aid, Reuters reported. He also urged the world to \"wake up\" to the risks of artificial intelligence.",
-          "plain": "On Christmas, Pope Leo asked the world to help people suffering in wars in Sudan, Ukraine and Gaza. He also warned people to think carefully about AI.",
-          "eli5": "The pope, leader of the Catholic Church, gave a Christmas talk. He asked people to help kids hurt by wars and to be careful with smart computers.",
-          "why": "Draws attention to civilians in wars the U.S. is involved in or helps fund.",
+          "id": "kyiv-struck-after-truce",
+          "headline": "Russia strikes Kyiv within an hour of Christmas truce ending",
+          "standard": "Russia launched missiles and drones at Kyiv about an hour after the 48-hour Christmas ceasefire expired Friday, killing one person, wounding 13 and cutting power and water to parts of the capital, Ukrainian officials said. Ukraine's air force reported ballistic missiles and 73 drones, 56 of them shot down.",
+          "plain": "Right after the Christmas ceasefire ended, Russia attacked Kyiv again. One person died, 13 were hurt, and some neighborhoods lost power and water.",
+          "eli5": "The two sides took a Christmas break from fighting. As soon as the break ended, Russia attacked again, like a game restarting the second the timeout clock ran out.",
+          "why": "Shows the limits of short holiday truces in a war the U.S. is trying to end.",
           "more": {
             "points": [
-              "He said the pace of technology \"demands an awakening of our consciences,\" NPR reported.",
-              "He quoted St. Leo the Great: \"The Lord's birth is the birth of peace.\"",
-              "In his Christmas Eve sermon, he compared today's tensions to the height of the Cold War."
+              "Russia's Defense Ministry said it hit a combined heat and power plant in Kyiv.",
+              "Russia had rejected calls from Ukraine and European countries to extend the truce.",
+              "During the pause, both sides reported clashes and drone attacks along the front."
             ],
-            "background": "\"Urbi et Orbi\" means \"to the city and the world.\" This is Leo XIV's second Christmas leading the Catholic Church.",
-            "next": ""
+            "background": "The truce was the first of three U.S.-backed holiday pauses. It began late Dec. 23, hours after Russian strikes killed at least 20 people across Ukraine.",
+            "next": "A second 48-hour pause is planned around New Year's, starting Dec. 30."
           },
           "terms": [],
           "sources": [
             {
-              "name": "U.S. News (Reuters)",
-              "url": "https://www.usnews.com/news/world/articles/2026-12-25/pope-leo-sounds-alarm-about-ai-in-christmas-sermon"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
             },
             {
-              "name": "NPR",
-              "url": "https://www.ualrpublicradio.org/npr-news/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message"
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
             },
             {
-              "name": "France 24",
-              "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
             }
           ]
         },
         {
-          "id": "truce-violations",
-          "headline": "Ukraine and Russia trade accusations as Christmas truce mostly holds",
-          "standard": "The 48-hour Christmas ceasefire appeared to be broadly holding, with Ukraine saying Russia launched no missiles, long-range drones or glide bombs. Both sides accused each other of front-line violations, and Ukrainian police said Russian attacks killed two people in Donetsk on Christmas Eve. The Kremlin rejected calls to extend the truce.",
-          "plain": "The holiday ceasefire mostly held, with no big missile attacks. But both sides say the other broke the rules along the front lines, and Russia won't make it longer.",
-          "eli5": "The two sides agreed to a Christmas timeout. Mostly it worked, but each side says the other snuck in a few pokes along the edge.",
-          "why": "A holding truce could build momentum for U.S.-led peace talks.",
+          "id": "finland-downs-missile",
+          "headline": "Finland says it likely shot down an armed Russian cruise missile",
+          "standard": "Finnish fighter jets shot down an object over central Finland on Wednesday that President Alexander Stubb said was \"highly likely a Russian KH-101 cruise missile and it contained explosives.\" Finland summoned Russia's ambassador. Stubb said there was no evidence Finland was deliberately targeted; NATO and the EU condemned the incursion.",
+          "plain": "Finland shot down what it says was probably a Russian missile carrying explosives. Finland demanded an explanation from Russia.",
+          "eli5": "A flying bomb from Russia went into Finland's sky by mistake or on purpose. Finland's planes knocked it down before it could hurt anyone.",
+          "why": "A Russian missile entering NATO territory raises risks for the alliance, which includes the U.S.",
           "more": {
             "points": [
-              "Russia's Defense Ministry claimed 3,210 Ukrainian violations in 24 hours; neither side's numbers were independently verified.",
-              "Zelenskyy said \"virtually all the violations have occurred in frontline communities and along the line of contact.\"",
-              "The Kremlin said Putin had not received \"any concrete proposals\" to prolong the truce."
+              "Stubb said the missile was heading toward the Haapajärvi ammunition depot, one reason it was shot down.",
+              "The jets fired without seeing it, since it was flying in cloud; nobody was hurt.",
+              "If confirmed, it would be the first interception of a Russian cruise missile in the Nordic-Baltic region since Russia's full-scale invasion of Ukraine in 2022."
             ],
-            "background": "The truce began late Dec. 23 after Russian strikes killed at least 20 people across Ukraine. It is the first of three U.S.-brokered holiday pauses.",
-            "next": "The truce ends Friday. More pauses are planned around New Year's Eve and Orthodox Christmas in January."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
-            },
-            {
-              "name": "PBS NewsHour",
-              "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
-            },
-            {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
-            }
-          ]
-        },
-        {
-          "id": "sudan-blue-nile-displacement",
-          "headline": "Fighting in Sudan's Blue Nile state drives a surge in displacement, UN says",
-          "standard": "The number of people displaced inside Sudan's southeastern Blue Nile state has jumped by more than 50% since late November, when about 251,000 were recorded, UN News reported. The UN's humanitarian coordinator called for more international support as fighting spreads.",
-          "plain": "More and more people in Sudan's Blue Nile region are fleeing their homes because of fighting. The UN says the number jumped by more than half in a month and asked for more help.",
-          "eli5": "In Sudan, a war is making many families leave their homes to stay safe. Many more had to move this month, and the UN is asking other countries to help.",
-          "why": "Shows the human cost of a war that keeps spreading across Sudan.",
-          "more": {
-            "points": [
-              "Blue Nile state hosted more than 553,000 displaced people at the end of November, the UN said.",
-              "Pope Leo also named Sudan among the conflicts he decried in his Christmas message."
-            ],
-            "background": "Sudan's army and the paramilitary Rapid Support Forces are fighting a war that has driven millions of people from their homes.",
-            "next": ""
+            "background": "NATO and the EU condemned the incursion. Finland says the identification is preliminary and under technical investigation.",
+            "next": "Finland's investigation continues; it is awaiting Russia's explanation."
           },
           "terms": [
             {
-              "term": "Displaced",
-              "def": "Forced to leave home, often to escape fighting, while staying inside the country."
+              "term": "Cruise missile",
+              "def": "A guided missile that flies low like a small jet plane to hit a target."
             }
           ],
           "sources": [
             {
-              "name": "UN News",
-              "url": "https://news.un.org/en/node/386502"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
             },
             {
-              "name": "AP via ClickOnDetroit",
-              "url": "https://www.clickondetroit.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+            },
+            {
+              "name": "Times of Israel (AFP)",
+              "url": "https://www.timesofisrael.com/finland-says-downed-object-highly-likely-russian-cruise-missile/"
+            }
+          ]
+        },
+        {
+          "id": "china-chip-bill-countermeasures",
+          "headline": "China vows 'resolute countermeasures' as Trump plans to sign chip bill",
+          "standard": "China's Foreign Ministry called a U.S. bill restricting advanced AI chip exports a \"serious departure\" from understandings between Presidents Xi and Trump and promised \"resolute countermeasures\" if it goes ahead. Trump said Thursday he would sign it despite concerns. As of Saturday, no signing had been reported.",
+          "plain": "China warned it will strike back if the U.S. limits sales of powerful computer chips to China. Trump says he'll sign the bill anyway.",
+          "eli5": "America made a rule about not sharing its best computer chips with China. China says if that happens, it will make its own rules to push back.",
+          "why": "Retaliation could raise prices on electronics and hurt U.S. companies that sell to China.",
+          "more": {
+            "points": [
+              "The bill adds a 15-day notice to Congress for certain exports to restricted companies, chip-tracking technology and higher fines.",
+              "Reuters reported this week that China is weighing new limits on rare earth exports, minerals used in electronics.",
+              "The U.S. and China just extended their trade truce to July 10."
+            ],
+            "background": "Congress passed the Export Controls Modernization Act unanimously in the Senate and 331-0 in the House. Trump earlier warned it could spark \"a large-scale trade war.\"",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "Countermeasures",
+              "def": "Actions a country takes to respond to or offset another country's policy."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Washington Times",
+              "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"
             }
           ]
         }
@@ -301,99 +294,105 @@
       "title": "California",
       "stories": [
         {
-          "id": "colorado-river-mwd",
-          "headline": "Southern California says it can cover most of a Colorado River cut, for now",
-          "standard": "The Metropolitan Water District of Southern California says it has enough surplus to absorb 818,000 acre-feet of the 1.25 million acre-foot cut the federal government requires of Lower Basin states, NPR reported. Officials called it a one-time contribution made possible by wet conditions and Northern California supplies.",
-          "plain": "Southern California's biggest water agency says it has extra water saved up and can handle most of a required cut in Colorado River water, but only once.",
-          "eli5": "Many states share water from one big river, and there isn't enough. Southern California saved extra water, like a piggy bank, and can share it this time.",
-          "why": "Helps protect Southern California tap water supplies during the Colorado River shortage.",
+          "id": "pch-landslide",
+          "headline": "Landslide shuts Pacific Coast Highway near LA-Ventura line",
+          "standard": "A Christmas Eve landslide buried Pacific Coast Highway near Sycamore Cove Beach, and Caltrans has fully closed the road between Las Posas Road and Sycamore Canyon Road in Ventura County. Caltrans says slope movement makes it unsafe for crews to clear debris and gave no reopening date. No injuries were reported.",
+          "plain": "A hillside slid onto the coast highway between Malibu and Oxnard on Christmas Eve. The road is closed with no reopening date because the slope is still moving.",
+          "eli5": "A big pile of dirt and rocks slid down a hill and covered the beach road. Workers can't clean it up yet because the hill is still wiggly, like loose sand.",
+          "why": "Drivers between Ventura County and Malibu need detours, possibly for a long time.",
           "more": {
             "points": [
-              "The 1.25 million acre-foot cut is enough water to supply roughly five million households.",
-              "District officials urged all seven river states to adopt similar conservation, including paying farmers and ranchers to use less water."
+              "Rocks, dirt and debris hit the road just before 11 p.m. Thursday, Caltrans said; some fell into the ocean.",
+              "Geotechnical engineers are assessing the slope's stability.",
+              "Caltrans warned rain could destabilize the slope further."
             ],
-            "background": "Seven Western states use the Colorado River. The federal government is requiring the Lower Basin states, at the end of the river, to give up 1.25 million acre-feet of water.",
-            "next": "The seven states are set to return to negotiations in January over cuts in 2029, the Interior Department said."
+            "background": "",
+            "next": "The road stays closed until crews determine removing material won't cause more sliding. Heavy rain forecast next week could complicate work."
           },
           "terms": [
             {
-              "term": "Acre-foot",
-              "def": "The amount of water that would cover one acre one foot deep, about 326,000 gallons."
+              "term": "Caltrans",
+              "def": "The California Department of Transportation, which runs state highways."
             }
           ],
           "sources": [
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis"
+              "name": "ABC7 Los Angeles",
+              "url": "https://abc7.com/post/landslide-forces-emergency-full-closure-pacific-coast-highway-malibu-caltrans-says/20195567/"
             },
             {
-              "name": "KPBS",
-              "url": "https://www.kpbs.org/news/environment/2026/12/24/california-encourages-colorado-river-states-to-follow-its-lead"
+              "name": "CBS Los Angeles",
+              "url": "https://www.cbsnews.com/losangeles/news/pch-los-angeles-ventura-county-line-is-closed-landslide/"
+            },
+            {
+              "name": "KCLU",
+              "url": "https://kclu.org/2026-12-25/landslide-closes-the-pacifc-coast-highway-between-ventura-and-los-angeles-counties"
             }
           ]
         },
         {
-          "id": "chiquita-canyon-emergency",
-          "headline": "Newsom declares emergency over smoldering Chiquita Canyon Landfill",
-          "standard": "Gov. Gavin Newsom proclaimed a state of emergency in Los Angeles County on Christmas Eve over the Chiquita Canyon Landfill near Santa Clarita, where an underground heat reaction has grown since about May 2022. The order expands air monitoring, starts a health-effects study and directs a review of state landfill laws. He also declared storm emergencies in San Diego and Imperial counties.",
-          "plain": "The governor declared an emergency over a landfill near Santa Clarita that has been heating up underground for years. The state will check the air and study health effects on neighbors.",
-          "eli5": "Deep inside a big pile of trash, something is getting very hot and smelly. The governor said it's an emergency so the state can help neighbors and check the air.",
-          "why": "Nearby residents have faced odors and health worries; the order speeds state help.",
+          "id": "atmospheric-river-new-year",
+          "headline": "'Rain train' of atmospheric rivers to soak California through New Year's",
+          "standard": "Forecasters warn a series of atmospheric rivers will bring prolonged rain to California to close out 2026, starting on the Central Coast Monday night before spreading to Los Angeles and Ventura counties. The National Weather Service warns of possible flooding and mudslides Wednesday through Saturday, with some forecasts calling for 3 to 6 inches at lower elevations.",
+          "plain": "Several big storms are lined up to bring days of heavy rain to California next week, starting on the Central Coast Monday night. Flooding and mudslides are possible.",
+          "eli5": "A line of rainstorms is heading toward California, one after another like train cars. It may rain for days, so people should get ready for puddles and floods.",
+          "why": "Could flood roads and cause mudslides, and may bring rain to New Year's events like the Rose Parade.",
           "more": {
             "points": [
-              "State agencies have 90 days to expand real-time air monitoring and study odor health effects, one report said.",
-              "Newsom's office said liquid waste from the site must be treated as \"hazardous waste.\"",
-              "Supervisor Kathryn Barger welcomed the help and said the operator remains responsible; the operator denied off-site impacts were found."
+              "Wednesday and Thursday look wettest, though timing could change.",
+              "The storms are expected to be warm, with snow levels at or above 8,000 feet.",
+              "Los Angeles County forecasters put the chance of rain on New Year's Eve and Day at 60% to 80%."
             ],
-            "background": "The state toxic substances department and Attorney General Rob Bonta sued the landfill's operators on Oct. 27. A small explosion at the site in November added to concerns.",
-            "next": "Hotel assistance from the landfill for affected residents is currently set to end the morning of Dec. 27."
+            "background": "Atmospheric rivers have already brought flooding to parts of Southern California this month, prompting state emergency declarations in several counties.",
+            "next": "Rain is set to begin on the Central Coast Monday night; the NWS says its outlook could shift."
           },
           "terms": [
             {
-              "term": "Leachate",
-              "def": "Contaminated liquid that drains out of a landfill."
+              "term": "Atmospheric river",
+              "def": "A long, narrow band of moisture in the sky that can dump heavy rain or snow."
+            }
+          ],
+          "sources": [
+            {
+              "name": "KTLA",
+              "url": "https://ktla.com/news/california/california-atmospheric-river-storms/"
+            },
+            {
+              "name": "KTLA",
+              "url": "https://ktla.com/news/california/southern-california-atmospheric-river/"
+            }
+          ]
+        },
+        {
+          "id": "high-speed-rail-track",
+          "headline": "California high-speed rail begins track installation in Kern County",
+          "standard": "California has begun installing the track system for its high-speed rail line in Kern County, Gov. Gavin Newsom's office said. Crews have laid ballast, concrete ties and cable troughs near Wasco, but the steel rail itself, made in Pueblo, Colorado, is still in final testing and is due in early 2027.",
+          "plain": "Work has started on the base for California's bullet train tracks in the Central Valley. The steel rails won't arrive until early next year.",
+          "eli5": "California is building a super-fast train. Workers are putting down the gravel and wooden-like blocks the rails sit on, and the shiny metal rails come next year.",
+          "why": "A long-delayed project funded partly by state taxpayers reaches a new construction stage.",
+          "more": {
+            "points": [
+              "One report puts the work at about 1.5 miles of track bed and 4.3 miles of cable along the 119-mile Central Valley section.",
+              "The state is buying track materials directly for up to $507.1 million under Buy America rules.",
+              "The rail's arrival is later than the rail authority had planned, one outlet noted."
+            ],
+            "background": "The project has faced years of delays. Earlier this month, officials acknowledged no rail would be laid in 2026; the staging site near Wasco was completed in February.",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "Ballast",
+              "def": "Crushed rock that holds railroad ties in place and drains water."
             }
           ],
           "sources": [
             {
               "name": "Office of the Governor",
-              "url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill-in-los-angeles-county/"
+              "url": "https://www.gov.ca.gov/2026/12/23/governor-newsom-advances-nations-first-high-speed-rail-into-next-phase-of-construction-with-track-installation/"
             },
             {
-              "name": "CBS Los Angeles",
-              "url": "https://www.cbsnews.com/losangeles/news/newsom-declares-state-of-emergency-for-chiquita-canyon-landfill-in-los-angeles-county/"
-            },
-            {
-              "name": "Signal (Santa Clarita)",
-              "url": "https://signalscv.com/2026/12/newsom-proclaims-state-of-emergency-for-chiquita-canyon-landfill-in-la-county/"
-            }
-          ]
-        },
-        {
-          "id": "new-laws-2027",
-          "headline": "Child marriage ban, booster seat rules among new laws Jan. 1",
-          "standard": "Hundreds of new California laws take effect Jan. 1. They include a ban on marriage for anyone under 18, a requirement that children 8 through 15 pass a fit test before riding without a booster seat, and limits on personalized feeds and autoplay video for social media users under 16.",
-          "plain": "Many new California laws start on New Year's Day. Kids under 18 can no longer marry, some older kids may need booster seats, and social apps must change for young teens.",
-          "eli5": "California made new rules that start on New Year's Day, like making sure car seat belts fit kids right and keeping some apps from showing endless videos to young teens.",
-          "why": "Parents, drivers, online users and shoppers will notice changes starting next week.",
-          "more": {
-            "points": [
-              "AB 2346 lets cities and counties set e-bike speed limits on paths and enforce a 10 mph cap on sidewalks.",
-              "AB 566 requires web browsers to offer a setting telling websites not to sell or share your personal information.",
-              "The statewide minimum wage also rises to $17.40 an hour."
-            ],
-            "background": "Counts of new laws taking effect vary by tracker, from about 280 to more than 900, depending on how they're counted. More laws start July 1, 2027.",
-            "next": ""
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "KCRA",
-              "url": "https://www.kcra.com/article/new-california-laws-2027-january-1/74654913"
-            },
-            {
-              "name": "KTVU",
-              "url": "https://www.ktvu.com/news/new-california-laws-taking-effect-2027"
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/us/articles/california-high-speed-rail-begins-110156691.html"
             }
           ]
         }
@@ -404,72 +403,71 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "oceano-infant-death",
-          "headline": "Oceano parents charged with felony child abuse in baby's death",
-          "standard": "Rebekah Davis, 36, and Mikael Nelson, 30, of Oceano were arrested Wednesday after sheriff's detectives ruled their 2½-month-old daughter's death a homicide. Davis was arrested on suspicion of murder, but prosecutors on Thursday filed felony child abuse charges against both, with an allegation of willful harm resulting in death.",
-          "plain": "An Oceano couple was arrested after investigators said their baby's death was a homicide. Prosecutors charged both with felony child abuse.",
-          "eli5": "A tiny baby in Oceano died, and investigators believe someone hurt her. Her parents were arrested, and a judge will hear the case.",
-          "why": "A serious local criminal case; the parents are presumed innocent until proven guilty.",
+          "id": "fedex-slo-closures",
+          "headline": "FedEx to close San Luis Obispo and Santa Maria facilities",
+          "standard": "FedEx plans to permanently close its San Luis Obispo facility on Fiero Lane and its Santa Maria site, affecting 37 and 36 workers respectively, according to state layoff filings. The closures, effective Feb. 1, are part of FedEx's Network 2.0 consolidation. San Luis Obispo will keep one FedEx location at 1127 Chorro St.",
+          "plain": "FedEx is closing two Central Coast package centers in February, cutting about 73 local jobs. One FedEx spot will remain in downtown San Luis Obispo.",
+          "eli5": "FedEx is closing two buildings where workers sort packages near SLO. About 73 people will lose those jobs, but you can still drop off packages downtown.",
+          "why": "Local job losses, and residents may face longer trips to ship packages.",
           "more": {
             "points": [
-              "Davis also faces allegations of personally inflicting great bodily injury and concealing evidence.",
-              "Nelson was initially arrested on a $300,000 child endangerment warrant.",
-              "The investigation began in July."
+              "KSBY reported the Santa Maria site at 3070 Skyway Drive is set to close Jan. 30; state filings list Feb. 1.",
+              "In Santa Maria, drop-offs continue at a FedEx location on Bradley Road and other authorized retailers.",
+              "Statewide, the same wave affects about 690 workers at nine California sites."
             ],
-            "background": "",
-            "next": "Arraignment is scheduled for Monday."
+            "background": "FedEx's Network 2.0 is a multiyear effort to make package delivery more efficient by consolidating facilities.",
+            "next": "The local closures take effect Feb. 1, 2027."
           },
           "terms": [
             {
-              "term": "Arraignment",
-              "def": "A first court hearing where charges are read and the defendant enters a plea."
+              "term": "WARN notice",
+              "def": "A required advance notice to the state when a company plans large layoffs or closures."
             }
           ],
           "sources": [
             {
               "name": "KSBY",
-              "url": "https://www.ksby.com/oceano/two-arrested-in-connection-with-babys-death-in-oceano-mother-charged-with-murder"
+              "url": "https://www.ksby.com/san-luis-obispo/quite-an-inconvenience-san-luis-obispo-residents-react-to-upcoming-fedex-closure"
             },
             {
-              "name": "Noozhawk",
-              "url": "https://noozhawk.com/central-coast-babys-death-ruled-a-homicide-now-the-parents-have-been-arrested"
+              "name": "KSBY",
+              "url": "https://www.ksby.com/santa-maria/fedex-facility-in-santa-maria-set-to-close-impacting-dozens-of-employees"
             },
             {
-              "name": "Hanford Sentinel (AP)",
-              "url": "https://hanfordsentinel.com/news/national/california-parents-face-new-charges-after-arrests-on-suspicion-of-murder-in-their-baby-s/article_0dc3a4d5-a30f-5310-a5c7-a41c35ef81d5.html"
+              "name": "KTLA",
+              "url": "https://ktla.com/news/california/fedex-layoffs-southern-california-facilities-2027/amp/"
             }
           ]
         },
         {
-          "id": "oceano-dunes-night-riding",
-          "headline": "SLO County asks state to revisit nighttime riding at Oceano Dunes",
-          "standard": "SLO County supervisors voted 3-2 to send a letter asking state leaders to revisit nighttime off-highway vehicle riding at Oceano Dunes, while keeping overnight camping, New Times reported. Supervisor Jimmy Paulding pushed for it after years of noise complaints. Riding is now allowed 24 hours a day.",
-          "plain": "The county asked the state to think about limiting off-road vehicle riding at Oceano Dunes at night because neighbors complain about the noise. Camping would still be allowed.",
-          "eli5": "People ride loud dune buggies on the sand all night, and neighbors can't sleep. The county asked the state to think about a bedtime for the buggies.",
-          "why": "Could affect dune visitors and nighttime noise for Oceano residents.",
+          "id": "data-center-moratorium-redo",
+          "headline": "SLO County supervisors to revisit data center pause on Jan. 5",
+          "standard": "San Luis Obispo County supervisors will reconsider a temporary moratorium on large commercial data centers in unincorporated areas on Tuesday, Jan. 5. A proposed urgency ordinance failed at a Dec. 18 special meeting on a 3-1 vote, one short of the four votes required.",
+          "plain": "County leaders will take another vote next month on pausing big data center projects. The first try fell one vote short.",
+          "eli5": "Data centers are giant buildings full of computers. County leaders want to hit pause on new ones while they make rules, and they'll vote again in January.",
+          "why": "Large data centers can use lots of power and water; the vote shapes what can be built locally.",
           "more": {
             "points": [
-              "The letter gave 10 p.m. to 6 a.m. as an example window, not a final curfew.",
-              "State Parks says the noise doesn't exceed the county's legal threshold; opponents dispute that.",
-              "Off-roading advocates say State Parks has not published nighttime noise monitoring results for the dunes."
+              "Supervisors Jimmy Paulding, Dawn Ortiz-Legg and Bruce Gibson supported the moratorium; John Peschong voted against it.",
+              "An urgency ordinance needs four votes to pass."
             ],
-            "background": "Oceano Dunes is managed by State Parks, so the county is asking state officials and lawmakers to act. Supervisors approved the amended letter on Dec. 15.",
-            "next": "It is up to state lawmakers and State Parks whether to act; no response has been reported."
+            "background": "",
+            "next": "The board takes up the item again on Tuesday, Jan. 5."
           },
           "terms": [
             {
-              "term": "OHV",
-              "def": "Off-highway vehicle, such as a dune buggy, ATV or dirt bike."
+              "term": "Urgency ordinance",
+              "def": "A local law that takes effect right away to address an immediate concern, requiring a supermajority vote."
             }
           ],
           "sources": [
             {
-              "name": "New Times SLO",
-              "url": "https://www.newtimesslo.com/slo-county-supervisors-approach-state-leaders-for-limits-on-nighttime-ohv-riding/"
+              "name": "SLO Tribune via NewsBreak",
+              "url": "https://www.newsbreak.com/news/5091049952686-slo-county-supervisors-to-reconsider-data-center-moratorium-jan-5"
             },
             {
-              "name": "BlueRibbon Coalition",
-              "url": "https://blueribboncoalition.org/oceano-dunes-night-riding-could-end-under-slo-county-letter-to-sacramento/"
+              "name": "KSBY",
+              "url": "https://www.ksby.com/news/local-news/update-slo-county-supervisors-fail-to-pass-emergency-data-center-moratorium"
             }
           ]
         }
@@ -478,14 +476,9 @@
   ],
   "ahead": [
     {
-      "when": "Sat Dec 26",
-      "title": "SLO County coastal flood advisory ends",
-      "detail": "The king tide coastal flood advisory for the SLO County coast runs through noon."
-    },
-    {
       "when": "Sun Dec 27",
-      "title": "Possible nor'easter",
-      "detail": "Forecasters say a new system could bring strong winds and rain or snow to the Northeast Sunday night into Monday."
+      "title": "Nor'easter forms off East Coast",
+      "detail": "A coastal storm is expected to bring wind-driven rain and inland snow to the Northeast Sunday night through Tuesday."
     },
     {
       "when": "Mon Dec 28",
@@ -494,18 +487,18 @@
     },
     {
       "when": "Mon Dec 28",
-      "title": "Steinberg confirmation hearing",
-      "detail": "Darrell Steinberg's hearing for the open California Supreme Court seat could affect Newsom's death penalty commutations."
+      "title": "Rain arrives on the Central Coast",
+      "detail": "The first of several atmospheric river storms is forecast to reach the Central Coast Monday night."
     },
     {
       "when": "Wed Dec 30",
       "title": "New Year's truce in Ukraine",
-      "detail": "The second of three U.S.-brokered holiday ceasefires is scheduled to begin."
+      "detail": "The second of three U.S.-brokered 48-hour holiday ceasefires is scheduled to begin."
     },
     {
       "when": "Fri Jan 1",
       "title": "New California laws take effect",
-      "detail": "Hundreds of state laws start, including a $17.40 minimum wage and a ban on marriage under 18."
+      "detail": "Hundreds of state laws start, including a $17.40 minimum wage; rain could affect the Rose Parade."
     }
   ]
 }
