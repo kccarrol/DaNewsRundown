@@ -136,16 +136,14 @@ section{padding:26px 0 8px}
 .ah h3{font-size:18px;font-weight:700}
 .ah p{margin:4px 0 0;color:var(--mute);font-size:16px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.wx{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;margin:16px 0 0;background:linear-gradient(135deg,var(--acc-tint),transparent 70%),var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
-.wx>.wi{font-size:52px;line-height:1}
-.wx .hi{font-size:34px;font-weight:800;line-height:1.1;color:var(--acc)}
+.wx{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0}
+.wx .wi{font-size:36px;line-height:1}
+.wx .hi{font-size:24px;font-weight:800;line-height:1.1;color:var(--acc)}
 .wx i,.wk i{font-style:normal;font-weight:500;color:var(--mute)}
-.wx .hi i{font-size:22px}
-.wx h3{font-size:18px;font-weight:700;margin-top:4px}
-.wx p{margin:4px 0 0;color:var(--mute);font-size:16px}
-.wx .wd{grid-column:1/-1;margin-top:8px;color:var(--ink2)}
-.wn{margin:20px 0 4px;font-size:13px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
-.wk{list-style:none;margin:0;padding:0}
+.wx .hi i{font-size:18px}
+.wx p{margin:3px 0 0;color:var(--ink2);font-size:16px;line-height:1.35}
+.more .wk{list-style:none;margin:0;padding:0}
+.more .wk li{margin:0}
 .wk li{display:grid;grid-template-columns:2.6em 1.6em minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
 .wk .wi{font-size:20px}
 .wk b{color:var(--acc)}
@@ -251,17 +249,20 @@ const weekday = (s, style) => fromISO(s).toLocaleDateString('en-US', { weekday: 
 
 function weatherHTML(w) {
   const t = w.today, u = safeUrl(w.source?.url);
-  const facts = [t.rain != null && `Rain ${t.rain}%`, t.wind && `Wind ${t.wind}`].filter(Boolean).join(' · ');
+  const mo = !!open.weather;
   const rows = (w.days || []).map(d => `<li><b>${esc(weekday(d.date, 'short'))}</b><span class="wi" aria-hidden="true">${esc(d.icon)}</span>
     <span class="ws">${esc(d.summary)}${d.rain >= 20 ? ` <small>${esc(d.rain)}% rain</small>` : ''}</span>
     <span class="wt"><span class="vh">High </span>${deg(d.high)} <i><span class="vh">low </span>${deg(d.low)}</i></span></li>`).join('');
+  const more = `<div class="more">
+    ${t.detail || t.wind ? `<h4>Today</h4><p>${esc(t.detail || 'Wind ' + t.wind)}</p>` : ''}
+    <h4>Next ${(w.days || []).length} days</h4><ul class="wk">${rows}</ul>
+    ${u ? `<div class="src"><span>Source:</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w.source.name)}</a></div>` : ''}</div>`;
   return `<section id="s-weather"><div class="sh"><h2>Weather</h2><span>${esc(w.place)}</span></div>
-    <div class="wx"><div class="wi" aria-hidden="true">${esc(t.icon)}</div>
-      <div><div class="hi"><span class="vh">High </span>${deg(t.high)} <i><span class="vh">low </span>${deg(t.low)}</i></div>
-      <h3>${esc(t.summary)}</h3>${facts ? `<p>${esc(facts)}</p>` : ''}</div>
-      ${t.detail ? `<p class="wd">${esc(t.detail)}</p>` : ''}</div>
-    <h3 class="wn">Next ${(w.days || []).length} days</h3><ul class="wk">${rows}</ul>
-    ${u ? `<div class="src"><span>Source:</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w.source.name)}</a></div>` : ''}
+    <div class="wx"><span class="wi" aria-hidden="true">${esc(t.icon)}</span>
+      <div><div class="hi"><span class="vh">Today: high </span>${deg(t.high)} <i><span class="vh">low </span>${deg(t.low)}</i></div>
+      <p>${esc(t.summary)}${t.rain >= 20 ? ` · ${esc(t.rain)}% rain` : ''}</p></div>
+      <button class="simp mb" data-wx aria-expanded="${mo}" aria-label="${mo ? 'Less' : 'More'} weather">${mo ? 'Less' : 'More'}</button></div>
+    ${mo ? more : ''}
   </section>`;
 }
 
@@ -467,6 +468,12 @@ document.addEventListener('click', e => {
     const st = (data.sections.find(x => x.id === sid).stories || []).find(x => sid + ':' + x.id === k);
     el.outerHTML = storyHTML(sid, st);
     $(k).querySelector('[data-simp]').focus();
+    return;
+  }
+  if (e.target.closest('[data-wx]')) {
+    open.weather = !open.weather;
+    $('s-weather').outerHTML = weatherHTML(data.weather);
+    document.querySelector('[data-wx]').focus({ preventScroll: true });
     return;
   }
   const tb = e.target.closest('[data-term],[data-more]');
