@@ -135,6 +135,22 @@ section{padding:26px 0 8px}
 .ah .d{font-weight:700;font-size:15px;line-height:1.25;color:var(--acc);padding-top:2px}
 .ah h3{font-size:18px;font-weight:700}
 .ah p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wx{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;margin:16px 0 0;background:linear-gradient(135deg,var(--acc-tint),transparent 70%),var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
+.wx>.wi{font-size:52px;line-height:1}
+.wx .hi{font-size:34px;font-weight:800;line-height:1.1;color:var(--acc)}
+.wx i,.wk i{font-style:normal;font-weight:500;color:var(--mute)}
+.wx .hi i{font-size:22px}
+.wx h3{font-size:18px;font-weight:700;margin-top:4px}
+.wx p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.wx .wd{grid-column:1/-1;margin-top:8px;color:var(--ink2)}
+.wn{margin:20px 0 4px;font-size:13px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+.wk{list-style:none;margin:0;padding:0}
+.wk li{display:grid;grid-template-columns:2.6em 1.6em minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.wk .wi{font-size:20px}
+.wk b{color:var(--acc)}
+.wk small{color:var(--mute);font-size:14px;white-space:nowrap}
+.wk .wt{font-weight:700;white-space:nowrap}
 .done{text-align:center;padding:44px 0 28px}
 .done .ck{width:64px;height:64px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 8px var(--acc-tint);display:grid;place-items:center;margin:0 auto 14px}
 .done .ck svg{width:30px;height:30px}
@@ -185,6 +201,7 @@ footer .seg button{min-width:52px}
 const LV = ['standard', 'plain', 'eli5'];
 const LN = { standard: 'Standard', plain: 'Plain English', eli5: 'ELI5' };
 const SEC = [
+  { id: 'weather', name: 'Weather' },
   { id: 'today', name: 'Today' },
   { id: 'us', name: 'U.S.' },
   { id: 'world', name: 'World' },
@@ -229,6 +246,31 @@ function moreHTML(m) {
     (m.next ? `<h4>What's next</h4><p>${esc(m.next)}</p>` : '');
 }
 
+const deg = n => n == null ? '–' : `${esc(n)}°`;
+const weekday = (s, style) => fromISO(s).toLocaleDateString('en-US', { weekday: style });
+
+function weatherHTML(w) {
+  const t = w.today, u = safeUrl(w.source?.url);
+  const facts = [t.rain != null && `Rain ${t.rain}%`, t.wind && `Wind ${t.wind}`].filter(Boolean).join(' · ');
+  const rows = (w.days || []).map(d => `<li><b>${esc(weekday(d.date, 'short'))}</b><span class="wi" aria-hidden="true">${esc(d.icon)}</span>
+    <span class="ws">${esc(d.summary)}${d.rain >= 20 ? ` <small>${esc(d.rain)}% rain</small>` : ''}</span>
+    <span class="wt"><span class="vh">High </span>${deg(d.high)} <i><span class="vh">low </span>${deg(d.low)}</i></span></li>`).join('');
+  return `<section id="s-weather"><div class="sh"><h2>Weather</h2><span>${esc(w.place)}</span></div>
+    <div class="wx"><div class="wi" aria-hidden="true">${esc(t.icon)}</div>
+      <div><div class="hi"><span class="vh">High </span>${deg(t.high)} <i><span class="vh">low </span>${deg(t.low)}</i></div>
+      <h3>${esc(t.summary)}</h3>${facts ? `<p>${esc(facts)}</p>` : ''}</div>
+      ${t.detail ? `<p class="wd">${esc(t.detail)}</p>` : ''}</div>
+    <h3 class="wn">Next ${(w.days || []).length} days</h3><ul class="wk">${rows}</ul>
+    ${u ? `<div class="src"><span>Source:</span><a href="${esc(u)}" target="_blank" rel="noopener">${esc(w.source.name)}</a></div>` : ''}
+  </section>`;
+}
+
+function weatherSpeech(w) {
+  const temps = d => [d.high != null && `high ${d.high}`, d.low != null && `low ${d.low}`].filter(Boolean).join(', ');
+  return `Weather in ${w.place}. Today: ${w.today.summary}, ${temps(w.today)}. ` +
+    (w.days || []).map(d => `${weekday(d.date, 'long')}: ${d.summary}, ${temps(d)}.`).join(' ');
+}
+
 function storyHTML(sid, st) {
   const key = sid + ':' + st.id;
   const lv = over[key] || level;
@@ -271,12 +313,15 @@ function render() {
   else if (data.date < today) notes.push(`<p class="note warn">This is ${esc(shortDate(data.date))}'s rundown. Today's hasn't arrived yet. <button data-reload>Check again</button></p>`);
   $('notes').innerHTML = notes.join('');
 
-  const show = SEC.filter(s => !hidden.has(s.id));
+  // rundowns from before the weather was added don't have a forecast
+  const show = SEC.filter(s => !hidden.has(s.id) && (s.id !== 'weather' || data.weather));
   $('jump').innerHTML = show.map(s => `<a href="#s-${s.id}">${s.name}</a>`).join('');
 
   let html = '';
   for (const s of show) {
-    if (s.id === 'today') {
+    if (s.id === 'weather') {
+      html += weatherHTML(data.weather);
+    } else if (s.id === 'today') {
       const tdy = data.today || {};
       const ev = (tdy.events || []).map(e => `<div class="ev"><div class="t">${esc(e.time || 'All day')}</div><div><h3>${esc(e.title)}</h3>${e.detail ? `<p>${esc(e.detail)}</p>` : ''}</div></div>`).join('');
       const o = tdy.on_this_day;
@@ -377,7 +422,9 @@ function speak() {
   const parts = [`DaNewsRundown for ${longDate(data.date)}.`];
   for (const s of SEC) {
     if (hidden.has(s.id)) continue;
-    if (s.id === 'today') {
+    if (s.id === 'weather') {
+      if (data.weather) parts.push(weatherSpeech(data.weather));
+    } else if (s.id === 'today') {
       const ev = (data.today?.events || []);
       if (ev.length) parts.push('Happening today. ' + ev.map(e => `${e.title}. ${e.detail || ''}`).join(' '));
       if (data.today?.on_this_day) parts.push(`On this day in ${data.today.on_this_day.year}: ${data.today.on_this_day.text}`);

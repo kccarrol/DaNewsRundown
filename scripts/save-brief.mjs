@@ -4,6 +4,7 @@
 // Exits with an error (and saves nothing) if the draft is broken or too thin.
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { getWeather } from './weather.mjs';
 
 const TZ = 'America/Los_Angeles';
 const DIR = new URL('../briefs/', import.meta.url);
@@ -76,7 +77,11 @@ async function main() {
   if (!path) throw new Error('Usage: node scripts/save-brief.mjs draft.json');
   const date = process.env.RUNDOWN_DATE || ptDate();
   const raw = JSON.parse(await readFile(path, 'utf8'));
-  const brief = clean(raw, date);
+  const { date: d, generated_at, ...rest } = clean(raw, date);
+  // The forecast is a nice-to-have: a weather outage never holds up the news.
+  let weather, weatherError;
+  try { weather = await getWeather(date); } catch (e) { weatherError = e.message; }
+  const brief = { date: d, generated_at, weather, ...rest };
   const json = JSON.stringify(brief, null, 2) + '\n';
 
   await mkdir(DIR, { recursive: true });
@@ -89,7 +94,8 @@ async function main() {
   await writeFile(new URL('index.json', DIR), JSON.stringify(index) + '\n');
 
   console.log(`Saved rundown for ${date}: ` + brief.sections.map(s => `${s.id}=${s.stories.length}`).join(' ') +
-    `, today=${brief.today.events.length}, ahead=${brief.ahead.length}`);
+    `, today=${brief.today.events.length}, ahead=${brief.ahead.length}, weather=${weather ? 'yes' : 'no'}`);
+  if (weatherError) console.warn('Warning: saved without weather.\n' + weatherError);
   const noMore = brief.sections.flatMap(s => s.stories.filter(st => !st.more).map(st => st.id));
   if (noMore.length) console.warn('Warning: no "more" details, so no More button, for: ' + noMore.join(', '));
 }

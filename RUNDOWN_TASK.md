@@ -7,7 +7,7 @@ You are writing today's edition of **DaNewsRundown**, a short daily current-even
 1. Work out today's date in Pacific time (`TZ=America/Los_Angeles date +%F`). Cover roughly the last 24 hours of news, plus what's scheduled for today and the next 7 days.
 2. Research with web search. Start broad (top U.S. news today, world news today, California news, San Luis Obispo news), then confirm the details of each story you pick and check today's schedule. Prefer original reporting from established outlets (AP, Reuters, NPR, major papers, CalMatters, local outlets such as the SLO Tribune, KSBY, New Times SLO).
 3. Write the draft as JSON in the shape below to `/tmp/draft.json`.
-4. From the repo root run `node scripts/save-brief.mjs /tmp/draft.json`. If it refuses, fix what it names and run it again. If it warns that stories have no "more" details, add them and run it again.
+4. From the repo root run `node scripts/save-brief.mjs /tmp/draft.json`. If it refuses, fix what it names and run it again. If it warns that stories have no "more" details, add them and run it again. The script also adds the San Luis Obispo weather (today plus 5 days) by itself, so don't write a forecast in the draft. If it warns that it saved without weather, run it once more; if it still can't get the forecast, publish without it and mention that in your reply.
 5. Commit only the `briefs/` folder with the message `Rundown <date>` and push to `main`. The push redeploys the site automatically.
 6. If you can't produce a sound brief, push nothing. The app will keep showing yesterday's and say today's hasn't arrived.
 
