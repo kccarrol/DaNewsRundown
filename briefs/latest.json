@@ -1,49 +1,41 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T12:47:58.863Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:49:39.804Z",
   "weather": {
     "place": "San Luis Obispo",
     "today": {
-      "date": "2026-12-26",
-      "rain": 91,
-      "high": 61,
-      "summary": "Light Rain",
-      "detail": "Rain. Mostly cloudy, with a high near 61. South southwest wind 5 to 15 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
-      "wind": "SSW 5 to 15 mph",
-      "low": 47,
-      "icon": "🌧️"
+      "date": "2026-12-27",
+      "rain": 2,
+      "high": 70,
+      "summary": "Sunny",
+      "detail": "Sunny, with a high near 70. North northeast wind 0 to 5 mph.",
+      "wind": "NNE 0 to 5 mph",
+      "low": 46,
+      "icon": "☀️"
     },
     "days": [
       {
-        "date": "2026-12-27",
-        "rain": 4,
-        "high": 68,
-        "summary": "Sunny",
-        "low": 46,
-        "icon": "☀️"
-      },
-      {
         "date": "2026-12-28",
-        "rain": 92,
-        "high": 63,
+        "rain": 96,
+        "high": 62,
         "summary": "Light Rain",
-        "low": 44,
+        "low": 45,
         "icon": "🌧️"
       },
       {
         "date": "2026-12-29",
-        "rain": 100,
-        "high": 59,
+        "rain": 99,
+        "high": 61,
         "summary": "Light Rain",
         "low": 55,
         "icon": "🌧️"
       },
       {
         "date": "2026-12-30",
-        "rain": 100,
+        "rain": 99,
         "high": 62,
         "summary": "Rain",
-        "low": 56,
+        "low": 57,
         "icon": "🌧️"
       },
       {
@@ -52,6 +44,14 @@
         "high": 61,
         "summary": "Rain",
         "low": 49,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-01",
+        "rain": 95,
+        "high": 55,
+        "summary": "Rain",
+        "low": 44,
         "icon": "🌧️"
       }
     ],
@@ -63,19 +63,19 @@
   "today": {
     "events": [
       {
-        "time": "Until noon PT",
-        "title": "SLO County coastal flood advisory",
-        "detail": "The king tide coastal flood advisory for the SLO County coast ends at noon; high surf advisories run until 4 p.m. Monday."
+        "time": "11:00 AM PT",
+        "title": "Serbia's presidential polls close",
+        "detail": "Polls close at 8 p.m. local time, with preliminary results expected after 9 p.m. local time (noon PT)."
       },
       {
-        "time": "All day",
-        "title": "PCH closed near county line",
-        "detail": "Pacific Coast Highway stays fully closed between Las Posas Road and Sycamore Canyon Road after a landslide, with no reopening date."
+        "time": "Tonight",
+        "title": "Nor'easter begins in the Northeast",
+        "detail": "Forecasters expect wind, heavy rain along I-95 and inland snow from Sunday night into Tuesday, peaking Monday."
       }
     ],
     "on_this_day": {
-      "year": "1776",
-      "text": "Washington's troops defeated Hessian forces at the Battle of Trenton, a morale-boosting win for the American Revolution."
+      "year": "1932",
+      "text": "Radio City Music Hall opened in New York City's Rockefeller Center with a lavish stage show, drawing thousands during the Depression."
     }
   },
   "sections": [
@@ -84,157 +84,166 @@
       "title": "United States",
       "stories": [
         {
-          "id": "noreaster-after-christmas",
-          "headline": "Nor'easter to hit Northeast as Christmas storm outages linger",
-          "standard": "A nor'easter is expected to form near the Delmarva Peninsula Sunday night and strengthen toward New England on Monday, bringing wind-driven rain to coastal cities and 6 to 12 inches of snow in parts of upstate New York and northern New England. Christmas Day storms left more than 130,000 without power in Maine.",
-          "plain": "Another strong storm is coming to the Northeast early next week, with heavy rain on the coast and snow inland, right after a Christmas storm knocked out power.",
-          "eli5": "Right after one big storm, another is coming to the Northeast, like a second wave at the beach. Cities will get rain, and mountain towns may get lots of snow.",
-          "why": "Could disrupt return trips after Christmas; check flights and roads Sunday through Tuesday.",
+          "id": "us-cuba-lawmakers",
+          "headline": "Lawmakers from both parties warn Trump against military action in Cuba",
+          "standard": "Democratic and Republican lawmakers are warning the administration not to strike Cuba without congressional approval, saying it would be unconstitutional. A U.S. warship was filmed off Cuba's coast and the Pentagon moved aircraft to Florida, which it called routine readiness. Trump has not decided, but indicated a decision could come within weeks.",
+          "plain": "Members of Congress from both parties say Trump should not attack Cuba without Congress agreeing first. The U.S. has moved a warship and planes nearby. Trump says he hasn't decided yet.",
+          "eli5": "Some leaders in Congress are telling the president not to start a fight with Cuba without asking them first. Ships and planes have moved close by.",
+          "why": "A U.S. strike on a nearby country would be a major step.",
           "more": {
             "points": [
-              "AccuWeather forecast peak gusts up to 75 mph; FOX Weather predicted 40 to 50 mph gusts along the coast.",
-              "Heavy rain could bring flash flooding to the Mid-Atlantic and Northeast.",
-              "Christmas Day storms caused more than 360 U.S. flight cancellations and about 1,900 delays."
+              "House Minority Leader Hakeem Jeffries is among the Democrats objecting.",
+              "Lawmakers say a strike without approval would violate the War Powers Resolution.",
+              "One report counts at least 22 aerial refueling aircraft and three search-and-rescue planes moved to Florida.",
+              "Trump has said Cuba poses no imminent threat but that he won't tolerate weapons that could threaten the U.S."
             ],
-            "background": "A storm crossed the country over the past week, hitting the Pacific Northwest first and then soaking the East Coast on Christmas Eve, knocking out power to roughly 200,000 customers.",
-            "next": "Rain is expected to last into Tuesday, with dry weather returning to much of the Northeast for New Year's Eve."
+            "background": "",
+            "next": "Trump indicated a decision on military action could come within weeks."
           },
           "terms": [
             {
-              "term": "Nor'easter",
-              "def": "A strong storm along the East Coast with winds blowing from the northeast."
+              "term": "War Powers Resolution",
+              "def": "A law limiting how a president can send U.S. forces into hostilities without Congress."
             }
           ],
           "sources": [
             {
-              "name": "Fox Weather",
-              "url": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
             },
             {
-              "name": "AccuWeather via Yahoo",
-              "url": "https://www.yahoo.com/news/weather-news/articles/nasty-noreaster-unleash-wind-driven-185057664.html"
-            }
-          ]
-        },
-        {
-          "id": "warship-off-cuba",
-          "headline": "U.S. Navy ship spotted off Cuba as Trump weighs military options",
-          "standard": "Reuters verified video, filmed by cruise passengers on Christmas Eve, showing the USS Hershel \"Woody\" Williams about 12 km off Cuba's coast. U.S. Southern Command has not said what the ship was doing. President Trump has said he will decide within \"the next couple of weeks\" whether military action against Cuba is necessary.",
-          "plain": "A U.S. Navy ship was seen near Cuba's coast as Trump says he'll soon decide whether to take military action there. The military hasn't said why the ship was there.",
-          "eli5": "People on a cruise ship saw a big Navy ship near Cuba. The president is deciding whether to use the military there, and lots of people are watching closely.",
-          "why": "Any U.S. military action against Cuba could affect American troops, migration and the region.",
-          "more": {
-            "points": [
-              "Reuters matched the ship's stern and deck to archive images; passengers reported helicopters on deck.",
-              "The U.S. military has held maritime and amphibious drills in the Caribbean, including near Guantánamo Bay, and Cuba has updated its defense plans.",
-              "Trump told NBC the U.S. would not let Cuba have weapons that could threaten the United States."
-            ],
-            "background": "The Wall Street Journal reported this week that Trump is weighing options from targeting Cuban officials to striking military assets, while Secretary of State Marco Rubio and other advisers urged caution.",
-            "next": "Trump's own timeline points to a decision in early January."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "France 24 (Reuters)",
-              "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
             }
           ]
         },
         {
-          "id": "epstein-files-doj-garcia",
-          "headline": "Justice Department rejects Democrat's demand for more Epstein records",
-          "standard": "The Justice Department on Thursday rejected Rep. Robert Garcia's request to give House Oversight staff more Epstein records, offering reading-room access instead. Garcia, the panel's incoming chair, accused the department of withholding 2.5 million pages and called it a \"cover-up\"; the department called that \"performative political theatre.\"",
-          "plain": "A top House Democrat says the Justice Department is hiding millions of pages of Epstein files. The department refused to hand them over and says he can read them in a special room.",
-          "eli5": "Lawmakers asked for a big stack of papers about a crime case. The people holding the papers said, \"You can read them here, but you can't take copies,\" and now they're arguing.",
-          "why": "Tests a new law meant to force public release of Epstein-related government records.",
+          "id": "us-noreaster",
+          "headline": "Nor'easter to bring wind, rain and inland snow to Northeast",
+          "standard": "A nor'easter is due Sunday night into Tuesday, with Monday the peak day across the Northeast. Forecasters expect coastal gusts of 40 to 60 mph, heavy rain along I-95 and snow inland. Ground still saturated from the Christmas Eve storm raises the flood risk. Forecasters are split on whether it becomes a bomb cyclone.",
+          "plain": "A big storm hits the Northeast from Sunday night to Tuesday, with strong wind, heavy rain near the coast and snow farther inland. Flooding is a worry because the ground is still wet.",
+          "eli5": "A big windy, rainy storm is coming to the northeast part of the country. Some places will get snow too.",
+          "why": "Flooding and strong winds are possible for millions.",
           "more": {
             "points": [
-              "Associate Attorney General Stanley Woodward said many documents collected were unrelated to the Epstein investigations.",
-              "The department said Garcia had visited the reading room twice in 11 months.",
-              "The new law lets victims, state officials and members of Congress sue the department if it doesn't comply."
+              "AccuWeather forecasts gusts of 40 to 50 mph, and 50 to 60 mph along parts of the coast.",
+              "Some models show moderate to major coastal flooding near Monday afternoon's high tide.",
+              "The Catskills, Adirondacks and Green Mountains could see 6 to 12 inches of snow.",
+              "FOX Weather says snow should end across the Northeast by Tuesday morning."
             ],
-            "background": "Congress passed the Epstein Files Transparency Act II over President Trump's veto, 415-5 in the House and 98-1 in the Senate.",
-            "next": "Democrats have promised subpoenas, hearings and possible contempt proceedings once they take the House majority in January."
+            "background": "",
+            "next": "Monday is expected to be the peak impact day."
           },
           "terms": [
             {
-              "term": "Contempt of Congress",
-              "def": "A finding that someone illegally refused to cooperate with a congressional investigation."
+              "term": "Bomb cyclone",
+              "def": "A storm whose pressure drops at least 24 millibars in 24 hours."
             }
           ],
           "sources": [
             {
-              "name": "The Hill",
-              "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+              "name": "The Weather Channel",
+              "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
             },
             {
-              "name": "KCRA",
-              "url": "https://www.kcra.com/article/democrats-doj-epstein-files-fight-christmas-eve/74794357"
+              "name": "FOX Weather",
+              "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
             }
           ]
         },
         {
-          "id": "apa-accreditation-limits",
-          "headline": "Education Department restricts psychology accreditor over antisemitism",
-          "standard": "The Education Department barred the American Psychological Association's accreditation arm from accrediting new programs for 12 months, saying it failed to address antisemitism allegations in programs it oversees. The commission keeps its federal recognition but must survey members quarterly and certify compliance monthly. The APA condemned antisemitism but disputed that it is widespread in its programs.",
-          "plain": "The government stopped the main group that approves psychology training programs from approving new ones for a year, citing complaints about antisemitism.",
-          "eli5": "A group checks whether schools that train psychologists are doing a good job. The government told it to pause approving new schools for a year because of complaints about unfair treatment of Jewish students.",
-          "why": "New psychology training programs, and future therapists, could face delays in approval.",
+          "id": "us-dc-projects-judge",
+          "headline": "Justice Department seeks new judge in fight over Trump's D.C. projects",
+          "standard": "The Justice Department on Saturday asked a federal court to move a lawsuit over Trump's Washington construction plans away from Judge Ana Reyes, calling it a blatant attempt to judge-shop. D.C. Attorney General Brian Schwalb and others want to stop a Dec. 31 planning commission vote on three projects.",
+          "plain": "The Justice Department wants a different judge for a lawsuit over Trump's building plans in Washington, D.C. The city is trying to block a vote on the projects set for New Year's Eve.",
+          "eli5": "The city of Washington is in a court fight over the president's building plans. The government wants a different judge to decide it.",
+          "why": "The case could decide whether a Dec. 31 vote goes ahead.",
           "more": {
             "points": [
-              "Dozens of programs with pending applications are affected by the freeze.",
-              "A federal advisory panel voted 7-4 in September to recommend suspending the accreditor's recognition for a year.",
-              "The move came two weeks after the department revoked federal recognition of the American Bar Association's accrediting arm."
+              "The projects are a golf course makeover, a Tidal Basin redevelopment and a Lincoln Memorial promenade.",
+              "The vote is set for a National Capital Planning Commission meeting.",
+              "DOJ says the case is distinct from another Reyes case about the East Potomac Park golf course.",
+              "A Tidal Basin lawsuit is already before Judge Emmet Sullivan."
             ],
-            "background": "The APA had urged the department to keep the commission's federal recognition, warning that losing it could jeopardize some federal grants for psychology training.",
-            "next": ""
+            "background": "",
+            "next": "No ruling on the reassignment request had been reported. The commission vote is set for Dec. 31."
           },
           "terms": [
             {
-              "term": "Accreditation",
-              "def": "An official approval that a school or program meets quality standards."
+              "term": "Judge-shopping",
+              "def": "Trying to steer a case to a judge seen as likely to rule your way."
             }
           ],
           "sources": [
             {
-              "name": "Inside Higher Ed",
-              "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm"
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
             },
             {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/us-restricts-psych-associations-accreditation-arm-due-to-handling-of-antisemitism/"
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/news/legal/26/12/64442347/doj-seeks-judge-reassignment-trump-washington-construction-lawsuit"
             }
           ]
         },
         {
-          "id": "reston-doctor-attack",
-          "headline": "Virginia doctor shot and beaten by ex-patient, police say",
-          "standard": "A 42-year-old doctor was shot in the back and beaten with a hammer outside Reston Hospital Center in Virginia on Christmas Eve, allegedly by a former patient who waited hours for him, police said. Jonathan John Heiser, 58, faces charges including malicious wounding. Police found an apparent manifesto blaming the doctor for complications in his recovery.",
-          "plain": "A man police say was an unhappy former patient attacked a doctor outside a Virginia hospital. The doctor is in critical but stable condition.",
-          "eli5": "A man who was angry about his medical care hurt a doctor in a hospital parking lot. Police caught him, and the doctor is being cared for.",
-          "why": "Adds to concerns about violence against health care workers.",
+          "id": "us-ice-locator",
+          "headline": "Judge orders ICE to restore detainees to online locator",
+          "standard": "A federal judge in Massachusetts ordered ICE to put detainee locations back on its online locator, pausing a September change that dropped people with final deportation orders. The complaint estimates about 21,700 people may have been removed. Judge Allison Burroughs found the alternatives often delayed, unreliable or ineffective.",
+          "plain": "A judge told ICE to put detained immigrants back on its public website, where lawyers and families look them up. ICE had removed thousands of people from the list in September.",
+          "eli5": "There is a website that shows where detained immigrants are kept. A judge said ICE must put back the names it took off.",
+          "why": "Families and lawyers use the tracker to find detained people.",
           "more": {
             "points": [
-              "Police said he shot the doctor from his car around 3:45 p.m., then got out and attacked him with a small hammer.",
-              "Officers found several guns and the manifesto at his Loudoun County home; it named others he had grievances against, police said.",
-              "Charges also include use of a firearm in a felony and shooting from a vehicle."
+              "The order was issued Dec. 24 and stays in place while the lawsuit proceeds.",
+              "Immigrant legal advocates sued, saying the change made it harder to challenge deportation orders.",
+              "DHS argued a court should not interfere with how the executive branch runs the system.",
+              "The order doesn't free anyone or stop deportations."
             ],
-            "background": "Details come from early police briefings and may be revised. The suspect is presumed innocent until proven guilty.",
+            "background": "",
+            "next": "The pause stays in effect while the lawsuit moves through federal court."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker"
+            },
+            {
+              "name": "LiveNOW from FOX",
+              "url": "https://www.livenowfox.com/news/judge-ice-immigrants-disappeared-from-online-tracker"
+            }
+          ]
+        },
+        {
+          "id": "us-kuwait-drone",
+          "headline": "Iraqi militia claims drone attack on U.S. base in Kuwait",
+          "standard": "Iran-backed Kataib Hezbollah said it hit a U.S. base in Kuwait on Thursday in retaliation for a U.S. strike in Iraq, but did not name the base or describe damage. Kuwait said its air defenses intercepted drones launched from Iraq and called the attack a violation of its sovereignty. U.S. Central Command had not immediately commented.",
+          "plain": "A militia in Iraq says it sent drones at a U.S. base in Kuwait. Kuwait says it shot the drones down. The U.S. military hasn't commented yet.",
+          "eli5": "A group in Iraq says it flew drones at an American base in Kuwait. Kuwait says it stopped them.",
+          "why": "The claim involves U.S. forces in the region.",
+          "more": {
+            "points": [
+              "The militia says it was responding to a strike in southern Iraq that killed four people.",
+              "A U.S. official reportedly told Axios the U.S. carried out that strike; the Pentagon declined to comment.",
+              "Iraqi authorities said there was no evidence of an air strike in that incident.",
+              "Baghdad put its security forces on highest alert Saturday."
+            ],
+            "background": "",
             "next": ""
           },
           "terms": [],
           "sources": [
             {
-              "name": "FFXnow",
-              "url": "https://www.ffxnow.com/2026/12/24/new-man-who-shot-reston-hospital-doctor-lay-in-wait-left-manifesto-fcpd-says/"
+              "name": "Haaretz",
+              "url": "https://www.haaretz.com/middle-east-news/2026-12-26/ty-article/.premium/iran-backed-iraqi-militia-says-it-struck-u-s-base-in-kuwait/000001a2-b133-da8c-a9e3-fbff610a0000"
             },
             {
-              "name": "FOX 5 DC",
-              "url": "https://www.fox5dc.com/news/reston-hospital-shooting-suspect-was-disgruntled-patient-waited-5-hours-attack-doctor-police"
+              "name": "DroneXL",
+              "url": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/"
             }
           ]
         }
@@ -245,104 +254,101 @@
       "title": "World",
       "stories": [
         {
-          "id": "kyiv-struck-after-truce",
-          "headline": "Russia strikes Kyiv within an hour of Christmas truce ending",
-          "standard": "Russia launched missiles and drones at Kyiv about an hour after the 48-hour Christmas ceasefire expired Friday, killing one person, wounding 13 and cutting power and water to parts of the capital, Ukrainian officials said. Ukraine's air force reported ballistic missiles and 73 drones, 56 of them shot down.",
-          "plain": "Right after the Christmas ceasefire ended, Russia attacked Kyiv again. One person died, 13 were hurt, and some neighborhoods lost power and water.",
-          "eli5": "The two sides took a Christmas break from fighting. As soon as the break ended, Russia attacked again, like a game restarting the second the timeout clock ran out.",
-          "why": "Shows the limits of short holiday truces in a war the U.S. is trying to end.",
+          "id": "world-hezbollah-commander",
+          "headline": "Hezbollah confirms top commander killed; Israel strikes Bekaa Valley",
+          "standard": "Hezbollah confirmed its top military commander was killed in an Israeli strike south of Beirut late Saturday. Lebanon's health ministry said three people died, including a woman. Israel followed with airstrikes Sunday in the eastern Bekaa region, and Lebanese President Joseph Aoun called the strikes a dangerous escalation.",
+          "plain": "Israel killed Hezbollah's top military leader in a strike near Beirut, then hit eastern Lebanon on Sunday. Lebanon's president called it a dangerous escalation.",
+          "eli5": "Israel attacked a leader of an armed group in Lebanon. Lebanon's president says this makes things more dangerous.",
+          "why": "Lebanon's president calls it a dangerous escalation.",
           "more": {
             "points": [
-              "Russia's Defense Ministry said it hit a combined heat and power plant in Kyiv.",
-              "Russia had rejected calls from Ukraine and European countries to extend the truce.",
-              "During the pause, both sides reported clashes and drone attacks along the front."
+              "Hezbollah named him Mohammad Ali Sharaf, known as Abu Issa; Israel's military called him Bilal Abu Issa.",
+              "Israel said he drove Hezbollah's efforts to rebuild its military capabilities.",
+              "The strike hit the Dohat al-Hoss area.",
+              "Iran condemned the strike as a terrorist act."
             ],
-            "background": "The truce was the first of three U.S.-backed holiday pauses. It began late Dec. 23, hours after Russian strikes killed at least 20 people across Ukraine.",
-            "next": "A second 48-hour pause is planned around New Year's, starting Dec. 30."
+            "background": "",
+            "next": "Hezbollah supporters suspended a Beirut airport road blockade ahead of his funeral."
           },
           "terms": [],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
+              "name": "France 24",
+              "url": "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
             },
             {
-              "name": "Kyiv Independent",
-              "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+              "name": "Asharq Al-Awsat",
+              "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"
             }
           ]
         },
         {
-          "id": "finland-downs-missile",
-          "headline": "Finland says it likely shot down an armed Russian cruise missile",
-          "standard": "Finnish fighter jets shot down an object over central Finland on Wednesday that President Alexander Stubb said was \"highly likely a Russian KH-101 cruise missile and it contained explosives.\" Finland summoned Russia's ambassador. Stubb said there was no evidence Finland was deliberately targeted; NATO and the EU condemned the incursion.",
-          "plain": "Finland shot down what it says was probably a Russian missile carrying explosives. Finland demanded an explanation from Russia.",
-          "eli5": "A flying bomb from Russia went into Finland's sky by mistake or on purpose. Finland's planes knocked it down before it could hurt anyone.",
-          "why": "A Russian missile entering NATO territory raises risks for the alliance, which includes the U.S.",
+          "id": "world-serbia-vote",
+          "headline": "Serbia votes for president in shadow of deadly factory blast",
+          "standard": "Serbians voted Sunday for president, a largely ceremonial role, after a campaign overshadowed by Dec. 12 explosions at a munitions plant near Belgrade that killed at least 20 people. Student-backed candidate Radomir Saicic is widely seen as the frontrunner. Outgoing president Aleksandar Vucic's party stayed out of the race.",
+          "plain": "Serbia held a presidential election Sunday, weeks after explosions at an ammunition factory killed 20 people. A candidate backed by students is seen as the favorite.",
+          "eli5": "People in Serbia voted for a new president. It happened soon after a big explosion at a factory hurt many people.",
+          "why": "Serbia picks its next head of state.",
           "more": {
             "points": [
-              "Stubb said the missile was heading toward the Haapajärvi ammunition depot, one reason it was shot down.",
-              "The jets fired without seeing it, since it was flying in cloud; nobody was hurt.",
-              "If confirmed, it would be the first interception of a Russian cruise missile in the Nordic-Baltic region since Russia's full-scale invasion of Ukraine in 2022."
+              "More than 6.4 million people are eligible to vote.",
+              "The blasts hit the Prva Iskra factory in Baric; reported injury counts range from 700 to about 1,800.",
+              "The cause isn't determined; the New York Times reported U.S. intelligence blames Russian military intelligence, which Moscow denies.",
+              "All three candidates suspended campaigning after the blast."
             ],
-            "background": "NATO and the EU condemned the incursion. Finland says the identification is preliminary and under technical investigation.",
-            "next": "Finland's investigation continues; it is awaiting Russia's explanation."
+            "background": "",
+            "next": "Preliminary results were expected after 9 p.m. local time Sunday."
           },
-          "terms": [
-            {
-              "term": "Cruise missile",
-              "def": "A guided missile that flies low like a small jet plane to hit a target."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+              "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
             },
             {
-              "name": "Kyiv Independent",
-              "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
             },
             {
-              "name": "Times of Israel (AFP)",
-              "url": "https://www.timesofisrael.com/finland-says-downed-object-highly-likely-russian-cruise-missile/"
+              "name": "Euronews",
+              "url": "https://euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
             }
           ]
         },
         {
-          "id": "china-chip-bill-countermeasures",
-          "headline": "China vows 'resolute countermeasures' as Trump plans to sign chip bill",
-          "standard": "China's Foreign Ministry called a U.S. bill restricting advanced AI chip exports a \"serious departure\" from understandings between Presidents Xi and Trump and promised \"resolute countermeasures\" if it goes ahead. Trump said Thursday he would sign it despite concerns. As of Saturday, no signing had been reported.",
-          "plain": "China warned it will strike back if the U.S. limits sales of powerful computer chips to China. Trump says he'll sign the bill anyway.",
-          "eli5": "America made a rule about not sharing its best computer chips with China. China says if that happens, it will make its own rules to push back.",
-          "why": "Retaliation could raise prices on electronics and hurt U.S. companies that sell to China.",
+          "id": "world-congo-ebola",
+          "headline": "Congo's Ebola death toll tops 7,000",
+          "standard": "Congo's Ebola outbreak has killed more than 7,000 people, government data showed Saturday, with 7,021 deaths among 13,946 confirmed cases. It is the second-deadliest Ebola outbreak on record, and violence is hindering the response. Floods in the capital, Kinshasa, separately killed at least 115 people.",
+          "plain": "More than 7,000 people have died in Congo's Ebola outbreak, the second-deadliest ever. Violence makes it harder to stop. Floods in the capital also killed more than 100 people.",
+          "eli5": "A very dangerous sickness called Ebola has made thousands of people die in Congo. Big floods there also hurt many people.",
+          "why": "It is the second-deadliest Ebola outbreak on record.",
           "more": {
             "points": [
-              "The bill adds a 15-day notice to Congress for certain exports to restricted companies, chip-tracking technology and higher fines.",
-              "Reuters reported this week that China is weighing new limits on rare earth exports, minerals used in electronics.",
-              "The U.S. and China just extended their trade truce to July 10."
+              "A Reuters analysis of satellite imagery suggests the official toll may be underestimated in two hard-hit areas.",
+              "Kinshasa's governor blamed collapsing walls, landslides and overflowing rivers for the flood deaths.",
+              "Thousands of homes and at least 10 health facilities were damaged in the floods."
             ],
-            "background": "Congress passed the Export Controls Modernization Act unanimously in the Senate and 331-0 in the House. Trump earlier warned it could spark \"a large-scale trade war.\"",
+            "background": "",
             "next": ""
           },
           "terms": [
             {
-              "term": "Countermeasures",
-              "def": "Actions a country takes to respond to or offset another country's policy."
+              "term": "Ebola",
+              "def": "A severe, often deadly virus spread through contact with bodily fluids."
             }
           ],
           "sources": [
             {
-              "name": "Washington Times",
-              "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
             },
             {
-              "name": "CBS News",
-              "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"
+              "name": "ABC7",
+              "url": "https://abc7.com/post/ebola-outbreak-congo-kills-7000-amid-violence/20197325/"
+            },
+            {
+              "name": "WPBF",
+              "url": "https://www.wpbf.com/article/at-least-115-people-killed-flooding-congo/74791266"
             }
           ]
         }
@@ -353,105 +359,97 @@
       "title": "California",
       "stories": [
         {
-          "id": "pch-landslide",
-          "headline": "Landslide shuts Pacific Coast Highway near LA-Ventura line",
-          "standard": "A Christmas Eve landslide buried Pacific Coast Highway near Sycamore Cove Beach, and Caltrans has fully closed the road between Las Posas Road and Sycamore Canyon Road in Ventura County. Caltrans says slope movement makes it unsafe for crews to clear debris and gave no reopening date. No injuries were reported.",
-          "plain": "A hillside slid onto the coast highway between Malibu and Oxnard on Christmas Eve. The road is closed with no reopening date because the slope is still moving.",
-          "eli5": "A big pile of dirt and rocks slid down a hill and covered the beach road. Workers can't clean it up yet because the hill is still wiggly, like loose sand.",
-          "why": "Drivers between Ventura County and Malibu need detours, possibly for a long time.",
+          "id": "ca-new-years-storms",
+          "headline": "Stronger atmospheric river could soak California through New Year's",
+          "standard": "Forecasters say a stronger atmospheric river could bring heavier rain to California from Tuesday through New Year's Day, with flash flooding and burn-scar mudslides possible. The weather service in Oxnard reportedly puts the chance of rain at 60% to 80% each day from Dec. 30 to Jan. 2. Feet of Sierra snow are expected.",
+          "plain": "More big storms are headed for California from Tuesday through New Year's Day. Heavy rain could cause floods and mudslides, and the mountains could get feet of snow.",
+          "eli5": "A lot more rain is coming to California this week. The mountains will get lots of snow.",
+          "why": "Flash floods and mudslides are possible statewide.",
           "more": {
             "points": [
-              "Rocks, dirt and debris hit the road just before 11 p.m. Thursday, Caltrans said; some fell into the ocean.",
-              "Geotechnical engineers are assessing the slope's stability.",
-              "Caltrans warned rain could destabilize the slope further."
+              "AccuWeather says flooding will become increasingly likely, especially in the middle and latter part of the week.",
+              "One forecast says the strongest storm could bring 1 to 2 inches to the Bay Area and Sacramento Valley.",
+              "Sierra snow estimates vary widely, with some reports of several feet in the Tahoe Basin and at Mammoth.",
+              "One report says widespread statewide flooding isn't expected, but localized flooding is likely."
             ],
             "background": "",
-            "next": "The road stays closed until crews determine removing material won't cause more sliding. Heavy rain forecast next week could complicate work."
-          },
-          "terms": [
-            {
-              "term": "Caltrans",
-              "def": "The California Department of Transportation, which runs state highways."
-            }
-          ],
-          "sources": [
-            {
-              "name": "ABC7 Los Angeles",
-              "url": "https://abc7.com/post/landslide-forces-emergency-full-closure-pacific-coast-highway-malibu-caltrans-says/20195567/"
-            },
-            {
-              "name": "CBS Los Angeles",
-              "url": "https://www.cbsnews.com/losangeles/news/pch-los-angeles-ventura-county-line-is-closed-landslide/"
-            },
-            {
-              "name": "KCLU",
-              "url": "https://kclu.org/2026-12-25/landslide-closes-the-pacifc-coast-highway-between-ventura-and-los-angeles-counties"
-            }
-          ]
-        },
-        {
-          "id": "atmospheric-river-new-year",
-          "headline": "'Rain train' of atmospheric rivers to soak California through New Year's",
-          "standard": "Forecasters warn a series of atmospheric rivers will bring prolonged rain to California to close out 2026, starting on the Central Coast Monday night before spreading to Los Angeles and Ventura counties. The National Weather Service warns of possible flooding and mudslides Wednesday through Saturday, with some forecasts calling for 3 to 6 inches at lower elevations.",
-          "plain": "Several big storms are lined up to bring days of heavy rain to California next week, starting on the Central Coast Monday night. Flooding and mudslides are possible.",
-          "eli5": "A line of rainstorms is heading toward California, one after another like train cars. It may rain for days, so people should get ready for puddles and floods.",
-          "why": "Could flood roads and cause mudslides, and may bring rain to New Year's events like the Rose Parade.",
-          "more": {
-            "points": [
-              "Wednesday and Thursday look wettest, though timing could change.",
-              "The storms are expected to be warm, with snow levels at or above 8,000 feet.",
-              "Los Angeles County forecasters put the chance of rain on New Year's Eve and Day at 60% to 80%."
-            ],
-            "background": "Atmospheric rivers have already brought flooding to parts of Southern California this month, prompting state emergency declarations in several counties.",
-            "next": "Rain is set to begin on the Central Coast Monday night; the NWS says its outlook could shift."
+            "next": "Rain could affect the Rose Parade on New Year's Day."
           },
           "terms": [
             {
               "term": "Atmospheric river",
-              "def": "A long, narrow band of moisture in the sky that can dump heavy rain or snow."
+              "def": "A long band of moisture in the sky that can bring heavy rain and snow."
             }
           ],
           "sources": [
             {
-              "name": "KTLA",
-              "url": "https://ktla.com/news/california/california-atmospheric-river-storms/"
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/weather-news/articles/california-braces-major-storms-flooding-162308454.html"
             },
             {
-              "name": "KTLA",
-              "url": "https://ktla.com/news/california/southern-california-atmospheric-river/"
+              "name": "The Weather Channel",
+              "url": "https://weather.com/2026/12/26/forecast/regional/video/atmospheric-river-west-coast-flooding-rain-san-francisco-seattle-portland"
             }
           ]
         },
         {
-          "id": "high-speed-rail-track",
-          "headline": "California high-speed rail begins track installation in Kern County",
-          "standard": "California has begun installing the track system for its high-speed rail line in Kern County, Gov. Gavin Newsom's office said. Crews have laid ballast, concrete ties and cable troughs near Wasco, but the steel rail itself, made in Pueblo, Colorado, is still in final testing and is due in early 2027.",
-          "plain": "Work has started on the base for California's bullet train tracks in the Central Valley. The steel rails won't arrive until early next year.",
-          "eli5": "California is building a super-fast train. Workers are putting down the gravel and wooden-like blocks the rails sit on, and the shiny metal rails come next year.",
-          "why": "A long-delayed project funded partly by state taxpayers reaches a new construction stage.",
+          "id": "ca-pch-closed",
+          "headline": "PCH stays closed indefinitely as rockfall stalls landslide cleanup",
+          "standard": "A six-mile stretch of Pacific Coast Highway near the Ventura-Los Angeles county line remains closed with no reopening timeline. Continuing rockfall from a Christmas Eve landslide near Sycamore Cove Beach is keeping crews from clearing debris, and a storm forecast for Dec. 30 to Jan. 2 is likely to delay reopening further.",
+          "plain": "A landslide on Christmas Eve closed part of Pacific Coast Highway near Malibu. Rocks are still falling, so crews can't clean it up yet, and there's no date for reopening.",
+          "eli5": "Rocks and dirt slid onto a big road by the ocean. Workers can't clean it up yet because more rocks keep falling.",
+          "why": "A major coastal route stays shut as more storms approach.",
           "more": {
             "points": [
-              "One report puts the work at about 1.5 miles of track bed and 4.3 miles of cable along the 119-mile Central Valley section.",
-              "The state is buying track materials directly for up to $507.1 million under Buy America rules.",
-              "The rail's arrival is later than the rail authority had planned, one outlet noted."
+              "Caltrans closed the highway between Las Posas Road and Sycamore Canyon Road.",
+              "Engineers will assess the slope daily to decide when cleanup is safe.",
+              "No injuries were reported, and Caltrans hasn't determined the cause."
             ],
-            "background": "The project has faced years of delays. Earlier this month, officials acknowledged no rail would be laid in 2026; the staging site near Wasco was completed in February.",
+            "background": "",
+            "next": "Engineers will check the slope daily; next week's storm could push reopening back."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "ABC7 Los Angeles",
+              "url": "https://abc7.com/post/pacific-coast-highway-remains-closed-la-ventura-county-line-falling-rocks-prevent-landslide-cleanup-malibu/20197851/"
+            },
+            {
+              "name": "Caltrans",
+              "url": "https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-pch-full-closure-sycamore-canyon-landslide-122526"
+            }
+          ]
+        },
+        {
+          "id": "ca-king-tides",
+          "headline": "King tides and big surf threaten California coastlines",
+          "standard": "Near-record king tides and high surf are hitting California's coast. Bay Area officials issued a coastal flood warning and deployed emergency barriers, with breaking waves of 20 to 25 feet forecast. In Ventura County, the weather service warned of 7- to 10-foot waves and dangerous rip currents into Monday.",
+          "plain": "Very high tides and big waves are hitting California's coast. Officials put up barriers in the Bay Area and warned beachgoers about dangerous currents.",
+          "eli5": "The ocean is coming up extra high and the waves are huge. People should stay away from the beach edge.",
+          "why": "Low-lying roads and shorelines face flooding.",
+          "more": {
+            "points": [
+              "A Bay Area high surf advisory ran from Saturday afternoon to Sunday afternoon.",
+              "Beach hazards are expected in the Bay Area Monday through Wednesday, with high surf returning Thursday and Friday.",
+              "Ventura County's high surf advisory runs until 4 p.m. Monday."
+            ],
+            "background": "",
             "next": ""
           },
           "terms": [
             {
-              "term": "Ballast",
-              "def": "Crushed rock that holds railroad ties in place and drains water."
+              "term": "King tide",
+              "def": "An especially high tide that happens a few times a year."
             }
           ],
           "sources": [
             {
-              "name": "Office of the Governor",
-              "url": "https://www.gov.ca.gov/2026/12/23/governor-newsom-advances-nations-first-high-speed-rail-into-next-phase-of-construction-with-track-installation/"
+              "name": "ABC7 San Francisco",
+              "url": "https://abc7news.com/live-updates/live-updates-san-francisco-bay-area-braces-christmas-storms-king-tides-potential-flooding/20188730/"
             },
             {
-              "name": "Yahoo News",
-              "url": "https://www.yahoo.com/news/us/articles/california-high-speed-rail-begins-110156691.html"
+              "name": "NWS alert via GovOneStop",
+              "url": "https://govonestop.com/nws/california-minor-high-surf-advisory-effective-12262026-1848"
             }
           ]
         }
@@ -462,71 +460,68 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "fedex-slo-closures",
-          "headline": "FedEx to close San Luis Obispo and Santa Maria facilities",
-          "standard": "FedEx plans to permanently close its San Luis Obispo facility on Fiero Lane and its Santa Maria site, affecting 37 and 36 workers respectively, according to state layoff filings. The closures, effective Feb. 1, are part of FedEx's Network 2.0 consolidation. San Luis Obispo will keep one FedEx location at 1127 Chorro St.",
-          "plain": "FedEx is closing two Central Coast package centers in February, cutting about 73 local jobs. One FedEx spot will remain in downtown San Luis Obispo.",
-          "eli5": "FedEx is closing two buildings where workers sort packages near SLO. About 73 people will lose those jobs, but you can still drop off packages downtown.",
-          "why": "Local job losses, and residents may face longer trips to ship packages.",
+          "id": "slo-oceano-arraignment",
+          "headline": "Oceano parents due in court Monday in infant daughter's death",
+          "standard": "Rebekah Davis, 36, and Mikael Nelson, 30, of Oceano are set to be arraigned Monday morning in SLO County Superior Court in the death of their infant daughter. The district attorney charged both with felony child abuse with special allegations. Davis was arrested on suspicion of murder, but charging documents don't include that charge.",
+          "plain": "An Oceano couple goes to court Monday, charged with child abuse after their baby daughter died. They are expected to enter pleas.",
+          "eli5": "Two parents from Oceano have to go to court on Monday. They are accused of hurting their baby, who died.",
+          "why": "A major local criminal case reaches its first court step.",
           "more": {
             "points": [
-              "KSBY reported the Santa Maria site at 3070 Skyway Drive is set to close Jan. 30; state filings list Feb. 1.",
-              "In Santa Maria, drop-offs continue at a FedEx location on Bradley Road and other authorized retailers.",
-              "Statewide, the same wave affects about 690 workers at nine California sites."
+              "The infant, identified as Baby Olivia, died July 8; investigators determined the death was a homicide.",
+              "Both also face misdemeanor drug possession charges.",
+              "Davis faces an added allegation of inflicting great bodily injury on a child under 5."
             ],
-            "background": "FedEx's Network 2.0 is a multiyear effort to make package delivery more efficient by consolidating facilities.",
-            "next": "The local closures take effect Feb. 1, 2027."
+            "background": "",
+            "next": "They are expected to enter pleas Monday in Department 10."
           },
           "terms": [
             {
-              "term": "WARN notice",
-              "def": "A required advance notice to the state when a company plans large layoffs or closures."
+              "term": "Arraignment",
+              "def": "A first court hearing where charges are read and the defendant enters a plea."
             }
           ],
           "sources": [
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/san-luis-obispo/quite-an-inconvenience-san-luis-obispo-residents-react-to-upcoming-fedex-closure"
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/us/articles/california-parents-face-charges-arrests-022736106.html"
             },
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/santa-maria/fedex-facility-in-santa-maria-set-to-close-impacting-dozens-of-employees"
-            },
-            {
-              "name": "KTLA",
-              "url": "https://ktla.com/news/california/fedex-layoffs-southern-california-facilities-2027/amp/"
+              "name": "KEYT",
+              "url": "https://keyt.com/news/san-luis-obispo-county/2026/12/23/rebekah-davis-and-mikael-nelson-arrested-in-connection-with-death-of-their-infant-child/"
             }
           ]
         },
         {
-          "id": "data-center-moratorium-redo",
-          "headline": "SLO County supervisors to revisit data center pause on Jan. 5",
-          "standard": "San Luis Obispo County supervisors will reconsider a temporary moratorium on large commercial data centers in unincorporated areas on Tuesday, Jan. 5. A proposed urgency ordinance failed at a Dec. 18 special meeting on a 3-1 vote, one short of the four votes required.",
-          "plain": "County leaders will take another vote next month on pausing big data center projects. The first try fell one vote short.",
-          "eli5": "Data centers are giant buildings full of computers. County leaders want to hit pause on new ones while they make rules, and they'll vote again in January.",
-          "why": "Large data centers can use lots of power and water; the vote shapes what can be built locally.",
+          "id": "slo-storm-series",
+          "headline": "Central Coast braces for stormy stretch starting Tuesday",
+          "standard": "A series of potentially intense Pacific storms is forecast to reach the Central Coast starting Tuesday afternoon and run through New Year's Day, with strong southerly winds that could gust above 45 mph and moderate to heavy rain. Wednesday through Thursday may be the stormiest period, though forecasters say timing and totals remain uncertain.",
+          "plain": "Big storms are expected on the Central Coast from Tuesday through New Year's Day, with strong wind and heavy rain. Wednesday and Thursday may be the worst.",
+          "eli5": "Windy, rainy storms are coming to our area this week. The middle of the week might be the stormiest.",
+          "why": "Strong winds and heavy rain are forecast locally.",
           "more": {
             "points": [
-              "Supervisors Jimmy Paulding, Dawn Ortiz-Legg and Bruce Gibson supported the moratorium; John Peschong voted against it.",
-              "An urgency ordinance needs four votes to pass."
+              "An intense cold front could tap subtropical moisture and produce a significant atmospheric river.",
+              "Snow levels are expected to stay above 7,500 feet.",
+              "The weather service forecasts rain in San Luis Obispo starting Monday, possibly a quarter to a half inch.",
+              "One regional report warns of localized flooding near creeks and low-lying roads."
             ],
             "background": "",
-            "next": "The board takes up the item again on Tuesday, Jan. 5."
+            "next": "Rain is forecast to begin Monday, ahead of the stronger storms Tuesday."
           },
-          "terms": [
-            {
-              "term": "Urgency ordinance",
-              "def": "A local law that takes effect right away to address an immediate concern, requiring a supermajority vote."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
-              "name": "SLO Tribune via NewsBreak",
-              "url": "https://www.newsbreak.com/news/5091049952686-slo-county-supervisors-to-reconsider-data-center-moratorium-jan-5"
+              "name": "Santa Maria Times",
+              "url": "https://santamariatimes.com/news/local/potentially-intense-pacific-storm-systems-forecast-beginning-tuesday-central-coast-weather-report/article_d4e6c3a8-c0d6-4322-98b2-ee01ea40ea79.html"
             },
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/news/local-news/update-slo-county-supervisors-fail-to-pass-emergency-data-center-moratorium"
+              "name": "KSBW",
+              "url": "https://ksbw.com/article/brief-break-in-the-rain-before-an-active-storm-pattern-takes-over-into-the-new-year/74797094"
+            },
+            {
+              "name": "National Weather Service",
+              "url": "https://forecast.weather.gov/MapClick.php?lat=35.28&lon=-120.66"
             }
           ]
         }
@@ -535,29 +530,34 @@
   ],
   "ahead": [
     {
-      "when": "Sun Dec 27",
-      "title": "Nor'easter forms off East Coast",
-      "detail": "A coastal storm is expected to bring wind-driven rain and inland snow to the Northeast Sunday night through Tuesday."
-    },
-    {
-      "when": "Mon Dec 28",
+      "when": "Mon, Dec 28",
       "title": "Oceano parents' arraignment",
-      "detail": "Rebekah Davis and Mikael Nelson are scheduled to be arraigned in their infant daughter's death."
+      "detail": "Rebekah Davis and Mikael Nelson are due in SLO County Superior Court Monday morning."
     },
     {
-      "when": "Mon Dec 28",
-      "title": "Rain arrives on the Central Coast",
-      "detail": "The first of several atmospheric river storms is forecast to reach the Central Coast Monday night."
+      "when": "Mon, Dec 28",
+      "title": "Nor'easter peaks in the Northeast",
+      "detail": "Monday is expected to be the peak impact day, with snow ending by Tuesday morning."
     },
     {
-      "when": "Wed Dec 30",
-      "title": "New Year's truce in Ukraine",
-      "detail": "The second of three U.S.-brokered 48-hour holiday ceasefires is scheduled to begin."
+      "when": "Tue, Dec 29",
+      "title": "Central Coast storm series begins",
+      "detail": "Potentially intense storms arrive Tuesday afternoon and could last through New Year's Day."
     },
     {
-      "when": "Fri Jan 1",
-      "title": "New California laws take effect",
-      "detail": "Hundreds of state laws start, including a $17.40 minimum wage; rain could affect the Rose Parade."
+      "when": "Thu, Dec 31",
+      "title": "Planning commission vote on Trump's D.C. projects",
+      "detail": "D.C. officials are suing to stop the National Capital Planning Commission vote."
+    },
+    {
+      "when": "Fri, Jan 1",
+      "title": "Rain may hit the Rose Parade",
+      "detail": "Forecasters say the atmospheric river could bring heavy rain through New Year's Day."
+    },
+    {
+      "when": "Sun, Jan 3",
+      "title": "New Congress sworn in",
+      "detail": "The Democratic-led 120th Congress is set to be sworn in."
     }
   ]
 }
