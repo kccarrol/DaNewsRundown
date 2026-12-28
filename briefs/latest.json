@@ -1,30 +1,22 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T12:49:39.804Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T12:47:16.512Z",
   "weather": {
     "place": "San Luis Obispo",
     "today": {
-      "date": "2026-12-27",
-      "rain": 2,
-      "high": 70,
-      "summary": "Sunny",
-      "detail": "Sunny, with a high near 70. North northeast wind 0 to 5 mph.",
-      "wind": "NNE 0 to 5 mph",
-      "low": 46,
-      "icon": "☀️"
+      "date": "2026-12-28",
+      "rain": 100,
+      "high": 62,
+      "summary": "Rain",
+      "detail": "Rain after 10am. Mostly cloudy, with a high near 62. South wind 5 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+      "wind": "S 5 to 20 mph",
+      "low": 45,
+      "icon": "🌧️"
     },
     "days": [
       {
-        "date": "2026-12-28",
-        "rain": 96,
-        "high": 62,
-        "summary": "Light Rain",
-        "low": 45,
-        "icon": "🌧️"
-      },
-      {
         "date": "2026-12-29",
-        "rain": 99,
+        "rain": 100,
         "high": 61,
         "summary": "Light Rain",
         "low": 55,
@@ -32,7 +24,7 @@
       },
       {
         "date": "2026-12-30",
-        "rain": 99,
+        "rain": 100,
         "high": 62,
         "summary": "Rain",
         "low": 57,
@@ -40,17 +32,25 @@
       },
       {
         "date": "2026-12-31",
-        "rain": 99,
+        "rain": 96,
         "high": 61,
         "summary": "Rain",
-        "low": 49,
+        "low": 53,
         "icon": "🌧️"
       },
       {
         "date": "2027-01-01",
-        "rain": 95,
-        "high": 55,
+        "rain": 97,
+        "high": 57,
         "summary": "Rain",
+        "low": 46,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-02",
+        "rain": 39,
+        "high": 58,
+        "summary": "Chance Light Rain",
         "low": 44,
         "icon": "🌧️"
       }
@@ -63,19 +63,24 @@
   "today": {
     "events": [
       {
-        "time": "11:00 AM PT",
-        "title": "Serbia's presidential polls close",
-        "detail": "Polls close at 8 p.m. local time, with preliminary results expected after 9 p.m. local time (noon PT)."
+        "time": "Morning",
+        "title": "Oceano parents' arraignment",
+        "detail": "Rebekah Davis and Mikael Nelson are expected to enter pleas in SLO County Superior Court, Department 10."
       },
       {
-        "time": "Tonight",
-        "title": "Nor'easter begins in the Northeast",
-        "detail": "Forecasters expect wind, heavy rain along I-95 and inland snow from Sunday night into Tuesday, peaking Monday."
+        "time": "All day",
+        "title": "Nor'easter peaks in the Northeast",
+        "detail": "Heavy rain, strong winds and coastal flooding are expected from North Carolina to Maine, with conditions improving by Tuesday."
+      },
+      {
+        "time": "10:00 AM PT",
+        "title": "Rain reaches San Luis Obispo",
+        "detail": "The weather service forecasts rain after 10 a.m., ahead of stronger storms Tuesday."
       }
     ],
     "on_this_day": {
-      "year": "1932",
-      "text": "Radio City Music Hall opened in New York City's Rockefeller Center with a lavish stage show, drawing thousands during the Depression."
+      "year": "1973",
+      "text": "President Richard Nixon signed the Endangered Species Act into law."
     }
   },
   "sections": [
@@ -84,166 +89,170 @@
       "title": "United States",
       "stories": [
         {
-          "id": "us-cuba-lawmakers",
-          "headline": "Lawmakers from both parties warn Trump against military action in Cuba",
-          "standard": "Democratic and Republican lawmakers are warning the administration not to strike Cuba without congressional approval, saying it would be unconstitutional. A U.S. warship was filmed off Cuba's coast and the Pentagon moved aircraft to Florida, which it called routine readiness. Trump has not decided, but indicated a decision could come within weeks.",
-          "plain": "Members of Congress from both parties say Trump should not attack Cuba without Congress agreeing first. The U.S. has moved a warship and planes nearby. Trump says he hasn't decided yet.",
-          "eli5": "Some leaders in Congress are telling the president not to start a fight with Cuba without asking them first. Ships and planes have moved close by.",
-          "why": "A U.S. strike on a nearby country would be a major step.",
+          "id": "us-cuba-strike",
+          "headline": "U.S. strikes military sites in Havana, Trump says",
+          "standard": "President Trump said U.S. forces struck a military facility and naval shipyard in Havana's port, saying the goal was to end Cuba's drone and missile program. The Pentagon said fighter jets hit the shipyard. It was unclear whether Cuba has such a program, and Cuba's Foreign Ministry called the attack an unjustified act of aggression.",
+          "plain": "The U.S. bombed military sites in Cuba's capital. Trump says Cuba was building attack drones there. Cuba called it unjustified aggression, and it's not clear such a drone program exists.",
+          "eli5": "American planes dropped bombs on some military buildings in Cuba. The president says they were making drones. Cuba is very upset.",
+          "why": "It is a major escalation with a nearby country.",
           "more": {
             "points": [
-              "House Minority Leader Hakeem Jeffries is among the Democrats objecting.",
-              "Lawmakers say a strike without approval would violate the War Powers Resolution.",
-              "One report counts at least 22 aerial refueling aircraft and three search-and-rescue planes moved to Florida.",
-              "Trump has said Cuba poses no imminent threat but that he won't tolerate weapons that could threaten the U.S."
+              "U.S. Southern Command led the operation, with F-35 jets delivering the strikes.",
+              "One U.S. official told Al Jazeera there was zero evidence of an offensive drone threat to the U.S.",
+              "Two officials told CBS the operation was limited and no further strikes were planned.",
+              "Russia and China condemned the strikes."
             ],
             "background": "",
-            "next": "Trump indicated a decision on military action could come within weeks."
+            "next": "Trump told the Wall Street Journal he is not looking for additional strikes."
           },
-          "terms": [
-            {
-              "term": "War Powers Resolution",
-              "def": "A law limiting how a president can send U.S. forces into hostilities without Congress."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
-            }
-          ]
-        },
-        {
-          "id": "us-noreaster",
-          "headline": "Nor'easter to bring wind, rain and inland snow to Northeast",
-          "standard": "A nor'easter is due Sunday night into Tuesday, with Monday the peak day across the Northeast. Forecasters expect coastal gusts of 40 to 60 mph, heavy rain along I-95 and snow inland. Ground still saturated from the Christmas Eve storm raises the flood risk. Forecasters are split on whether it becomes a bomb cyclone.",
-          "plain": "A big storm hits the Northeast from Sunday night to Tuesday, with strong wind, heavy rain near the coast and snow farther inland. Flooding is a worry because the ground is still wet.",
-          "eli5": "A big windy, rainy storm is coming to the northeast part of the country. Some places will get snow too.",
-          "why": "Flooding and strong winds are possible for millions.",
-          "more": {
-            "points": [
-              "AccuWeather forecasts gusts of 40 to 50 mph, and 50 to 60 mph along parts of the coast.",
-              "Some models show moderate to major coastal flooding near Monday afternoon's high tide.",
-              "The Catskills, Adirondacks and Green Mountains could see 6 to 12 inches of snow.",
-              "FOX Weather says snow should end across the Northeast by Tuesday morning."
-            ],
-            "background": "",
-            "next": "Monday is expected to be the peak impact day."
-          },
-          "terms": [
-            {
-              "term": "Bomb cyclone",
-              "def": "A storm whose pressure drops at least 24 millibars in 24 hours."
-            }
-          ],
-          "sources": [
-            {
-              "name": "The Weather Channel",
-              "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
             },
             {
-              "name": "FOX Weather",
-              "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
             }
           ]
         },
         {
-          "id": "us-dc-projects-judge",
-          "headline": "Justice Department seeks new judge in fight over Trump's D.C. projects",
-          "standard": "The Justice Department on Saturday asked a federal court to move a lawsuit over Trump's Washington construction plans away from Judge Ana Reyes, calling it a blatant attempt to judge-shop. D.C. Attorney General Brian Schwalb and others want to stop a Dec. 31 planning commission vote on three projects.",
-          "plain": "The Justice Department wants a different judge for a lawsuit over Trump's building plans in Washington, D.C. The city is trying to block a vote on the projects set for New Year's Eve.",
-          "eli5": "The city of Washington is in a court fight over the president's building plans. The government wants a different judge to decide it.",
-          "why": "The case could decide whether a Dec. 31 vote goes ahead.",
+          "id": "us-cuba-congress",
+          "headline": "Democrats, about to control Congress, pledge to check Trump on Cuba",
+          "standard": "Democrats who take control of Congress on Jan. 3 say they will challenge the Cuba strike, setting up an early war powers fight. Sen. Andy Kim called acting without a vote illegal and unconstitutional. Some Republicans also want answers: Sen. Mike Lee asked why no authorization or declaration of war was sought.",
+          "plain": "Democrats take over Congress next week and say they will push back on the Cuba strike. Some Republicans also say Congress should have been asked first.",
+          "eli5": "Many lawmakers say the president should have asked Congress before attacking Cuba. Soon they will be in charge and want to stop more fighting.",
+          "why": "Congress may try to limit further military action.",
           "more": {
             "points": [
-              "The projects are a golf course makeover, a Tidal Basin redevelopment and a Lincoln Memorial promenade.",
-              "The vote is set for a National Capital Planning Commission meeting.",
-              "DOJ says the case is distinct from another Reyes case about the East Potomac Park golf course.",
-              "A Tidal Basin lawsuit is already before Judge Emmet Sullivan."
+              "Rep. Jim Himes called the strike blatantly illegal and profoundly unwise.",
+              "Sen. Bill Cassidy said a preemptive attack should be approved by Congress unless a threat is imminent.",
+              "Democrats promise to block funds for a Cuba war, though a veto could limit that.",
+              "In April the Senate rejected a Cuba war powers resolution 51 to 47."
             ],
             "background": "",
-            "next": "No ruling on the reassignment request had been reported. The commission vote is set for Dec. 31."
+            "next": "Congress has finished for the year, so any vote would likely wait for the new Congress in January."
           },
           "terms": [
             {
-              "term": "Judge-shopping",
-              "def": "Trying to steer a case to a judge seen as likely to rule your way."
+              "term": "War powers",
+              "def": "Congress's constitutional role in deciding whether the U.S. goes to war."
             }
           ],
           "sources": [
             {
               "name": "The Washington Post",
-              "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/"
+              "url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/"
             },
             {
-              "name": "Benzinga",
-              "url": "https://www.benzinga.com/news/legal/26/12/64442347/doj-seeks-judge-reassignment-trump-washington-construction-lawsuit"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
             }
           ]
         },
         {
-          "id": "us-ice-locator",
-          "headline": "Judge orders ICE to restore detainees to online locator",
-          "standard": "A federal judge in Massachusetts ordered ICE to put detainee locations back on its online locator, pausing a September change that dropped people with final deportation orders. The complaint estimates about 21,700 people may have been removed. Judge Allison Burroughs found the alternatives often delayed, unreliable or ineffective.",
-          "plain": "A judge told ICE to put detained immigrants back on its public website, where lawyers and families look them up. ICE had removed thousands of people from the list in September.",
-          "eli5": "There is a website that shows where detained immigrants are kept. A judge said ICE must put back the names it took off.",
-          "why": "Families and lawyers use the tracker to find detained people.",
+          "id": "us-chip-bill",
+          "headline": "Chip export bill to become law without Trump's signature",
+          "standard": "Trump said Sunday he won't sign the Export Controls Modernization Act, calling it unnecessary and damaging to U.S.-China relations, but he will let it become law. That reverses his statement Thursday that he would sign it. Congress passed the bill unanimously. It takes effect Jan. 1.",
+          "plain": "Trump won't sign a bill limiting sales of advanced computer chips to China, but he won't block it either, so it becomes law on Jan. 1.",
+          "eli5": "Congress made a rule to stop sending the best computer chips to China. The president didn't sign it, but it will still become a rule.",
+          "why": "It tightens U.S. tech limits on China, which has warned of retaliation.",
           "more": {
             "points": [
-              "The order was issued Dec. 24 and stays in place while the lawsuit proceeds.",
-              "Immigrant legal advocates sued, saying the change made it harder to challenge deportation orders.",
-              "DHS argued a court should not interfere with how the executive branch runs the system.",
-              "The order doesn't free anyone or stop deportations."
+              "The House passed it 331-0, and the Senate passed it without objection.",
+              "It bans sales of Nvidia's more advanced Blackwell chips to China.",
+              "It requires the administration to notify Congress when certain chips are approved for sale to China.",
+              "It would be the third bill enacted without Trump's signature across his two terms."
             ],
             "background": "",
-            "next": "The pause stays in effect while the lawsuit moves through federal court."
+            "next": "The law takes effect Jan. 1."
           },
-          "terms": [],
+          "terms": [
+            {
+              "term": "Export controls",
+              "def": "Government limits on selling certain goods or technology to other countries."
+            }
+          ],
           "sources": [
             {
               "name": "PBS NewsHour",
-              "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker"
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
             },
             {
-              "name": "LiveNOW from FOX",
-              "url": "https://www.livenowfox.com/news/judge-ice-immigrants-disappeared-from-online-tracker"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394"
             }
           ]
         },
         {
-          "id": "us-kuwait-drone",
-          "headline": "Iraqi militia claims drone attack on U.S. base in Kuwait",
-          "standard": "Iran-backed Kataib Hezbollah said it hit a U.S. base in Kuwait on Thursday in retaliation for a U.S. strike in Iraq, but did not name the base or describe damage. Kuwait said its air defenses intercepted drones launched from Iraq and called the attack a violation of its sovereignty. U.S. Central Command had not immediately commented.",
-          "plain": "A militia in Iraq says it sent drones at a U.S. base in Kuwait. Kuwait says it shot the drones down. The U.S. military hasn't commented yet.",
-          "eli5": "A group in Iraq says it flew drones at an American base in Kuwait. Kuwait says it stopped them.",
-          "why": "The claim involves U.S. forces in the region.",
+          "id": "us-noreaster-outages",
+          "headline": "Nor'easter knocks out power for hundreds of thousands on East Coast",
+          "standard": "A nor'easter is slamming the East Coast with heavy rain, strong winds and coastal flooding as holiday travelers head home. The Weather Channel reported more than 300,000 customers without power from North Carolina to Maine. Moderate coastal flooding was reported around high tide in the New York area, with locally major flooding possible.",
+          "plain": "A big storm on the East Coast has cut power to more than 300,000 homes and businesses. It's flooding coastal areas and delaying travel.",
+          "eli5": "A strong storm on the East Coast knocked out lights for lots of people. It is also flooding places by the ocean.",
+          "why": "It disrupts power and travel during a busy week.",
           "more": {
             "points": [
-              "The militia says it was responding to a strike in southern Iraq that killed four people.",
-              "A U.S. official reportedly told Axios the U.S. carried out that strike; the Pentagon declined to comment.",
-              "Iraqi authorities said there was no evidence of an air strike in that incident.",
-              "Baghdad put its security forces on highest alert Saturday."
+              "Forecasters expect gusts of 40 to 70 mph, bringing tree damage.",
+              "New York Gov. Kathy Hochul warned of up to 2 inches of rain for the Hudson Valley, NYC and Long Island.",
+              "Weather.com warned of possibly significant flight delays out of New York, Boston and possibly Philadelphia.",
+              "Parts of Long Island and the Jersey Shore could see locally major flooding."
             ],
             "background": "",
-            "next": ""
+            "next": "Conditions are expected to improve by Tuesday, though airlines may take longer to recover."
           },
           "terms": [],
           "sources": [
             {
-              "name": "Haaretz",
-              "url": "https://www.haaretz.com/middle-east-news/2026-12-26/ty-article/.premium/iran-backed-iraqi-militia-says-it-struck-u-s-base-in-kuwait/000001a2-b133-da8c-a9e3-fbff610a0000"
+              "name": "The Weather Channel",
+              "url": "https://weather.com/2026/12/28/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
             },
             {
-              "name": "DroneXL",
-              "url": "https://dronexl.co/2026/12/26/kataib-hezbollah-claims-us-base-kuwait-drones-iraq/"
+              "name": "ABC7 New York",
+              "url": "https://abc7ny.com/live-updates/nyc-noreaster-live-updates-flood-watch-wind-rain/20197312/"
+            },
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/weather-news/articles/noreaster-slams-east-coast-causing-120904070.html"
+            }
+          ]
+        },
+        {
+          "id": "us-tohono-wall",
+          "headline": "Appeals court temporarily halts border wall work on Tohono O'odham land",
+          "standard": "A federal appeals court in Washington issued a temporary administrative injunction Saturday barring Homeland Security from entering or occupying Tohono O'odham Nation lands outside the 60-foot Roosevelt Reservation strip for border wall work. It is not a ruling on the merits; the court is weighing the Nation's emergency appeal.",
+          "plain": "A court has paused border wall building on the Tohono O'odham Nation's land in Arizona while it considers the tribe's appeal. A narrow strip along the border isn't covered.",
+          "eli5": "A Native American tribe doesn't want a wall built on its land. A court said to stop for now while it decides.",
+          "why": "It pauses wall construction on tribal land for now.",
+          "more": {
+            "points": [
+              "The D.C. Circuit had denied the Nation's emergency injunction on Nov. 25.",
+              "Judge Richard Leon denied a preliminary injunction in August.",
+              "The dispute involves a Bureau of Indian Affairs right-of-way for roads on the reservation.",
+              "Reports differ on whether the panel's vote was 2-1."
+            ],
+            "background": "",
+            "next": "The federal government must respond to the emergency motion, and the same panel will hear more argument."
+          },
+          "terms": [
+            {
+              "term": "Administrative injunction",
+              "def": "A short-term court pause that keeps things as they are while judges decide."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Arizona Capitol Times",
+              "url": "https://azcapitoltimes.com/news/2026/12/27/court-pauses-homeland-securitys-tohono-oodham-border-wall/"
+            },
+            {
+              "name": "Native News Online",
+              "url": "https://nativenewsonline.net/sovereignty/federal-appeals-court-issues-temporary-injunction-restricting-border-wall-construction-on-tribal-lands/"
             }
           ]
         }
@@ -254,101 +263,84 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-hezbollah-commander",
-          "headline": "Hezbollah confirms top commander killed; Israel strikes Bekaa Valley",
-          "standard": "Hezbollah confirmed its top military commander was killed in an Israeli strike south of Beirut late Saturday. Lebanon's health ministry said three people died, including a woman. Israel followed with airstrikes Sunday in the eastern Bekaa region, and Lebanese President Joseph Aoun called the strikes a dangerous escalation.",
-          "plain": "Israel killed Hezbollah's top military leader in a strike near Beirut, then hit eastern Lebanon on Sunday. Lebanon's president called it a dangerous escalation.",
-          "eli5": "Israel attacked a leader of an armed group in Lebanon. Lebanon's president says this makes things more dangerous.",
-          "why": "Lebanon's president calls it a dangerous escalation.",
+          "id": "world-serbia-saicic",
+          "headline": "Student-backed Saicic wins Serbia's presidency in landslide",
+          "standard": "Radomir Saicic, the student-backed candidate, won Serbia's presidential election with about 85% of the vote, according to a near-complete early tally. Socialist Party leader Ivica Dacic got 8.5%. Turnout was only 33%, and Aleksandar Vucic's Serbian Progressive Party boycotted the vote. Saicic vowed to be a president for all.",
+          "plain": "A candidate backed by student protesters won Serbia's presidential election by a huge margin. Only a third of voters took part, and the former ruling party boycotted.",
+          "eli5": "Serbia picked a new president. Most people who voted chose a man that students supported.",
+          "why": "Serbia gets a president backed by the student movement.",
           "more": {
             "points": [
-              "Hezbollah named him Mohammad Ali Sharaf, known as Abu Issa; Israel's military called him Bilal Abu Issa.",
-              "Israel said he drove Hezbollah's efforts to rebuild its military capabilities.",
-              "The strike hit the Dohat al-Hoss area.",
-              "Iran condemned the strike as a terrorist act."
+              "Saicic succeeds Vucic, who resigned as president in September for a failed bid to become prime minister.",
+              "The presidency is largely ceremonial.",
+              "The new parliamentary majority has yet to form a government."
             ],
             "background": "",
-            "next": "Hezbollah supporters suspended a Beirut airport road blockade ahead of his funeral."
+            "next": "The final official count may differ slightly from the early tally."
           },
           "terms": [],
           "sources": [
             {
-              "name": "France 24",
-              "url": "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-            },
-            {
-              "name": "Asharq Al-Awsat",
-              "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"
-            }
-          ]
-        },
-        {
-          "id": "world-serbia-vote",
-          "headline": "Serbia votes for president in shadow of deadly factory blast",
-          "standard": "Serbians voted Sunday for president, a largely ceremonial role, after a campaign overshadowed by Dec. 12 explosions at a munitions plant near Belgrade that killed at least 20 people. Student-backed candidate Radomir Saicic is widely seen as the frontrunner. Outgoing president Aleksandar Vucic's party stayed out of the race.",
-          "plain": "Serbia held a presidential election Sunday, weeks after explosions at an ammunition factory killed 20 people. A candidate backed by students is seen as the favorite.",
-          "eli5": "People in Serbia voted for a new president. It happened soon after a big explosion at a factory hurt many people.",
-          "why": "Serbia picks its next head of state.",
-          "more": {
-            "points": [
-              "More than 6.4 million people are eligible to vote.",
-              "The blasts hit the Prva Iskra factory in Baric; reported injury counts range from 700 to about 1,800.",
-              "The cause isn't determined; the New York Times reported U.S. intelligence blames Russian military intelligence, which Moscow denies.",
-              "All three candidates suspended campaigning after the blast."
-            ],
-            "background": "",
-            "next": "Preliminary results were expected after 9 p.m. local time Sunday."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+              "name": "RTÉ",
+              "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/"
             },
             {
               "name": "Euronews",
-              "url": "https://euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+              "url": "https://euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+            },
+            {
+              "name": "KSAT",
+              "url": "https://www.ksat.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
             }
           ]
         },
         {
-          "id": "world-congo-ebola",
-          "headline": "Congo's Ebola death toll tops 7,000",
-          "standard": "Congo's Ebola outbreak has killed more than 7,000 people, government data showed Saturday, with 7,021 deaths among 13,946 confirmed cases. It is the second-deadliest Ebola outbreak on record, and violence is hindering the response. Floods in the capital, Kinshasa, separately killed at least 115 people.",
-          "plain": "More than 7,000 people have died in Congo's Ebola outbreak, the second-deadliest ever. Violence makes it harder to stop. Floods in the capital also killed more than 100 people.",
-          "eli5": "A very dangerous sickness called Ebola has made thousands of people die in Congo. Big floods there also hurt many people.",
-          "why": "It is the second-deadliest Ebola outbreak on record.",
+          "id": "world-cameroon-crush",
+          "headline": "At least 21 killed in crowd crush at Cameroon concert",
+          "standard": "At least 21 people died and 31 were injured in a crush at a stadium entrance before a concert by French-Congolese rapper Tiakola in Cameroon, according to a provisional toll from the prime minister's office. Thousands of fans attended. No cause or investigation had been reported.",
+          "plain": "A crowd crush outside a concert in Cameroon killed at least 21 people and hurt 31. The death toll could change.",
+          "eli5": "Too many people pushed into a stadium for a concert in Cameroon. Many people were hurt or died.",
+          "why": "Dozens of concertgoers were killed or hurt.",
           "more": {
             "points": [
-              "A Reuters analysis of satellite imagery suggests the official toll may be underestimated in two hard-hit areas.",
-              "Kinshasa's governor blamed collapsing walls, landslides and overflowing rivers for the flood deaths.",
-              "Thousands of homes and at least 10 health facilities were damaged in the floods."
+              "The territorial administration minister described a crush at the stadium entrance.",
+              "Days earlier, a concert by the same artist in Abidjan, Ivory Coast, was cut short over crowd behavior."
             ],
             "background": "",
-            "next": ""
+            "next": "The toll is provisional and may change."
           },
-          "terms": [
-            {
-              "term": "Ebola",
-              "def": "A severe, often deadly virus spread through contact with bodily fluids."
-            }
-          ],
+          "terms": [],
           "sources": [
             {
-              "name": "PBS NewsHour",
-              "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/world/articles/least-nine-killed-crowd-crush-143632745.html"
+            }
+          ]
+        },
+        {
+          "id": "world-lavrov-ceasefire",
+          "headline": "Russia rules out permanent ceasefire with Ukraine, Lavrov says",
+          "standard": "Russian Foreign Minister Sergei Lavrov told the TASS news agency that Russia will not agree to a permanent ceasefire with Ukraine, saying Kyiv would use it to regroup and restore its military. He said fighting on the ground will continue until there are agreements, regardless of negotiations. Russia has agreed to short holiday truces.",
+          "plain": "Russia's top diplomat says Russia won't agree to a lasting ceasefire with Ukraine, only short holiday pauses, because he thinks Ukraine would use the break to rebuild its army.",
+          "eli5": "Russia says it won't agree to stop fighting Ukraine for good. It will only take short breaks for holidays.",
+          "why": "It dims hopes for a lasting pause in the war.",
+          "more": {
+            "points": [
+              "Russia has agreed to three short holiday truces: Western Christmas, New Year's and Orthodox Christmas.",
+              "Ukrainian President Volodymyr Zelenskiy wants the truce extended with no return to war."
+            ],
+            "background": "",
+            "next": "Both sides are preparing for a second holiday truce around New Year's."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "U.S. News & World Report (Reuters)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-27/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
             },
             {
-              "name": "ABC7",
-              "url": "https://abc7.com/post/ebola-outbreak-congo-kills-7000-amid-violence/20197325/"
-            },
-            {
-              "name": "WPBF",
-              "url": "https://www.wpbf.com/article/at-least-115-people-killed-flooding-congo/74791266"
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/"
             }
           ]
         }
@@ -359,97 +351,74 @@
       "title": "California",
       "stories": [
         {
-          "id": "ca-new-years-storms",
-          "headline": "Stronger atmospheric river could soak California through New Year's",
-          "standard": "Forecasters say a stronger atmospheric river could bring heavier rain to California from Tuesday through New Year's Day, with flash flooding and burn-scar mudslides possible. The weather service in Oxnard reportedly puts the chance of rain at 60% to 80% each day from Dec. 30 to Jan. 2. Feet of Sierra snow are expected.",
-          "plain": "More big storms are headed for California from Tuesday through New Year's Day. Heavy rain could cause floods and mudslides, and the mountains could get feet of snow.",
-          "eli5": "A lot more rain is coming to California this week. The mountains will get lots of snow.",
-          "why": "Flash floods and mudslides are possible statewide.",
+          "id": "ca-sikh-temple-shooting",
+          "headline": "Six hospitalized after shooting at Sikh temple near Stockton",
+          "standard": "Six people were taken to hospitals after a shooting Sunday evening at the Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road in French Camp, south of Stockton, the San Joaquin County Sheriff's Office said. A spokesperson said the shooting appeared targeted, but investigators haven't determined a motive.",
+          "plain": "A shooting at a Sikh temple near Stockton sent six people to the hospital Sunday. Deputies say it looks targeted, but they don't know why it happened yet.",
+          "eli5": "Someone shot people at a Sikh place of worship near Stockton. Six people went to the hospital.",
+          "why": "It is a mass shooting at a house of worship.",
           "more": {
             "points": [
-              "AccuWeather says flooding will become increasingly likely, especially in the middle and latter part of the week.",
-              "One forecast says the strongest storm could bring 1 to 2 inches to the Bay Area and Sacramento Valley.",
-              "Sierra snow estimates vary widely, with some reports of several feet in the Tahoe Basin and at Mammoth.",
-              "One report says widespread statewide flooding isn't expected, but localized flooding is likely."
-            ],
-            "background": "",
-            "next": "Rain could affect the Rose Parade on New Year's Day."
-          },
-          "terms": [
-            {
-              "term": "Atmospheric river",
-              "def": "A long band of moisture in the sky that can bring heavy rain and snow."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Yahoo News",
-              "url": "https://www.yahoo.com/news/weather-news/articles/california-braces-major-storms-flooding-162308454.html"
-            },
-            {
-              "name": "The Weather Channel",
-              "url": "https://weather.com/2026/12/26/forecast/regional/video/atmospheric-river-west-coast-flooding-rain-san-francisco-seattle-portland"
-            }
-          ]
-        },
-        {
-          "id": "ca-pch-closed",
-          "headline": "PCH stays closed indefinitely as rockfall stalls landslide cleanup",
-          "standard": "A six-mile stretch of Pacific Coast Highway near the Ventura-Los Angeles county line remains closed with no reopening timeline. Continuing rockfall from a Christmas Eve landslide near Sycamore Cove Beach is keeping crews from clearing debris, and a storm forecast for Dec. 30 to Jan. 2 is likely to delay reopening further.",
-          "plain": "A landslide on Christmas Eve closed part of Pacific Coast Highway near Malibu. Rocks are still falling, so crews can't clean it up yet, and there's no date for reopening.",
-          "eli5": "Rocks and dirt slid onto a big road by the ocean. Workers can't clean it up yet because more rocks keep falling.",
-          "why": "A major coastal route stays shut as more storms approach.",
-          "more": {
-            "points": [
-              "Caltrans closed the highway between Las Posas Road and Sycamore Canyon Road.",
-              "Engineers will assess the slope daily to decide when cleanup is safe.",
-              "No injuries were reported, and Caltrans hasn't determined the cause."
-            ],
-            "background": "",
-            "next": "Engineers will check the slope daily; next week's storm could push reopening back."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "ABC7 Los Angeles",
-              "url": "https://abc7.com/post/pacific-coast-highway-remains-closed-la-ventura-county-line-falling-rocks-prevent-landslide-cleanup-malibu/20197851/"
-            },
-            {
-              "name": "Caltrans",
-              "url": "https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-pch-full-closure-sycamore-canyon-landslide-122526"
-            }
-          ]
-        },
-        {
-          "id": "ca-king-tides",
-          "headline": "King tides and big surf threaten California coastlines",
-          "standard": "Near-record king tides and high surf are hitting California's coast. Bay Area officials issued a coastal flood warning and deployed emergency barriers, with breaking waves of 20 to 25 feet forecast. In Ventura County, the weather service warned of 7- to 10-foot waves and dangerous rip currents into Monday.",
-          "plain": "Very high tides and big waves are hitting California's coast. Officials put up barriers in the Bay Area and warned beachgoers about dangerous currents.",
-          "eli5": "The ocean is coming up extra high and the waves are huge. People should stay away from the beach edge.",
-          "why": "Low-lying roads and shorelines face flooding.",
-          "more": {
-            "points": [
-              "A Bay Area high surf advisory ran from Saturday afternoon to Sunday afternoon.",
-              "Beach hazards are expected in the Bay Area Monday through Wednesday, with high surf returning Thursday and Friday.",
-              "Ventura County's high surf advisory runs until 4 p.m. Monday."
+              "An estimated 200 to 300 people, mostly family, were attending.",
+              "One person was detained, but the spokesperson said that person isn't necessarily involved and other suspects exist.",
+              "The victims' conditions weren't available.",
+              "Governor-elect Xavier Becerra offered condolences to the victims and the Sikh community."
             ],
             "background": "",
             "next": ""
           },
           "terms": [
             {
-              "term": "King tide",
-              "def": "An especially high tide that happens a few times a year."
+              "term": "Gurdwara",
+              "def": "A Sikh house of worship."
             }
           ],
           "sources": [
             {
-              "name": "ABC7 San Francisco",
-              "url": "https://abc7news.com/live-updates/live-updates-san-francisco-bay-area-braces-christmas-storms-king-tides-potential-flooding/20188730/"
+              "name": "CBS Sacramento",
+              "url": "https://www.cbsnews.com/sacramento/news/san-joaquin-county-sikh-temple-shooting/"
             },
             {
-              "name": "NWS alert via GovOneStop",
-              "url": "https://govonestop.com/nws/california-minor-high-surf-advisory-effective-12262026-1848"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700"
+            },
+            {
+              "name": "SFGate",
+              "url": "https://www.sfgate.com/news/bayarea/article/san-joaquin-co-update-sheriff-s-office-says-22599341.php"
+            }
+          ]
+        },
+        {
+          "id": "ca-socal-storm-totals",
+          "headline": "Los Angeles could see 3 to 6 inches of rain through New Year's",
+          "standard": "The National Weather Service forecasts 3 to 6 inches of rain in Los Angeles-area lowlands, coasts and valleys and 6 to 12 inches in mountains and foothills from storms through New Year's Day, with a risk of significant flooding. Forecasters warn of mudslides and debris flows near recent burn scars.",
+          "plain": "Southern California could get several inches of rain this week, and more in the mountains. That could bring flooding and mudslides near burned areas.",
+          "eli5": "Lots of rain is coming to Los Angeles this week. Hills that burned before could have mudslides.",
+          "why": "Heavy rain raises flood and mudslide risk in burn areas.",
+          "more": {
+            "points": [
+              "Forecasters cite up to 4 feet of Sierra snow from Dec. 29 to Jan. 2.",
+              "The heaviest rain is expected in mountains, foothills and canyons.",
+              "Neither the Los Angeles nor San Diego weather offices had issued a flood watch as of Sunday night.",
+              "If the forecast holds, rain could soak the Rose Parade for a second straight year."
+            ],
+            "background": "",
+            "next": "Rain is expected to start Tuesday; check for flood watches Tuesday morning."
+          },
+          "terms": [
+            {
+              "term": "Debris flow",
+              "def": "A fast-moving slurry of mud, rocks and water, common on burned slopes."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/weather-news/articles/heavy-rain-high-surf-peek-235333241.html"
+            },
+            {
+              "name": "NWS Los Angeles forecast discussion",
+              "url": "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD&format=CI&version=1"
             }
           ]
         }
@@ -460,68 +429,34 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "slo-oceano-arraignment",
-          "headline": "Oceano parents due in court Monday in infant daughter's death",
-          "standard": "Rebekah Davis, 36, and Mikael Nelson, 30, of Oceano are set to be arraigned Monday morning in SLO County Superior Court in the death of their infant daughter. The district attorney charged both with felony child abuse with special allegations. Davis was arrested on suspicion of murder, but charging documents don't include that charge.",
-          "plain": "An Oceano couple goes to court Monday, charged with child abuse after their baby daughter died. They are expected to enter pleas.",
-          "eli5": "Two parents from Oceano have to go to court on Monday. They are accused of hurting their baby, who died.",
-          "why": "A major local criminal case reaches its first court step.",
+          "id": "slo-storm-totals",
+          "headline": "SLO County could get up to 8.5 inches of rain by Thursday",
+          "standard": "A series of potentially intense Pacific storms is forecast to bring 0.75 to 1.5 inches of rain Tuesday, 3 to 5 inches Wednesday and 1 to 2 inches Thursday to the Central Coast, for a three-day total of 4.75 to 8.5 inches. KEYT projects 3 to 8 inches, heaviest Wednesday and Thursday, and says flood alerts may be issued.",
+          "plain": "Several inches of rain are forecast for SLO County from Tuesday to Thursday, with Wednesday the wettest. Flood alerts may follow.",
+          "eli5": "A lot of rain is coming this week, especially on Wednesday. Some places might flood.",
+          "why": "Heavy rain could flood creeks and low-lying roads.",
           "more": {
             "points": [
-              "The infant, identified as Baby Olivia, died July 8; investigators determined the death was a homicide.",
-              "Both also face misdemeanor drug possession charges.",
-              "Davis faces an added allegation of inflicting great bodily injury on a child under 5."
+              "The weather service forecasts lighter rain in San Luis Obispo starting Monday after 10 a.m.",
+              "The ECMWF model indicates 12 to 16 inches of cumulative rain across much of the Central Coast through January.",
+              "The weather service warns of possibly heavy rain and significant flooding later this week through New Year's Day."
             ],
             "background": "",
-            "next": "They are expected to enter pleas Monday in Department 10."
-          },
-          "terms": [
-            {
-              "term": "Arraignment",
-              "def": "A first court hearing where charges are read and the defendant enters a plea."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Yahoo News",
-              "url": "https://www.yahoo.com/news/us/articles/california-parents-face-charges-arrests-022736106.html"
-            },
-            {
-              "name": "KEYT",
-              "url": "https://keyt.com/news/san-luis-obispo-county/2026/12/23/rebekah-davis-and-mikael-nelson-arrested-in-connection-with-death-of-their-infant-child/"
-            }
-          ]
-        },
-        {
-          "id": "slo-storm-series",
-          "headline": "Central Coast braces for stormy stretch starting Tuesday",
-          "standard": "A series of potentially intense Pacific storms is forecast to reach the Central Coast starting Tuesday afternoon and run through New Year's Day, with strong southerly winds that could gust above 45 mph and moderate to heavy rain. Wednesday through Thursday may be the stormiest period, though forecasters say timing and totals remain uncertain.",
-          "plain": "Big storms are expected on the Central Coast from Tuesday through New Year's Day, with strong wind and heavy rain. Wednesday and Thursday may be the worst.",
-          "eli5": "Windy, rainy storms are coming to our area this week. The middle of the week might be the stormiest.",
-          "why": "Strong winds and heavy rain are forecast locally.",
-          "more": {
-            "points": [
-              "An intense cold front could tap subtropical moisture and produce a significant atmospheric river.",
-              "Snow levels are expected to stay above 7,500 feet.",
-              "The weather service forecasts rain in San Luis Obispo starting Monday, possibly a quarter to a half inch.",
-              "One regional report warns of localized flooding near creeks and low-lying roads."
-            ],
-            "background": "",
-            "next": "Rain is forecast to begin Monday, ahead of the stronger storms Tuesday."
+            "next": "Watch for flood alerts as Wednesday and Thursday approach."
           },
           "terms": [],
           "sources": [
             {
-              "name": "Santa Maria Times",
-              "url": "https://santamariatimes.com/news/local/potentially-intense-pacific-storm-systems-forecast-beginning-tuesday-central-coast-weather-report/article_d4e6c3a8-c0d6-4322-98b2-ee01ea40ea79.html"
+              "name": "San Luis Obispo Tribune via Yahoo",
+              "url": "https://www.yahoo.com/news/weather-news/articles/series-intense-storms-way-slo-130000202.html"
             },
             {
-              "name": "KSBW",
-              "url": "https://ksbw.com/article/brief-break-in-the-rain-before-an-active-storm-pattern-takes-over-into-the-new-year/74797094"
+              "name": "KEYT",
+              "url": "https://keyt.com/weather/local-forecast/2026/12/28/tracking-significant-rain-this-week"
             },
             {
               "name": "National Weather Service",
-              "url": "https://forecast.weather.gov/MapClick.php?lat=35.28&lon=-120.66"
+              "url": "https://forecast.weather.gov/MapClick.php?lat=35.2858&lon=-120.6627"
             }
           ]
         }
@@ -530,34 +465,34 @@
   ],
   "ahead": [
     {
-      "when": "Mon, Dec 28",
-      "title": "Oceano parents' arraignment",
-      "detail": "Rebekah Davis and Mikael Nelson are due in SLO County Superior Court Monday morning."
-    },
-    {
-      "when": "Mon, Dec 28",
-      "title": "Nor'easter peaks in the Northeast",
-      "detail": "Monday is expected to be the peak impact day, with snow ending by Tuesday morning."
-    },
-    {
       "when": "Tue, Dec 29",
-      "title": "Central Coast storm series begins",
-      "detail": "Potentially intense storms arrive Tuesday afternoon and could last through New Year's Day."
+      "title": "Central Coast storms begin",
+      "detail": "Potentially intense Pacific storms arrive, with the heaviest rain forecast Wednesday and Thursday."
     },
     {
       "when": "Thu, Dec 31",
       "title": "Planning commission vote on Trump's D.C. projects",
-      "detail": "D.C. officials are suing to stop the National Capital Planning Commission vote."
+      "detail": "D.C. officials are suing to stop the vote; the Justice Department wants a new judge on the case."
     },
     {
       "when": "Fri, Jan 1",
-      "title": "Rain may hit the Rose Parade",
-      "detail": "Forecasters say the atmospheric river could bring heavy rain through New Year's Day."
+      "title": "Chip export law takes effect",
+      "detail": "The Export Controls Modernization Act becomes law without Trump's signature."
+    },
+    {
+      "when": "Fri, Jan 1",
+      "title": "Rain may soak the Rose Parade",
+      "detail": "Forecasters say storms could bring heavy rain to Southern California through New Year's Day."
     },
     {
       "when": "Sun, Jan 3",
       "title": "New Congress sworn in",
-      "detail": "The Democratic-led 120th Congress is set to be sworn in."
+      "detail": "Democrats take control and have pledged to challenge the Cuba strike."
+    },
+    {
+      "when": "Mon, Jan 4",
+      "title": "Becerra sworn in as California governor",
+      "detail": "Fiona Ma also takes office as lieutenant governor."
     }
   ]
 }
