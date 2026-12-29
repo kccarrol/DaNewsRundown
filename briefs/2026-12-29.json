@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:47:21.012Z",
+  "weather": {
+    "place": "San Luis Obispo",
+    "today": {
+      "date": "2026-12-29",
+      "rain": 100,
+      "high": 61,
+      "summary": "Light Rain Likely",
+      "detail": "Rain likely. Cloudy, with a high near 61. Southeast wind 0 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+      "wind": "SE 0 to 15 mph",
+      "low": 56,
+      "icon": "🌧️"
+    },
+    "days": [
+      {
+        "date": "2026-12-30",
+        "rain": 100,
+        "high": 62,
+        "summary": "Rain",
+        "low": 57,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2026-12-31",
+        "rain": 98,
+        "high": 60,
+        "summary": "Rain",
+        "low": 53,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-01",
+        "rain": 98,
+        "high": 57,
+        "summary": "Rain",
+        "low": 47,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-02",
+        "rain": 37,
+        "high": 58,
+        "summary": "Chance Light Rain then Mostly Sunny",
+        "low": 45,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-03",
+        "rain": 88,
+        "high": 59,
+        "summary": "Light Rain",
+        "low": 51,
+        "icon": "🌧️"
+      }
+    ],
+    "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=35.2828&lon=-120.6596"
+    }
+  },
+  "today": {
+    "events": [
+      {
+        "time": "Today",
+        "title": "UN Security Council meets on Cuba",
+        "detail": "Russia and China requested the emergency session after U.S. strikes on Havana."
+      },
+      {
+        "time": "Afternoon",
+        "title": "Storms begin across California",
+        "detail": "Multiple storm systems are forecast to move through the state starting Tuesday and into the new year."
+      },
+      {
+        "time": "Today",
+        "title": "Nor'easter lingers in New England",
+        "detail": "The storm is still affecting parts of New England after killing at least three people."
+      }
+    ],
+    "on_this_day": {
+      "year": "1845",
+      "text": "Texas became the 28th state when President James K. Polk signed the legislation making it part of the Union."
+    }
+  },
+  "sections": [
+    {
+      "id": "us",
+      "title": "United States",
+      "stories": [
+        {
+          "id": "us-cuba-ties-cut",
+          "headline": "Cuba cuts ties with U.S.; Trump threatens overwhelming attack if it retaliates",
+          "standard": "Cuba severed diplomatic relations with the United States after U.S. airstrikes on a military installation and naval shipyard in Havana, and said American diplomats must leave. Trump warned that any retaliation would bring a crippling, devastating and overwhelming attack, and told NBC News there could be more strikes. Cuba's president said the attack injured one person.",
+          "plain": "Cuba broke off relations with the U.S. after American planes bombed sites in Havana. Trump says Cuba will be hit much harder if it fights back.",
+          "eli5": "After the U.S. bombed some buildings in Cuba, Cuba said it won't be friends with the U.S. anymore. The president warned Cuba not to fight back.",
+          "why": "It reverses a diplomatic opening that began more than a decade ago.",
+          "more": {
+            "points": [
+              "Foreign Minister Bruno Rodriguez announced the break at a press conference.",
+              "Defense Secretary Pete Hegseth said retaliation would be met with overwhelming force.",
+              "Trump said Cuba is ready to talk; Havana rejected talks under coercion or intimidation.",
+              "Cuba denies having offensive weapons aimed at the U.S."
+            ],
+            "background": "",
+            "next": "The UN Security Council holds an emergency meeting on Cuba on Tuesday."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+            },
+            {
+              "name": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"
+            },
+            {
+              "name": "ABC7 Los Angeles",
+              "url": "https://abc7.com/live-updates/us-launches-strike-cuba-trump-says-targeted-cuban-drones-missiles-havana/20201529/entry/20201897/"
+            }
+          ]
+        },
+        {
+          "id": "us-little-havana",
+          "headline": "Cuban Americans celebrate strikes in Miami's Little Havana",
+          "standard": "Crowds gathered outside Versailles restaurant in Miami's Little Havana early Monday after Trump announced the strikes on Cuba, waving Cuban, American and Trump flags, and police closed Eighth Street so people could gather safely. Some voiced concern too, noting relatives imprisoned in Cuba could face retaliation. Protests against the strikes were held elsewhere, including Los Angeles.",
+          "plain": "Many Cuban Americans in Miami celebrated the U.S. strikes on Cuba in the streets. Some worried about family still in Cuba. Others protested the strikes in other cities.",
+          "eli5": "Many people in Miami who came from Cuba cheered in the streets. Some people in other cities marched against the bombing.",
+          "why": "It shows how sharply Americans are divided over the strikes.",
+          "more": {
+            "points": [
+              "Miami Mayor Eileen Higgins said the strikes brought a glimmer of hope that the long nightmare of the Cuban people may be ending.",
+              "One Cuban American told WLRN there was a mix of happiness and concern.",
+              "KTLA reported demonstrators marching in Los Angeles against the attacks."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+            },
+            {
+              "name": "KTLA",
+              "url": "https://ktla.com/video/ktla-5-news-top-stories-at-1-p-m-dec-28-2026/12498247/"
+            }
+          ]
+        },
+        {
+          "id": "us-noreaster-deaths",
+          "headline": "Nor'easter kills at least three, cuts power to 700,000",
+          "standard": "The nor'easter that became a bomb cyclone killed at least three people, all from falling trees, two in Virginia and one near New York City. At its peak, more than 700,000 customers lost power, CNN reported, including more than 240,000 in Virginia and over 150,000 in Massachusetts. Hundreds of flights were canceled Monday.",
+          "plain": "The big East Coast storm killed at least three people when trees fell, and knocked out power to about 700,000 homes and businesses at its worst.",
+          "eli5": "The big storm knocked over trees that hurt people, and lots of homes lost their lights.",
+          "why": "It caused deaths and widespread outages during holiday travel.",
+          "more": {
+            "points": [
+              "A tree fell on two people in Virginia on Monday, killing both.",
+              "In New York, a tree hit a man's car and knocked it off the road.",
+              "About 84,000 customers in West Virginia were also without power Monday night.",
+              "Counts of canceled flights vary by outlet, from more than 750 to more than 1,750."
+            ],
+            "background": "",
+            "next": "The storm is still affecting parts of New England Tuesday."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737"
+            },
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html"
+            },
+            {
+              "name": "NBC Boston",
+              "url": "https://www.nbcboston.com/news/local/noreaster-boston-live-updates-east-coast-winter-storm-causes-power-outages-flooding-flight-delays/4069111/"
+            }
+          ]
+        },
+        {
+          "id": "us-veterans-act",
+          "headline": "Trump signs sweeping bipartisan veterans benefits law",
+          "standard": "Trump signed the Major Richard Star Take Care of America's Veterans Act at Mar-a-Lago. It ends a pay offset for combat-injured military retirees with under 20 years of service who also receive VA disability pay, boosting compensation for an estimated 58,000 veterans. Gold Star widows can keep benefits after remarrying.",
+          "plain": "A new law gives more money to tens of thousands of veterans hurt in combat, and lets military widows keep benefits if they remarry.",
+          "eli5": "A new rule gives more help to soldiers who got hurt fighting, and to families of soldiers who died.",
+          "why": "It raises payments for tens of thousands of veterans.",
+          "more": {
+            "points": [
+              "It combines more than 60 bipartisan measures, covering job training, VA home loans and health care coordination.",
+              "Trump said it raises benefits for veterans with catastrophic service-related disabilities by $10,000 a year.",
+              "The Senate passed it by voice vote."
+            ],
+            "background": "",
+            "next": "The first payments to some veterans begin in January."
+          },
+          "terms": [
+            {
+              "term": "Offset",
+              "def": "A rule that reduces one payment because another is received."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Military Times",
+              "url": "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law/"
+            },
+            {
+              "name": "Military.com",
+              "url": "https://www.military.com/trump-signs-sweeping-veterans-benefits-bill-into-law-what-happens-next"
+            }
+          ]
+        },
+        {
+          "id": "us-iran-letter",
+          "headline": "Vance and Bessent urged Iran to hold direct talks, letter shows",
+          "standard": "Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran's leaders a written message in early December urging direct talks to avoid escalation, Axios reported. It said the U.S. would no longer communicate through mediators and offered no immediate sanctions relief. Iranian state-linked outlets called it propaganda, and Tehran hasn't responded substantively.",
+          "plain": "Two top U.S. officials wrote to Iran's leaders asking for face-to-face talks. Iran has brushed off the letter so far.",
+          "eli5": "American leaders wrote a letter asking Iran's leaders to talk directly. Iran hasn't really answered.",
+          "why": "It signals a U.S. push for direct diplomacy with Iran.",
+          "more": {
+            "points": [
+              "The letter asked Iran to name who speaks for its government.",
+              "Reports differ on whether it was dated Dec. 3 or Dec. 5.",
+              "It's unclear how it reached Tehran; one Iranian outlet said it went through three intermediaries.",
+              "Trump said indirect talks continue and called the Iranians unreliable at this point."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+            },
+            {
+              "name": "Yahoo News (UPI)",
+              "url": "https://www.yahoo.com/news/politics/articles/iran-u-letter-calling-direct-155140414.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-cuba-reaction",
+          "headline": "UN chief and many governments condemn U.S. strikes on Cuba",
+          "standard": "UN Secretary-General Antonio Guterres called the U.S. strikes on Cuba a violation of international law and urged maximum restraint. France's Emmanuel Macron said the strike broke international law, and Brazil called it a flagrant violation of the UN Charter. Brazil, Canada and Mexico jointly urged de-escalation, while Argentina's and Colombia's presidents praised the operation.",
+          "plain": "The UN's leader and many countries say the U.S. broke international law by bombing Cuba. A few leaders backed the strikes.",
+          "eli5": "Leaders around the world are upset that the U.S. bombed Cuba. A few leaders said it was OK.",
+          "why": "Most reactions abroad were critical of Washington.",
+          "more": {
+            "points": [
+              "Britain said it can't support the strike because it hasn't seen evidence justifying it.",
+              "Germany said it hadn't seen sufficient evidence to justify the strike under international law.",
+              "Russia and China called it unprovoked aggression.",
+              "Protests were reported in Rome, Berlin and several U.S. cities."
+            ],
+            "background": "",
+            "next": "The UN Security Council meets Tuesday at Russia and China's request."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/world/us-strikes-on-cuba-a-violation-of-international-law-un-chief-3018060"
+            },
+            {
+              "name": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/94120"
+            }
+          ]
+        },
+        {
+          "id": "world-ukraine-blackouts",
+          "headline": "Russian strikes kill four in Ukraine, black out parts of Kyiv",
+          "standard": "Russian strikes killed at least four people in Ukraine and caused blackouts in Kyiv and the surrounding region, days before a planned New Year's truce. Three people died in a strike on a house in Zaporizhzhia and one in an attack on transport infrastructure in the Zhytomyr region. Zelenskyy said intelligence shows Russia preparing another large strike this week.",
+          "plain": "Russian attacks killed four people in Ukraine and cut power in Kyiv, just before a planned holiday pause in fighting.",
+          "eli5": "Russia attacked Ukraine again. Some people died, and the lights went out in Ukraine's capital.",
+          "why": "Attacks continue right before a planned holiday truce.",
+          "more": {
+            "points": [
+              "Energy company DTEK reported the outages in Kyiv.",
+              "Zelenskyy called the attacks an affront to diplomacy.",
+              "Ukraine's Foreign Ministry urged partners to summon Russian diplomats."
+            ],
+            "background": "",
+            "next": "Truces are planned Dec. 31 to Jan. 2 for New Year's and Jan. 6 to 8 for Orthodox Christmas."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "PBS NewsHour (AP)",
+              "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+            }
+          ]
+        },
+        {
+          "id": "world-taiwan-trump",
+          "headline": "Taiwan rejects Trump remark suggesting it is part of China",
+          "standard": "Taiwan's Foreign Ministry called Trump's remark erroneous and unhelpful after he posted that almost all chips are made in China, adding Taiwan in parentheses. The ministry said the People's Republic of China has never governed Taiwan. China said Taiwan is an internal matter. Reporting says the remark appeared to depart from long-standing U.S. policy.",
+          "plain": "Trump wrote that most chips are made in 'China (Taiwan!).' Taiwan pushed back, saying it has never been ruled by Beijing.",
+          "eli5": "The president said Taiwan is part of China. Taiwan said that isn't true.",
+          "why": "It raises doubts about U.S. support for Taiwan.",
+          "more": {
+            "points": [
+              "Trump made the remark while criticizing the chip export bill.",
+              "Taiwan's ministry said Taipei and Beijing are not subordinate to each other.",
+              "President Lai Ching-te and Premier Cho Jung-tai said on Dec. 29 that Taiwan is Taiwan.",
+              "Washington has long acknowledged Beijing's claim over Taiwan without endorsing it."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "One China policy",
+              "def": "Long-standing U.S. stance acknowledging, without endorsing, Beijing's claim to Taiwan."
+            }
+          ],
+          "sources": [
+            {
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "california",
+      "title": "California",
+      "stories": [
+        {
+          "id": "ca-newsom-storm-response",
+          "headline": "Newsom orders 24/7 state response as storms bear down",
+          "standard": "Gov. Gavin Newsom warned Californians of dangerous storms starting Tuesday and possibly lasting into the new year, and directed a round-the-clock state response. Cal OES is staging 40 fire engines and rescue teams in eight counties at local officials' request. The CHP and Caltrans are keeping 24/7 staffing for road closures and emergencies.",
+          "plain": "The governor says big storms are coming and has state crews ready all day and night. Fire engines and rescue teams are already in place in eight counties.",
+          "eli5": "Big storms are coming, so the governor told rescue workers to be ready all the time.",
+          "why": "Flooding, damaging winds and heavy snow are forecast statewide.",
+          "more": {
+            "points": [
+              "Forecasters expect flooding, damaging winds and heavy mountain snow.",
+              "One outlet says snow could reach 6 to 12 feet at higher elevations.",
+              "Newsom urged residents not to underestimate the storms and to prepare now."
+            ],
+            "background": "",
+            "next": "Storm systems are forecast to move through California through at least Saturday."
+          },
+          "terms": [
+            {
+              "term": "Cal OES",
+              "def": "California's Governor's Office of Emergency Services."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Office of the Governor",
+              "url": "https://www.gov.ca.gov/2026/12/28/governor-newsom-warns-californians-of-dangerous-storms-directs-24-7-state-response/"
+            },
+            {
+              "name": "KMPH",
+              "url": "https://kmph.com/news/local/gov-newsom-warns-of-dangerous-storms-directs-247-state-response"
+            }
+          ]
+        },
+        {
+          "id": "ca-sikh-temple-death",
+          "headline": "One dies after Sikh temple shooting; officials see no hate crime",
+          "standard": "One of six people shot Sunday at a Sikh temple in French Camp, south of Stockton, has died, the San Joaquin County Sheriff's Office said. Investigators say there's no indication it was a hate crime and pointed to an altercation earlier that day. The person initially detained was released and had no involvement.",
+          "plain": "One person shot at a Sikh temple near Stockton has died. Deputies don't think it was a hate crime, and no one has been arrested.",
+          "eli5": "One of the people hurt at a Sikh temple near Stockton died. Police are still looking for who did it.",
+          "why": "The shooter or shooters haven't been identified.",
+          "more": {
+            "points": [
+              "Investigators haven't said whether the earlier altercation is connected.",
+              "They haven't said who the intended target was or how many gunmen were involved.",
+              "Five other victims were wounded."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "Stocktonia",
+              "url": "https://stocktonia.org/news/public-safety/2026/12/28/sikh-temple-shooting-french-camp-one-dead/"
+            },
+            {
+              "name": "Local News Matters",
+              "url": "https://localnewsmatters.org/2026/12/28/one-victim-dies-in-french-camp-sikh-temple-shooting-motive-still-under-investigation/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slo",
+      "title": "San Luis Obispo",
+      "stories": [
+        {
+          "id": "slo-flood-watch",
+          "headline": "Flood watch issued for SLO County; Paso Robles cancels New Year's Eve event",
+          "standard": "The National Weather Service issued a flood watch for SLO County from Wednesday through late Friday, with 3 to 8 inches of rain common and 8 to 16 inches possible on south-facing slopes. The Salinas River in Paso Robles is expected to peak near 22.4 feet early New Year's Day. Paso Robles canceled its New Year's Eve celebration and bonfire.",
+          "plain": "A flood watch is in effect for SLO County from Wednesday through Friday. Paso Robles called off its New Year's Eve party because of the storm.",
+          "eli5": "So much rain is coming that some places might flood. Paso Robles canceled its New Year's Eve party.",
+          "why": "Heavy rain could flood creeks, roads and low areas.",
+          "more": {
+            "points": [
+              "The river is forecast to stay below flood stage, but localized flooding is possible.",
+              "Paso Robles offers free sand for sandbags at Pioneer Park and Sherwood Park; bring your own bags and shovel.",
+              "The city cited wind gusts up to 50 mph and the need to keep staff free for storm response.",
+              "Residents can sign up for alerts at ReadySLO.org."
+            ],
+            "background": "",
+            "next": "The flood watch begins Wednesday."
+          },
+          "terms": [
+            {
+              "term": "Flood watch",
+              "def": "A notice that conditions could lead to flooding; it isn't a warning that flooding is happening."
+            }
+          ],
+          "sources": [
+            {
+              "name": "KEYT",
+              "url": "https://keyt.com/news/2026/12/28/expecting-parade-of-storms-in-slo-county-for-new-years-week/"
+            },
+            {
+              "name": "KSBY",
+              "url": "https://www.ksby.com/paso-robles/paso-robles-cancels-new-years-eve-celebration-ahead-of-storm"
+            },
+            {
+              "name": "Paso Robles Daily News",
+              "url": "https://pasoroblesdailynews.com/paso-robles-to-host-free-new-years-eve-celebration-in-downtown-city-park/227380/"
+            }
+          ]
+        },
+        {
+          "id": "slo-oceano-pleas",
+          "headline": "Oceano parents plead not guilty in infant daughter's death",
+          "standard": "Rebekah Davis and Mikael Nelson of Oceano pleaded not guilty Monday to felony child abuse charges with a special allegation that the abuse caused their infant daughter's death. A judge called the case very serious. The district attorney's office noted the charges are allegations and both are presumed innocent.",
+          "plain": "An Oceano couple charged with child abuse in their baby's death pleaded not guilty in court Monday.",
+          "eli5": "Two parents accused of hurting their baby told the judge they didn't do it.",
+          "why": "The local case now moves toward trial proceedings.",
+          "more": {
+            "points": [
+              "The baby, identified as Olivia, died July 8; detectives ruled the death a homicide.",
+              "Davis was arrested on a murder warrant, but neither parent is charged with murder.",
+              "The investigation into the death remains open."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "Yahoo News (The Tribune)",
+              "url": "https://www.yahoo.com/news/us/articles/parents-dead-baby-deny-fatal-001037742.html"
+            },
+            {
+              "name": "KEYT",
+              "url": "https://keyt.com/news/san-luis-obispo-county/2026/12/24/oceano-couple-rebekah-davis-and-mikael-nelson-charged-with-felony-child-abuse-after-death-of-their-infant-daughter/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ahead": [
+    {
+      "when": "Wed, Dec 30",
+      "title": "SLO County flood watch begins",
+      "detail": "The watch runs Wednesday through late Friday as heavy rain arrives."
+    },
+    {
+      "when": "Thu, Dec 31",
+      "title": "Planning commission votes on Trump's D.C. projects",
+      "detail": "Judge Ana Reyes had not ruled on the city's bid to block the meeting."
+    },
+    {
+      "when": "Thu, Dec 31",
+      "title": "New Year's truce begins in Ukraine",
+      "detail": "A holiday pause is planned from Dec. 31 to Jan. 2."
+    },
+    {
+      "when": "Fri, Jan 1",
+      "title": "Chip export law and California software tax take effect",
+      "detail": "California starts taxing prewritten software, including SaaS, under SB 122."
+    },
+    {
+      "when": "Sun, Jan 3",
+      "title": "New Congress sworn in",
+      "detail": "Democrats take control and have pledged to challenge the Cuba strikes."
+    },
+    {
+      "when": "Mon, Jan 4",
+      "title": "Becerra sworn in as governor",
+      "detail": "Fiona Ma also takes office as lieutenant governor."
+    }
+  ]
+}
