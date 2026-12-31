@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:47:01.995Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:46:54.773Z",
   "weather": {
     "place": "San Luis Obispo",
     "today": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "rain": 100,
-      "high": 62,
+      "high": 59,
       "summary": "Rain",
-      "detail": "Rain before 7am, then rain and a slight chance of thunderstorms. Cloudy, with a high near 62. South southwest wind 20 to 30 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
-      "wind": "SSW 20 to 30 mph",
-      "low": 55,
+      "detail": "Rain before 10am, then rain and a slight chance of thunderstorms. Cloudy, with a high near 59. West southwest wind 5 to 15 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+      "wind": "WSW 5 to 15 mph",
+      "low": 50,
       "icon": "🌧️"
     },
     "days": [
       {
-        "date": "2026-12-31",
-        "rain": 98,
-        "high": 59,
-        "summary": "Light Rain",
-        "low": 53,
-        "icon": "🌧️"
-      },
-      {
         "date": "2027-01-01",
-        "rain": 98,
+        "rain": 97,
         "high": 57,
-        "summary": "Heavy Rain",
-        "low": 48,
+        "summary": "Light Rain",
+        "low": 47,
         "icon": "🌧️"
       },
       {
         "date": "2027-01-02",
-        "rain": 43,
-        "high": 59,
-        "summary": "Chance Light Rain",
-        "low": 46,
+        "rain": 44,
+        "high": 58,
+        "summary": "Chance Light Rain then Mostly Sunny",
+        "low": 45,
         "icon": "🌧️"
       },
       {
         "date": "2027-01-03",
-        "rain": 90,
-        "high": 58,
+        "rain": 87,
+        "high": 59,
         "summary": "Light Rain",
         "low": 50,
         "icon": "🌧️"
       },
       {
         "date": "2027-01-04",
-        "rain": 33,
-        "high": 61,
-        "summary": "Chance Light Rain",
-        "low": 47,
+        "rain": 17,
+        "high": 62,
+        "summary": "Slight Chance Light Rain",
+        "low": 50,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-05",
+        "rain": 16,
+        "high": 65,
+        "summary": "Slight Chance Light Rain",
+        "low": 52,
         "icon": "🌧️"
       }
     ],
@@ -63,24 +63,24 @@
   "today": {
     "events": [
       {
+        "time": "7:00 AM PT",
+        "title": "D.C. planning commission meets on Trump projects",
+        "detail": "The special meeting runs 10 a.m. to 11 p.m. Eastern and could stretch into New Year's Day."
+      },
+      {
         "time": "All day",
-        "title": "SLO County flood watch begins",
-        "detail": "The weather service flood watch runs Wednesday through late Friday; a high wind warning for the interior valleys runs until 9 p.m."
+        "title": "Ukraine-Russia New Year truce",
+        "detail": "The second of three holiday ceasefires runs Dec. 31 to Jan. 2."
       },
       {
-        "time": "6:00 PM PT",
-        "title": "Palisades burn scar evacuation warning takes effect",
-        "detail": "The warning stays in effect through at least 8 a.m. Saturday because of mud and debris-flow risk."
-      },
-      {
-        "time": "By end of day",
-        "title": "Rose Parade decision expected",
-        "detail": "Organizers say they don't plan to postpone, with a final decision expected by the end of Wednesday."
+        "time": "Midnight",
+        "title": "New Year's Eve",
+        "detail": "Rain continues on the Central Coast under a flood watch through late Friday; Paso Robles canceled its downtown celebration."
       }
     ],
     "on_this_day": {
-      "year": "1853",
-      "text": "The Gadsden Purchase was signed in Mexico City, adding land that is now southern Arizona and southwestern New Mexico."
+      "year": "1879",
+      "text": "Thomas Edison gave the first public demonstration of his incandescent lights, lighting about 100 bulbs around his laboratory in Menlo Park, New Jersey."
     }
   },
   "sections": [
@@ -89,113 +89,156 @@
       "title": "United States",
       "stories": [
         {
-          "id": "us-cuba-poll-congress",
-          "headline": "Poll finds most Americans oppose Cuba strikes; Democrats press for answers",
-          "standard": "A Washington Post poll found 58% of Americans oppose the U.S. strikes on Cuba and 27% support them. Eighteen Senate Democrats, led by Patty Murray, demanded the White House explain the legal basis by Jan. 4 and halt further military action. House Democrats are preparing a war powers vote for Jan. 5.",
-          "plain": "Most Americans in a new poll don't support the strikes on Cuba. Democratic senators want the White House to justify them by Jan. 4, and the House plans a vote Jan. 5.",
-          "eli5": "Most people asked in a survey don't like that the U.S. bombed Cuba. Lawmakers want the president to explain why.",
-          "why": "Congress is moving to challenge the strikes.",
+          "id": "us-cuba-war-powers-notice",
+          "headline": "White House formally notifies Congress of Cuba strikes",
+          "standard": "Trump sent congressional leaders a War Powers Resolution notice saying the Dec. 28 strikes targeted facilities used to develop and store Cuba's unmanned weapons, with no ground forces involved. He called the operation limited, measured and designed to minimize civilian casualties. Asked what evidence showed an imminent threat, he did not provide any.",
+          "plain": "The White House formally told Congress about the Cuba strikes, as the law requires. Democrats say a vote to limit more strikes is coming next week.",
+          "eli5": "The president sent Congress a letter explaining the bombing in Cuba. Some lawmakers want to stop more attacks.",
+          "why": "It sets up a war powers showdown in the new Congress.",
           "more": {
             "points": [
-              "60% of Republicans support the strikes, while 86% of Democrats and 61% of independents oppose them.",
-              "60% support Congress placing new limits on presidential strikes.",
-              "A YouGov poll found 26% support and 52% opposition.",
-              "Democrats expect Trump to veto a war powers measure."
+              "The letter names the La Habana Naval Shipyard as the target.",
+              "A notification isn't congressional authorization for the action.",
+              "Incoming House Speaker Hakeem Jeffries says Democrats will advance a Cuba war powers resolution next week.",
+              "A Cuban diplomat said there is no negotiation with the U.S."
             ],
             "background": "",
-            "next": "Senators set a Jan. 4 deadline; the House vote is planned for Jan. 5."
+            "next": "House Democrats are reportedly targeting Jan. 5 for a vote."
           },
-          "terms": [],
+          "terms": [
+            {
+              "term": "War Powers Resolution",
+              "def": "A law requiring the president to notify Congress within 48 hours of sending forces into hostilities."
+            }
+          ],
           "sources": [
             {
-              "name": "The Washington Post",
-              "url": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
             },
             {
-              "name": "The Hill",
-              "url": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/"
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/politics/articles/white-house-sends-war-powers-191308620.html"
             },
             {
-              "name": "Latin Times",
-              "url": "https://www.latintimes.com/senate-democrats-demand-justification-havana-strike-603651"
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
             }
           ]
         },
         {
-          "id": "us-health-law",
-          "headline": "Trump signs bipartisan health package extending Medicare and Medicaid funding",
-          "standard": "Trump signed the Health Care Extenders and Improvement Act, which extends funding for Medicare, Medicaid and public health programs and puts off a scheduled cut in Medicare payments to doctors. It also writes hospital price transparency into law. It leaves out a proposed insulin cost cap and restored ACA tax credits.",
-          "plain": "A new health law keeps money flowing to Medicare and Medicaid, delays a cut to doctors' Medicare pay, and makes hospitals show their prices.",
-          "eli5": "A new law keeps paying for health programs and makes hospitals tell people how much things cost.",
-          "why": "It averts a Medicare pay cut and expands price transparency.",
+          "id": "us-iran-strikes-weighed",
+          "headline": "Trump weighs new Iran strikes; oil prices jump",
+          "standard": "Trump is weighing a return to major strikes on Iran, possibly within days, The New York Times and Axios reported, and was due to meet his national security team at Mar-a-Lago. Brent crude rose about 4% to more than $87 a barrel. Iran's military said seven tankers were hit by mines or caught fire in the Strait of Hormuz, claims that are unverified.",
+          "plain": "Trump is thinking about bombing Iran again, which pushed oil prices up. Iran says several oil tankers hit mines near its coast.",
+          "eli5": "The president is deciding whether to attack Iran again. That made the price of oil go up.",
+          "why": "Oil markets are already reacting to the reports.",
           "more": {
             "points": [
-              "The House passed it 358-6 on Dec. 14, and the Senate approved it Dec. 20.",
-              "Hospital price transparency, until now a federal regulation, becomes law in 2028, per one account.",
-              "Sen. Ron Wyden called it a down payment on improving American health care.",
-              "One outlet said it won't do much to lower costs immediately."
+              "No decision on new strikes had been reported.",
+              "The administration has backed off plans to resume strikes in recent months, favoring economic pressure, CNBC noted.",
+              "Central Command earlier said the main shipping lanes had been cleared.",
+              "Oil remains well below its 2026 highs but up sharply for the year."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+            },
+            {
+              "name": "Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+            }
+          ]
+        },
+        {
+          "id": "us-ncpc-ruling",
+          "headline": "Judge lets New Year's Eve vote on Trump's D.C. projects proceed",
+          "standard": "U.S. District Judge Ana Reyes denied D.C. officials' request to block Thursday's special National Capital Planning Commission meeting on Trump-backed projects, finding they lacked standing. She wrote that the rushed votes may be unlawful and that the timing seems untoward, but said she had no authority to stop the meeting.",
+          "plain": "A judge said she can't stop a New Year's Eve vote on Trump's building plans in Washington, though she called the timing odd.",
+          "eli5": "A judge said a planning group can vote on the president's building ideas, even though the city wanted to stop it.",
+          "why": "The projects could win approval before Democrats gain seats on the commission.",
+          "more": {
+            "points": [
+              "Items include the East Potomac Park golf course overhaul, a Lincoln Memorial promenade and a Tidal Basin plan.",
+              "Reyes didn't decide whether the projects are lawful.",
+              "Her earlier orders in the East Potomac case remain in effect.",
+              "The administration had asked to have Reyes removed from the case."
+            ],
+            "background": "",
+            "next": "The meeting runs 10 a.m. to 11 p.m. Eastern on Thursday."
+          },
+          "terms": [
+            {
+              "term": "Standing",
+              "def": "The legal right to bring a lawsuit, based on showing direct harm."
+            }
+          ],
+          "sources": [
+            {
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/politics/2026/12/30/trump-officials-dc-clash-over-plan-speed-presidents-construction-projects/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
+            }
+          ]
+        },
+        {
+          "id": "us-vetoes",
+          "headline": "Trump vetoes three bills, including permitting-law changes",
+          "standard": "Trump vetoed three bills passed by the Republican-led Congress and signed 103 others. The vetoes hit a change to the bipartisan permitting law that he said weakens it, a bill to finish a Colorado water project, and a measure putting federal land in California into trust for the Pechanga Band of Indians.",
+          "plain": "Trump rejected three bills Congress passed, including a fix to a permit law and a Colorado water project.",
+          "eli5": "Congress sent the president some new rules. He said no to three of them.",
+          "why": "The vetoes came with little time left to override them.",
+          "more": {
+            "points": [
+              "The permitting amendment passed the Senate unanimously and the House by voice vote.",
+              "Sen. Martin Heinrich called for Congress to override the veto.",
+              "Trump said taxpayers shouldn't bear more of the Colorado water project's costs.",
+              "The incoming Congress is expected to take up permitting again."
             ],
             "background": "",
             "next": ""
           },
           "terms": [
             {
-              "term": "Price transparency",
-              "def": "Rules requiring hospitals to publish what they charge."
+              "term": "Veto override",
+              "def": "A two-thirds vote in both chambers that makes a bill law despite a veto."
             }
           ],
           "sources": [
             {
-              "name": "The Washington Post",
-              "url": "https://www.washingtonpost.com/politics/2026/12/29/trump-signs-law-requiring-more-transparency-health-care-prices/"
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/"
             },
             {
-              "name": "Becker's Hospital Review",
-              "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
+              "name": "The Washington Times",
+              "url": "https://www.washingtontimes.com/news/2026/dec/30/trump-flexes-veto-power-rejecting-three-bills/"
             }
           ]
         },
         {
-          "id": "us-truth-social-ruling",
-          "headline": "Judge says selling early access to Trump's posts is likely unconstitutional",
-          "standard": "A federal judge in Manhattan found that Trump Media's paid early access to the president's Truth Social posts likely violates the First and Fifth Amendments. Judge J. Paul Oetken rejected the administration's bid to dismiss a lawsuit by The Intercept and the Freedom of the Press Foundation. The service charges up to $100,000 a month.",
-          "plain": "A judge says it's probably unconstitutional for Trump's company to sell paying customers a head start on seeing the president's posts.",
-          "eli5": "A company was charging money to see the president's messages first. A judge said that's probably not allowed.",
-          "why": "It tests whether official statements can be sold for profit.",
+          "id": "us-chinese-car-ban",
+          "headline": "New law bans Chinese cars from U.S. until at least 2042",
+          "standard": "Trump signed legislation barring Chinese automakers from importing, selling or manufacturing cars in the U.S. until at least 2042, and extending bans on Chinese heavy-duty trucks and buses to 2032. The Commerce Department can extend the restrictions indefinitely. Supporters cited national security and jobs, and Beijing strongly criticized the move.",
+          "plain": "A new law keeps Chinese car companies out of the U.S. market for at least 15 years.",
+          "eli5": "Car companies from China won't be allowed to sell cars in America for a long time.",
+          "why": "It locks in a long-term barrier to Chinese automakers.",
           "more": {
             "points": [
-              "Oetken cited the right to equal access to government information.",
-              "He wrote that exclusive access enriches Trump Media and, by consequence, the president.",
-              "Trump is the largest shareholder of the parent company.",
-              "Bloomberg reported he expects to issue an order blocking the Truth API service."
-            ],
-            "background": "",
-            "next": "No injunction has been issued yet."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "Courthouse News",
-              "url": "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional"
-            },
-            {
-              "name": "The Intercept",
-              "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/"
-            }
-          ]
-        },
-        {
-          "id": "us-noreaster-toll",
-          "headline": "Nor'easter death toll rises to six as outages linger",
-          "standard": "The nor'easter killed at least six people across New York, Virginia and West Virginia, ABC News reported, as more than 350,000 customers from Virginia to Maine were still without power Tuesday evening. Gusts reached 75 mph along the Northeast coast, toppling trees and power lines weakened by saturated ground.",
-          "plain": "The East Coast storm has now killed at least six people, and hundreds of thousands of homes still don't have power.",
-          "eli5": "The big storm on the East Coast hurt more people, and many homes still have no lights.",
-          "why": "Outages are lingering days after the storm hit.",
-          "more": {
-            "points": [
-              "Other tallies put outages higher, from 570,000 to more than 670,000.",
-              "Major interstates near the Virginia-West Virginia border were shut Monday in blizzard conditions.",
-              "Inland gusts reached up to 55 mph."
+              "Sen. Bernie Moreno, a co-author, confirmed the signing.",
+              "It builds on a Biden-era rule from January 2025 that effectively barred most Chinese cars.",
+              "One source identifies it as the Connected Vehicle Security Act."
             ],
             "background": "",
             "next": ""
@@ -203,44 +246,12 @@
           "terms": [],
           "sources": [
             {
-              "name": "ABC News",
-              "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997"
+              "name": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
             },
             {
-              "name": "ABC7 Los Angeles",
-              "url": "https://abc7.com/story/5-dead-more-570000-power-northeast-california-braces-flooding-heavy-snow/20205113/"
-            }
-          ]
-        },
-        {
-          "id": "us-college-sports-act",
-          "headline": "Trump to sign college sports bill at White House Jan. 4",
-          "standard": "Trump will sign the Protect College Sports Act at a White House East Room ceremony on Monday, Jan. 4, the day the football transfer portal opens. The bill gives the NCAA and its conferences regulatory authority over college sports and addresses the transfer portal. Opponents, including Congressional Black Caucus members, say athletes will pay the price.",
-          "plain": "Trump will sign a new college sports law next Monday. It gives the NCAA more power over college sports.",
-          "eli5": "There's a new rule about college sports. The president will sign it next week.",
-          "why": "It reshapes how college sports are governed.",
-          "more": {
-            "points": [
-              "The bill passed both chambers Dec. 20 after a late-night Senate vote.",
-              "It includes a 20% roster limit for international student-athletes, per Deseret News.",
-              "Trump chose a White House ceremony over a College Football Playoff game."
-            ],
-            "background": "",
-            "next": "The signing is set for Jan. 4."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "U.S. News & World Report (AP)",
-              "url": "https://www.usnews.com/news/business/articles/2026-12-29/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday"
-            },
-            {
-              "name": "ESPN",
-              "url": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday"
-            },
-            {
-              "name": "Deseret News",
-              "url": "https://www.deseret.com/politics/2026/12/29/trump-to-sign-protect-college-sports-act/"
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/trump-signs-law-blocking-chinese-cars-from-us-market-until-at-least-2042-126123100221_1.html"
             }
           ]
         }
@@ -251,83 +262,77 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-un-cuba",
-          "headline": "U.S. and Cuba clash at UN Security Council over Havana strikes",
-          "standard": "At an emergency UN Security Council meeting, U.S. Ambassador Mike Waltz defended the Havana strikes with charts and photos and said Cuba's weapons program threatened shipping and Florida's nuclear plants. Secretary-General Antonio Guterres called the operation a violation of international law, and China, Russia and France also criticized it. The council took no action.",
-          "plain": "The U.S. defended its strikes on Cuba at the UN while many countries criticized them. The council didn't vote on anything.",
-          "eli5": "Countries met at the UN to argue about the U.S. bombing Cuba. They talked but didn't decide anything.",
-          "why": "The U.S. faces broad international criticism over the strikes.",
+          "id": "world-truce-pow-swap",
+          "headline": "Ukraine's New Year truce largely holds as 1,400 POWs swapped this week",
+          "standard": "A New Year ceasefire between Russia and Ukraine appeared largely to hold Thursday, though Russia accused Ukraine of more than 420 violations. The two sides exchanged 350 prisoners each in a swap mediated by the U.S. and the United Arab Emirates, bringing the week's total to 1,400. Kyiv had not responded to the accusations.",
+          "plain": "A holiday ceasefire in Ukraine is mostly holding. Russia and Ukraine traded hundreds of prisoners of war.",
+          "eli5": "Russia and Ukraine stopped fighting for the holiday and sent captured soldiers back home.",
+          "why": "Prisoner swaps have been the main result of months of talks.",
           "more": {
             "points": [
-              "Cuba's UN envoy, Ernesto Soberon Guzman, addressed the council though Cuba isn't a member.",
-              "Waltz said he would not be lectured by the Cuban government.",
-              "Trump described extremely good talks with Cuba.",
-              "Pope Leo called Wednesday for urgent talks between the U.S. and Cuba."
+              "Russia reported reduced intensity of fire along the entire front line.",
+              "Reuters said it wasn't clear if the alleged attacks came after the truce began.",
+              "It is the second of three holiday ceasefires."
             ],
             "background": "",
-            "next": ""
+            "next": "Another exchange of 500 prisoners each is planned around Jan. 7."
           },
           "terms": [],
           "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-            },
-            {
-              "name": "The Hill",
-              "url": "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-            }
-          ]
-        },
-        {
-          "id": "world-ukraine-pre-truce-strike",
-          "headline": "Russia pounds Ukraine's grid hours before New Year ceasefire",
-          "standard": "Russia launched more than 50 missiles and about 350 drones at Ukraine's energy, heating and water infrastructure, Zelenskyy said, hours before a New Year ceasefire. More than 420,000 homes lost power, with total blackouts in Kharkiv and Kryvyi Rih. Separately, Russia's Kursk governor said a Ukrainian drone attack killed 10 people.",
-          "plain": "Russia hit Ukraine's power, heat and water systems with a huge attack just before a holiday truce. Hundreds of thousands of homes lost electricity.",
-          "eli5": "Right before a pause in fighting, Russia attacked Ukraine with many rockets and drones. Lots of homes lost lights and heat.",
-          "why": "It leaves many Ukrainians without power in winter.",
-          "more": {
-            "points": [
-              "Blackouts trapped hundreds of miners underground, reports said.",
-              "Water outages hit the Dnipro, Donetsk and Kyiv regions.",
-              "In Kursk, the governor said 27 were wounded in the town of Lgov; the figures aren't independently confirmed.",
-              "The truces are arranged under pressure from the Trump administration."
-            ],
-            "background": "",
-            "next": "A 48-hour New Year truce is due to begin; reported start times vary."
-          },
-          "terms": [],
-          "sources": [
-            {
-              "name": "France 24",
-              "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
-            },
-            {
-              "name": "Kyiv Post",
-              "url": "https://kyivpost.com/post/94225"
-            },
             {
               "name": "U.S. News & World Report (Reuters)",
-              "url": "https://www.usnews.com/news/world/articles/2026-12-30/ten-people-killed-in-ukrainian-attack-on-russias-kursk-region-governor-says"
+              "url": "https://www.usnews.com/news/world/articles/2026-12-31/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+            },
+            {
+              "name": "The Moscow Times",
+              "url": "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"
             }
           ]
         },
         {
-          "id": "world-istanbul-collapse",
-          "headline": "Building under demolition collapses onto Istanbul highway",
-          "standard": "A partly demolished residential block in Istanbul's Esenyurt district collapsed onto the E-5 highway, spreading debris across traffic lanes, a service road and an overpass. The Istanbul Governor's Office said no one was killed or hurt, though vehicles were damaged. Prosecutors opened an investigation into the private firm running the demolition.",
-          "plain": "A building being torn down in Istanbul fell onto a busy highway. No one was hurt, but cars were damaged.",
-          "eli5": "A building that workers were knocking down fell onto a big road. Luckily nobody got hurt.",
-          "why": "Prosecutors are investigating how the demolition went wrong.",
+          "id": "world-kashmir-avalanche",
+          "headline": "Avalanche buries Kashmir village; about 60 feared dead",
+          "standard": "An avalanche buried a remote village in the Gurez valley of Indian-administered Kashmir, and officials fear around 60 people were killed, Chief Minister Omar Abdullah said. The avalanche is believed to have struck late Sunday, but cut communications delayed word reaching authorities. The region is in its worst winter storm in more than half a century.",
+          "plain": "A huge snow slide buried a village in Kashmir, and about 60 people may have died. News was slow to arrive because phone lines were cut.",
+          "eli5": "A giant pile of snow slid down a mountain and covered a village. Many people may have been hurt.",
+          "why": "Rescuers are still trying to reach the remote area.",
           "more": {
             "points": [
-              "Reports differ on the building's height, from 11 to 16 stories.",
-              "Occupants of trapped vehicles escaped, according to NTV.",
-              "The demolition was part of an urban renewal project."
+              "A local lawmaker said there was no information on whether anyone was alive.",
+              "The storm had already killed at least 30 people before the avalanche, AFP reported.",
+              "National disaster response teams were trying to reach the village."
+            ],
+            "background": "",
+            "next": "The toll is an estimate and may change as rescuers arrive."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/asia/60-feared-killed-avalanche-indian-kashmir-official-says-rcna617210"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
+            }
+          ]
+        },
+        {
+          "id": "world-turkey-bus-crash",
+          "headline": "Tour bus plunges down embankment in eastern Turkey, killing 23",
+          "standard": "A tour bus traveling from Diyarbakir to Tbilisi, Georgia, rolled down a snowy embankment in Erzurum province early Thursday, killing 23 people and injuring about 25, officials said. The governor said the bus fell about 50 meters. All 49 people aboard were killed or injured, and prosecutors opened an investigation.",
+          "plain": "A bus crashed off a snowy road in eastern Turkey, killing 23 people. Everyone on board was hurt or killed.",
+          "eli5": "A bus slid off a snowy mountain road in Turkey. Many people died.",
+          "why": "Everyone aboard was killed or injured.",
+          "more": {
+            "points": [
+              "Twenty died at the scene and three later at hospitals.",
+              "Three people were in critical condition.",
+              "An expert panel was appointed to examine the crash."
             ],
             "background": "",
             "next": ""
@@ -335,12 +340,12 @@
           "terms": [],
           "sources": [
             {
-              "name": "Africanews",
-              "url": "https://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/"
+              "name": "KSAT (AP)",
+              "url": "https://www.ksat.com/news/world/2026/12/31/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports/"
             },
             {
-              "name": "Expat Guide Turkey",
-              "url": "https://expatguideturkey.com/esenyurt-building-collapse-d100-december-2026/"
+              "name": "Daily Sabah",
+              "url": "https://www.dailysabah.com/turkiye/bus-crash-in-eastern-turkiye-kills-23-injures-25/news"
             }
           ]
         }
@@ -351,18 +356,50 @@
       "title": "California",
       "stories": [
         {
-          "id": "ca-bay-area-flooding",
-          "headline": "Storm floods Marin and East Bay, forces evacuations in Santa Cruz County",
-          "standard": "The first round of a multi-day storm flooded downtown San Anselmo and roads in San Rafael, where the CHP said Highway 101 was completely flooded. Evacuation orders were issued in parts of Marin and Santa Cruz counties, and a flash flood warning covered Monterey and Santa Cruz counties. About 22,000 PG&E customers lost power.",
-          "plain": "Heavy rain flooded streets and highways around the Bay Area. Some people in Marin and Santa Cruz counties were told to leave their homes.",
-          "eli5": "So much rain fell that streets and highways turned into rivers. Some families had to leave their homes.",
-          "why": "It is the first wave of storms expected through New Year's.",
+          "id": "ca-rose-parade-postponed",
+          "headline": "Rose Parade postponed for weather for the first time in its history",
+          "standard": "Organizers said the Rose Parade will not take place on New Year's Day, calling it not a safe or viable option as a powerful storm hits Southern California. They aim to hold it Saturday, Jan. 2, but haven't confirmed that date. The Rose Bowl game remains on schedule.",
+          "plain": "The Rose Parade won't happen on New Year's Day because of the storm. Organizers hope to hold it Saturday instead.",
+          "eli5": "The big flower parade is moving to a different day because of a huge rainstorm.",
+          "why": "It's the first weather postponement since the parade began in 1890.",
           "more": {
             "points": [
-              "SFO had a ground stop Tuesday evening, later lifted, with delays up to 90 minutes.",
-              "Alameda and Contra Costa counties saw flooding at low-lying areas and highway off-ramps.",
-              "A Bay Area flood watch runs through Saturday morning.",
-              "Monterey County issued evacuation warnings for parts of Big Sur and the Carmel River area."
+              "The parade was canceled in 2021 because of COVID-19, not weather.",
+              "Some reports quote Pasadena's mayor saying it will be held Saturday morning.",
+              "Organizers said safety will guide the final decision."
+            ],
+            "background": "",
+            "next": "Watch for confirmation of a Saturday, Jan. 2 parade."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
+            },
+            {
+              "name": "KTLA",
+              "url": "https://ktla.com/news/local-news/rose-parade-postponed-due-to-weather/"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled"
+            }
+          ]
+        },
+        {
+          "id": "ca-north-storm-toll",
+          "headline": "Storm floods Northern California; body recovered from San Jose river",
+          "standard": "Evacuation orders covered parts of Santa Clara, Marin, Santa Cruz and Monterey counties as waters rose across Northern California. Police recovered a body from the Guadalupe River in San Jose on Wednesday morning. More than 70,000 homes and businesses were without power, and Newsom said 12,020 emergency personnel had been mobilized.",
+          "plain": "Floodwaters forced people from their homes in several Northern California counties. A body was found in a San Jose river, and tens of thousands lost power.",
+          "eli5": "Rivers got so full they flooded. Many families had to leave, and many homes lost lights.",
+          "why": "The storm is causing deaths, evacuations and outages.",
+          "more": {
+            "points": [
+              "Marin officials ordered residents near San Anselmo Creek out, citing an immediate threat to life.",
+              "Santa Cruz and Monterey counties had about 35,000 of the outages.",
+              "Firefighters rescued four people from flooded vehicles in Rodeo.",
+              "Ski resorts shut down because of blizzard conditions."
             ],
             "background": "",
             "next": ""
@@ -370,49 +407,49 @@
           "terms": [],
           "sources": [
             {
-              "name": "San Francisco Chronicle",
-              "url": "https://www.sfchronicle.com/bayarea/article/marin-san-anselmo-flooding-22602323.php"
+              "name": "KPBS",
+              "url": "https://www.kpbs.org/news/public-safety/2026/12/30/massive-storm-inflicts-flooding-in-bay-area-as-southern-california-braces-for-heavy-rain"
             },
             {
               "name": "SFGATE",
-              "url": "https://www.sfgate.com/weather/article/bay-area-storm-updates-22601514.php"
+              "url": "https://www.sfgate.com/weather/article/bay-area-storm-22603013.php"
             },
             {
-              "name": "KSBW",
-              "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
             }
           ]
         },
         {
-          "id": "ca-socal-high-risk",
-          "headline": "Southern California faces rare high flood risk on New Year's Day",
-          "standard": "Forecasters say a rare Level 4 of 4 flood risk is likely in Southern California later this week, especially along the Los Angeles corridor on New Year's Day. Evacuation warnings were issued near the Eaton and Palisades burn scars. Rose Parade organizers say they don't plan to postpone, though a decision was expected by Wednesday's end.",
-          "plain": "Los Angeles could see dangerous flooding on New Year's Day. People near burned hillsides have been warned to be ready to leave. The Rose Parade is still on for now.",
-          "eli5": "A very big rainstorm may flood parts of Los Angeles on New Year's Day. The parade might still happen.",
-          "why": "Flash floods and debris flows threaten burn-scar communities.",
+          "id": "ca-la-evacuations",
+          "headline": "Hundreds of LA-area properties ordered evacuated before New Year's flood threat",
+          "standard": "The weather service issued a rare high-risk flood designation for Friday, saying life-threatening flash flooding is expected in Los Angeles and San Diego as the storm peaks on New Year's Day. In Los Angeles, 227 properties, mostly in the Pacific Palisades burn scar, are under evacuation orders, and the county ordered nearly 200 more out.",
+          "plain": "Hundreds of homes near burned hills in Los Angeles were told to evacuate. Dangerous flash floods are expected on New Year's Day.",
+          "eli5": "Families near hills that burned before were told to leave because mud could slide down in the big rain.",
+          "why": "Burn scars can unleash fast debris flows in heavy rain.",
           "more": {
             "points": [
-              "Altadena could get close to 8 inches this week and Pacific Palisades close to 5 inches.",
-              "Gusts up to 40 mph and possible thunderstorms are forecast in LA County.",
-              "The worst is expected between Thursday night and Friday night.",
-              "The parade has never been canceled for weather since it began in 1890."
+              "Damaging debris flows are possible near the Palisades and Eaton burn scars, the weather service said.",
+              "Evacuation warnings also cover the Palisades, Hurst and Sunset fire burn areas.",
+              "Evacuation orders reportedly run through Saturday."
             ],
             "background": "",
-            "next": "Pasadena's city manager can pause or cancel the parade if lightning or wind endangers spectators."
+            "next": "The storm peaks New Year's Day."
           },
-          "terms": [],
+          "terms": [
+            {
+              "term": "Burn scar",
+              "def": "Land stripped by wildfire, which can't absorb heavy rain and is prone to mudslides."
+            }
+          ],
           "sources": [
             {
-              "name": "ABC7 Los Angeles",
-              "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20204922/"
+              "name": "CNN",
+              "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
             },
             {
-              "name": "CBS Los Angeles",
-              "url": "https://www.cbsnews.com/losangeles/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/"
-            },
-            {
-              "name": "Pasadena Now",
-              "url": "https://pasadenanow.com/main/tournament-of-roses-has-no-plans-to-postpone-or-cancel-rose-parade-as-storm-approaches"
+              "name": "Fox Weather",
+              "url": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions"
             }
           ]
         }
@@ -423,68 +460,35 @@
       "title": "San Luis Obispo",
       "stories": [
         {
-          "id": "slo-hwy1-big-sur",
-          "headline": "Highway 1 closed from Ragged Point to Fernwood ahead of storm",
-          "standard": "Caltrans closed a 49-mile stretch of Highway 1 along the Big Sur coast, from Fernwood to Ragged Point in San Luis Obispo County, at 4:30 p.m. Tuesday, citing the likelihood of high winds, heavy rain and debris flows. Crews were to assess the road early Wednesday before deciding whether to reopen.",
-          "plain": "Highway 1 along the Big Sur coast is closed north of Ragged Point because of the storm. Drivers should use Highway 101.",
-          "eli5": "A twisty road by the ocean is closed because rain could make mud and rocks slide onto it.",
-          "why": "It cuts the coastal route between SLO County and Monterey.",
+          "id": "slo-101-ramps-flooded",
+          "headline": "Flooding closes every Highway 101 ramp in SLO County",
+          "standard": "The CHP said all on- and off-ramps along Highway 101 in San Luis Obispo County were flooded as of 3:45 p.m. Wednesday. Los Osos Valley Road also flooded between Los Osos and San Luis Obispo, where leaning power poles needed emergency repairs. Nacimiento recorded 5.09 inches of rain.",
+          "plain": "Heavy rain flooded every Highway 101 ramp in SLO County on Wednesday and swamped Los Osos Valley Road.",
+          "eli5": "So much rain fell that the ramps onto the big highway filled with water.",
+          "why": "More rain is due through New Year's Day.",
           "more": {
             "points": [
-              "Caltrans is worried about landslides from the Plaskett Fire burn scar.",
-              "Caltrans urges drivers to use U.S. 101 instead.",
-              "No reopening time has been announced."
+              "Closures included the ramps at Marsh Street, Madonna Road and northbound Prado Road.",
+              "State Park Road at South Bay Boulevard was closed.",
+              "Rocky Butte recorded 4.57 inches and Santa Margarita 3.96.",
+              "The city of San Luis Obispo keeps a map of storm closures."
             ],
             "background": "",
-            "next": "Crews assess the road Wednesday."
-          },
-          "terms": [
-            {
-              "term": "Debris flow",
-              "def": "A fast-moving slurry of mud, rocks and water, common on burned slopes."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Caltrans",
-              "url": "https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-12-29-2026-2"
-            },
-            {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/homepage-showcase/stretch-of-highway-1-on-big-sur-coast-to-close-ahead-of-winter-storm"
-            }
-          ]
-        },
-        {
-          "id": "slo-wind-warning",
-          "headline": "High wind warning hits SLO County as flood watch begins",
-          "standard": "A high wind warning for the San Luis Obispo County interior valleys runs until 9 p.m. Wednesday, with south winds of 25 to 40 mph and gusts up to 65 mph. A flood watch covers the county from Wednesday through late Friday, and officials are watching areas damaged by earlier storms and burn scars.",
-          "plain": "Very strong winds are expected in SLO County's inland valleys Wednesday, and a flood watch runs through Friday.",
-          "eli5": "It's going to be very windy and rainy for a few days. Stay safe inside.",
-          "why": "Strong gusts can down trees and power lines.",
-          "more": {
-            "points": [
-              "A wind advisory follows from Thursday night to Friday.",
-              "Breaking waves could reach 15 to 22 feet along parts of the county's beaches at the peak.",
-              "One forecast puts San Luis Obispo's storm total at about 6.9 to 10 inches.",
-              "Repairs from November storms, including a culvert collapse on Old Garden Creek, continue."
-            ],
-            "background": "",
-            "next": "The flood watch runs through late Friday."
+            "next": "The weather service warns flash flooding is possible through late Friday night."
           },
           "terms": [],
           "sources": [
             {
-              "name": "KCBX",
-              "url": "https://www.kcbx.org/flood-watch/2026-12-29/san-luis-obispo-prepares-for-end-of-year-storms"
+              "name": "KEYT",
+              "url": "https://keyt.com/news/san-luis-obispo-county/2026/12/30/flooding-and-damaged-power-lines-along-los-osos-valley-road-drivers-urged-to-use-caution-on-local-roads-during-rainstorm/"
             },
             {
-              "name": "NWS alert via GovOneStop",
-              "url": "https://govonestop.com/nws/california-severe-high-wind-warning-effective-12292026-2348"
+              "name": "The Tribune via Yahoo",
+              "url": "https://www.yahoo.com/news/weather-news/articles/flooding-closes-highway-101-ramps-010058344.html"
             },
             {
-              "name": "KSBY",
-              "url": "https://www.ksby.com/weather/todays-forecast/a-brief-break-from-the-rain-before-a-powerful-new-years-storm"
+              "name": "edhat",
+              "url": "https://www.edhat.com/slo/news/highway-101-ramps-flooded-san-luis-obispo-county/"
             }
           ]
         }
@@ -493,19 +497,19 @@
   ],
   "ahead": [
     {
-      "when": "Thu, Dec 31",
-      "title": "Planning commission votes on Trump's D.C. projects",
-      "detail": "The special meeting covers three projects D.C. officials are suing to stop."
-    },
-    {
       "when": "Fri, Jan 1",
-      "title": "Rose Parade, under a rare flood threat",
-      "detail": "Organizers plan to go ahead as heavy rain is forecast across Los Angeles."
+      "title": "Peak flood threat in Southern California",
+      "detail": "A rare high-risk flood designation covers Los Angeles and San Diego."
     },
     {
       "when": "Fri, Jan 1",
       "title": "Chip export law takes effect",
       "detail": "The Export Controls Modernization Act becomes law without Trump's signature."
+    },
+    {
+      "when": "Sat, Jan 2",
+      "title": "Rose Parade, if confirmed",
+      "detail": "Organizers aim to hold the postponed parade Saturday."
     },
     {
       "when": "Sun, Jan 3",
@@ -514,13 +518,13 @@
     },
     {
       "when": "Mon, Jan 4",
-      "title": "College sports bill signing; Cuba answers due",
-      "detail": "Trump signs the Protect College Sports Act; Senate Democrats' deadline for answers on Cuba."
+      "title": "Becerra sworn in; Cuba answers due",
+      "detail": "Becerra becomes governor; Senate Democrats' deadline for answers on Cuba."
     },
     {
       "when": "Tue, Jan 5",
       "title": "House war powers vote on Cuba",
-      "detail": "House Democrats plan a vote on limiting further military action."
+      "detail": "House Democrats are reportedly targeting Jan. 5 for a vote."
     }
   ]
 }
