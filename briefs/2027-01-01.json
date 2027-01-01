@@ -1,0 +1,532 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:46:56.589Z",
+  "weather": {
+    "place": "San Luis Obispo",
+    "today": {
+      "date": "2027-01-01",
+      "rain": 100,
+      "high": 58,
+      "summary": "Rain",
+      "detail": "Rain and a slight chance of thunderstorms. Cloudy, with a high near 58. East wind 10 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible.",
+      "wind": "E 10 to 20 mph",
+      "low": 46,
+      "icon": "🌧️"
+    },
+    "days": [
+      {
+        "date": "2027-01-02",
+        "rain": 72,
+        "high": 58,
+        "summary": "Light Rain Likely",
+        "low": 46,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-03",
+        "rain": 97,
+        "high": 59,
+        "summary": "Rain",
+        "low": 49,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-04",
+        "rain": 36,
+        "high": 61,
+        "summary": "Chance Light Rain",
+        "low": 51,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-05",
+        "rain": 43,
+        "high": 64,
+        "summary": "Chance Light Rain",
+        "low": 53,
+        "icon": "🌧️"
+      },
+      {
+        "date": "2027-01-06",
+        "rain": 59,
+        "high": 66,
+        "summary": "Chance Light Rain",
+        "low": 54,
+        "icon": "🌧️"
+      }
+    ],
+    "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=35.2828&lon=-120.6596"
+    }
+  },
+  "today": {
+    "events": [
+      {
+        "time": "All day",
+        "title": "Peak storm day in Southern California",
+        "detail": "A rare Level 4 of 4 flood risk covers Los Angeles and San Diego, with a tornado watch for more than 10 million people."
+      },
+      {
+        "time": "Today",
+        "title": "New California laws take effect",
+        "detail": "About 900 laws start, including a $17.40 minimum wage and a ban on marriage under 18."
+      },
+      {
+        "time": "Today",
+        "title": "Chip export law takes effect",
+        "detail": "The Export Controls Modernization Act becomes law without Trump's signature; U.S. markets are closed for the holiday."
+      }
+    ],
+    "on_this_day": {
+      "year": "1863",
+      "text": "The Emancipation Proclamation took effect, changing the legal status of more than 3.5 million enslaved people in Confederate states."
+    }
+  },
+  "sections": [
+    {
+      "id": "us",
+      "title": "United States",
+      "stories": [
+        {
+          "id": "us-cuba-intel",
+          "headline": "U.S. intelligence doesn't back Trump's Cuba missile claim, sources say",
+          "standard": "U.S. intelligence assessments do not support Trump's claim that Cuba is developing missiles that could hit the United States, Reuters reported, citing three people familiar with the findings. A CIA assessment about two months earlier reportedly found Cuban-built drones couldn't reach the U.S. The administration's released images included no missiles.",
+          "plain": "People who know the intelligence say there's no evidence Cuba was building missiles that could reach the U.S., as Trump claimed when he ordered the strikes.",
+          "eli5": "The president said Cuba was making dangerous missiles. Spies say they haven't found proof of that.",
+          "why": "It undercuts the stated reason for the Havana strikes.",
+          "more": {
+            "points": [
+              "Reuters reported Cuba's only missiles are Soviet-made, from the late 1950s to mid-1980s.",
+              "The CIA said it delivered intelligence in support of U.S. warfighters but didn't address the missile question.",
+              "Cuba's deputy foreign minister said a structured, serious dialogue with the U.S. is possible.",
+              "Cuba's ambassador said it hasn't developed offensive weapons to attack U.S. territory."
+            ],
+            "background": "",
+            "next": "House Democrats plan a Cuba war powers vote after the new Congress convenes Jan. 3."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "ThePrint (Reuters)",
+              "url": "https://theprint.in/world/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-2/3141519/"
+            },
+            {
+              "name": "The New Republic",
+              "url": "https://newrepublic.com/post/219481/us-intel-reports-contradict-trump-cuba-missiles-drones"
+            },
+            {
+              "name": "San Francisco Chronicle (AP)",
+              "url": "https://www.sfchronicle.com/news/world/article/cuban-military-increases-havana-presence-days-22604970.php"
+            }
+          ]
+        },
+        {
+          "id": "us-zeldin-un",
+          "headline": "EPA chief Lee Zeldin named acting UN ambassador as Waltz moves",
+          "standard": "Trump named EPA Administrator Lee Zeldin acting U.S. ambassador to the United Nations, effective immediately, replacing Mike Waltz, who is set to become White House press secretary. Zeldin will keep his EPA job. Acting service is limited to 210 days unless Trump formally nominates him, which requires Senate confirmation.",
+          "plain": "The head of the EPA will also serve as the temporary U.S. ambassador to the UN. The current ambassador, Mike Waltz, is becoming White House press secretary.",
+          "eli5": "A man who already runs one government office will also speak for America at the United Nations for now.",
+          "why": "The UN post changes hands amid a fight over the Cuba strikes.",
+          "more": {
+            "points": [
+              "Trump didn't say whether he'll nominate Zeldin permanently.",
+              "Incoming Senate Foreign Relations chair Chris Coons said the UN ambassador isn't a part-time job.",
+              "Several high-level posts at the U.S. mission are vacant after departures and dismissals."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285"
+            },
+            {
+              "name": "U.S. News & World Report (AP)",
+              "url": "https://www.usnews.com/news/politics/articles/2026-12-31/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz"
+            }
+          ]
+        },
+        {
+          "id": "us-ncpc-golf-approved",
+          "headline": "Planning commission approves Trump's D.C. golf course overhaul 7-4",
+          "standard": "The National Capital Planning Commission approved preliminary and final plans for overhauling the East Potomac Park golf course in a 7-4 vote at a special New Year's Eve meeting, with the District's four commissioners voting no. The approval followed about five hours of testimony; staff received more than 4,200 written comments, mostly opposed.",
+          "plain": "A federal planning panel approved Trump's plan to remake a public golf course in Washington at an unusual New Year's Eve meeting.",
+          "eli5": "A group voted yes on the president's plan to change a golf course in Washington. The city's members voted no.",
+          "why": "The vote came before Democrats gain seats on the commission.",
+          "more": {
+            "points": [
+              "The approval covers only the course layout; buildings, landscaping, lighting and seawall designs come later.",
+              "The Commission of Fine Arts must still review it.",
+              "The D.C. government has a separate legal challenge pending.",
+              "NPS estimates preliminary costs could reach about $50 million in federal funds."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/"
+            },
+            {
+              "name": "Golf Digest",
+              "url": "https://www.golfdigest.com/story/federal-commissioner-approves-trump-plan-east-potomac-golf-course"
+            }
+          ]
+        },
+        {
+          "id": "us-canada-auto-tariffs",
+          "headline": "Trump raises tariffs on Canadian cars and parts to 35%",
+          "standard": "Trump signed a proclamation raising tariffs on Canadian cars and auto parts from 25% to 35%, effective within a week of a Federal Register notice. For goods that qualify under the U.S.-Mexico-Canada Agreement, the higher rate applies only to non-U.S. content. Canadian Prime Minister Mark Carney called the move unjustified and vowed a response.",
+          "plain": "Trump is raising the tax on cars and car parts from Canada. Canada's leader says he will push back.",
+          "eli5": "The U.S. will charge more money on cars made in Canada. Canada is upset about it.",
+          "why": "It escalates the trade fight with a top trading partner.",
+          "more": {
+            "points": [
+              "Trump said the tariffs are leverage and the two sides are getting close to a deal.",
+              "The rate is below the 50% Trump threatened in August.",
+              "Some importers can get a reduced 10% rate tied to new U.S. production capacity.",
+              "Ontario Premier Doug Ford urged 35% duties on U.S.-made vehicles."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "USMCA",
+              "def": "The 2020 trade agreement among the U.S., Mexico and Canada."
+            }
+          ],
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+            }
+          ]
+        },
+        {
+          "id": "us-iran-no-decision",
+          "headline": "Trump says nothing imminent on Iran, but warns Tehran",
+          "standard": "Trump told Axios there's no decision yet on new strikes against Iran and said nothing is imminent, while warning that Tehran is really misbehaving. The New York Times and Axios had reported he was weighing a return to major strikes, which sent oil prices up sharply on Thursday.",
+          "plain": "Trump says he hasn't decided whether to strike Iran again, but he's unhappy with how Iran is acting.",
+          "eli5": "The president says he isn't attacking Iran right now, but he is still angry at Iran.",
+          "why": "Oil prices jumped on reports of possible strikes.",
+          "more": {
+            "points": [
+              "Iran's military claimed several tankers struck mines in the Strait of Hormuz; the claims are unverified.",
+              "The administration has favored economic pressure in recent months."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "WORLD (podcast)",
+              "url": "https://wng.org/podcasts/friday-morning-news-january-1-2027-1798747287"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-kashmir-toll",
+          "headline": "Kashmir avalanche toll rises to 55 as rescuers dig through snow",
+          "standard": "The death toll from the avalanche that buried GG Sheikh village in Kashmir's Gurez area rose to 55 on Friday as more bodies were recovered, the Kashmir Reader reported. Earlier reports said 13 people were still believed buried. Army and air force teams are working in freezing temperatures with snow up to 12 feet deep.",
+          "plain": "At least 55 people died when an avalanche buried a village in Kashmir. Rescuers are still searching in deep snow.",
+          "eli5": "Rescue workers are still digging through deep snow to find people after a giant snow slide.",
+          "why": "Bodies are still being recovered from the buried village.",
+          "more": {
+            "points": [
+              "The village is in the Tulail area of Bandipora district.",
+              "The region is in its worst winter storm in more than half a century.",
+              "The avalanche is believed to have struck Sunday; cut communications delayed the news."
+            ],
+            "background": "",
+            "next": "Rescue operations continue; the toll may change."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "Kashmir Reader",
+              "url": "https://kashmirreader.com/2027/01/01/gurez-avalanche-toll-rises-to-55-as-more-bodies-recovered-from-gg-sheikh-village/"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-41-bodies-recovered-army-iaf-battle-harsh-weather-as-rescue-operation-continues-4274101"
+            }
+          ]
+        },
+        {
+          "id": "world-cuba-dialogue",
+          "headline": "Cuba signals openness to talks with U.S. after strikes",
+          "standard": "Cuban Deputy Foreign Minister Carlos Fernandez de Cossio said a structured, serious and responsible dialogue with the United States is possible, days after U.S. strikes on Havana. He insisted Washington must respect Cuba and international law, called the strikes a brutal act of aggression and urged international condemnation. Havana has seen an increased military presence.",
+          "plain": "A top Cuban diplomat says Cuba could talk with the U.S., but only if the U.S. respects Cuba. Cuba still calls the strikes an act of aggression.",
+          "eli5": "Cuba says it might be willing to talk with America, even though it is angry about the bombing.",
+          "why": "It hints at a possible diplomatic off-ramp.",
+          "more": {
+            "points": [
+              "Cuba earlier cut diplomatic ties and ordered U.S. diplomats out.",
+              "Trump has described good talks with Cuba; Cuba had said there was no negotiation.",
+              "Fernandez de Cossio has said Cuba's political system isn't up for negotiation."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "The Washington Post (AP)",
+              "url": "https://www.washingtonpost.com/world/2026/12/31/cuba-us-attack-strikes-military/31e5646a-0562-11f2-8f0a-79edf4db0f21_story.html"
+            },
+            {
+              "name": "WVLT (AP)",
+              "url": "https://www.wvlt.tv/2027/01/01/cuba-signals-potential-dialogue-after-us-strikes-havana-sees-increased-military-presence/"
+            }
+          ]
+        },
+        {
+          "id": "world-new-year",
+          "headline": "World welcomes 2027 as Ukraine truce holds",
+          "standard": "Crowds worldwide welcomed 2027 with fireworks and bell ringing, led by New Zealand and Australia, where Sydney staged what was billed as its biggest harbor display ever. Ukraine and Russia were midway through a 48-hour pause in fighting, the second of three U.S.-brokered holiday ceasefires.",
+          "plain": "People around the world celebrated the new year. In Ukraine, a short holiday ceasefire was still in place.",
+          "eli5": "People everywhere watched fireworks for the new year. Russia and Ukraine took a short break from fighting.",
+          "why": "The pause is one of few breaks in the fighting this winter.",
+          "more": {
+            "points": [
+              "Russia had accused Ukraine of hundreds of truce violations; Kyiv hadn't responded.",
+              "The two sides swapped 1,400 prisoners this week.",
+              "A third truce is planned for Orthodox Christmas, Jan. 6 to 8."
+            ],
+            "background": "",
+            "next": "The New Year truce ends Jan. 2."
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "WORLD (podcast)",
+              "url": "https://wng.org/podcasts/the-world-and-everything-in-it-january-1-2027-1798747286"
+            },
+            {
+              "name": "U.S. News & World Report (Reuters)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-31/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "california",
+      "title": "California",
+      "stories": [
+        {
+          "id": "ca-death-row-ruling",
+          "headline": "California Supreme Court blocks Newsom's plan to commute most death sentences",
+          "standard": "The California Supreme Court refused to approve Gov. Gavin Newsom's plan to commute death sentences for 382 of the 548 people on death row, those with more than one felony conviction. The state constitution requires at least four justices to recommend clemency in such cases. Newsom said he will commute about 167 other sentences to life without parole.",
+          "plain": "The state's top court stopped Newsom from clearing most of California's death row. He says he will still spare the inmates he has the power to.",
+          "eli5": "The governor wanted to stop hundreds of people from being executed. The court said no for most of them.",
+          "why": "It leaves most of California's death row intact as Newsom leaves office.",
+          "more": {
+            "points": [
+              "Chief Justice Patricia Guerrero wrote that an en-bloc commutation violates the constitution.",
+              "The court was split 3-2.",
+              "Reports put Newsom's planned commutations at 166 or 167.",
+              "Many district attorneys said voters upheld the death penalty in 2012 and 2016."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "Commutation",
+              "def": "Reducing a sentence, such as from death to life in prison."
+            }
+          ],
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences"
+            }
+          ]
+        },
+        {
+          "id": "ca-altadena-tornado",
+          "headline": "Tornado hits Altadena as storm peaks in Southern California",
+          "standard": "The National Weather Service confirmed a tornado with winds of at least 75 mph struck Altadena on New Year's Eve, flipping an RV, uprooting trees and damaging roofs in an area still rebuilding from the Eaton Fire. No injuries were reported in Altadena. Forecasters warned of life-threatening flooding across Los Angeles and San Diego on New Year's Day.",
+          "plain": "A tornado hit Altadena on New Year's Eve, flipping an RV. Dangerous flooding is expected on New Year's Day.",
+          "eli5": "A spinning windstorm called a tornado hit a town near Los Angeles. Lots of rain is coming too.",
+          "why": "Flash floods threaten burn-scar neighborhoods.",
+          "more": {
+            "points": [
+              "The preliminary rating is at least EF0 and could change.",
+              "LAX saw hundreds of delays, according to FlightAware.",
+              "Evacuation orders in burn-scar areas run through Saturday."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [
+            {
+              "term": "EF0",
+              "def": "The weakest rating on the Enhanced Fujita tornado scale."
+            }
+          ],
+          "sources": [
+            {
+              "name": "CBS Los Angeles",
+              "url": "https://www.cbsnews.com/losangeles/news/possible-tornado-altadena-national-weather-service-investigating/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
+            },
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+            }
+          ]
+        },
+        {
+          "id": "ca-new-laws",
+          "headline": "About 900 new California laws take effect, including minimum wage hike",
+          "standard": "Roughly 900 new California laws take effect Jan. 1. The state minimum wage rises to $17.40 an hour, marriage under 18 is banned, and sales tax now applies to prewritten software, including SaaS. Another law bars platforms from giving users under 16 personalized feeds or autoplay video.",
+          "plain": "Hundreds of new state laws start today. The minimum wage goes up, and people under 18 can no longer marry.",
+          "eli5": "California has lots of new rules starting today. Workers will earn a little more money.",
+          "why": "The changes touch pay, taxes and families statewide.",
+          "more": {
+            "points": [
+              "The minimum wage rises 50 cents from $16.90.",
+              "Police may no longer use shock gloves under AB 2760.",
+              "AB 2448 adds protections for sensitive medical records.",
+              "A court order bars enforcing new officer mask rules against federal agents."
+            ],
+            "background": "",
+            "next": ""
+          },
+          "terms": [],
+          "sources": [
+            {
+              "name": "KCRA",
+              "url": "https://www.kcra.com/article/new-california-laws-2027-january-1/74654913"
+            },
+            {
+              "name": "FOX 11 Los Angeles",
+              "url": "https://www.foxla.com/news/new-california-laws-january-1-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slo",
+      "title": "San Luis Obispo",
+      "stories": [
+        {
+          "id": "slo-rain-totals",
+          "headline": "North County rain totals near 8 inches; flash flood warning overnight",
+          "standard": "Preliminary weather service data showed Las Tablas with 7.91 inches of rain, Black Mountain 7.63 and Atascadero 7.37, while San Luis Obispo had 2.61. A flash flood warning covered south-central SLO County, including San Luis Obispo, Pismo Beach, Arroyo Grande and Nipomo, until 6:45 a.m. Friday.",
+          "plain": "Parts of North County got nearly 8 inches of rain. A flash flood warning covered the Five Cities area and SLO overnight.",
+          "eli5": "It rained a whole lot in the north part of the county. Some places might have had sudden floods overnight.",
+          "why": "More rain is forecast through Friday night.",
+          "more": {
+            "points": [
+              "The Salinas River in Paso Robles was expected to peak around 22.4 feet, just under its 23-foot action stage.",
+              "The weather service reported flooding in numerous places in the county Wednesday.",
+              "KSBY flagged Thursday night into Friday as the most concerning period."
+            ],
+            "background": "",
+            "next": "The flood watch runs through late Friday."
+          },
+          "terms": [
+            {
+              "term": "Flash flood warning",
+              "def": "An alert that sudden flooding is happening or about to happen."
+            }
+          ],
+          "sources": [
+            {
+              "name": "KTLA",
+              "url": "https://ktla.com/news/california/socal-storm-rainfall-totals-by-county/"
+            },
+            {
+              "name": "KSBY",
+              "url": "https://www.ksby.com/weather/todays-forecast/a-stormy-end-to-2026-more-heavy-rain-and-flooding-ahead"
+            },
+            {
+              "name": "Weatherboy",
+              "url": "https://weatherboy.com/flooding-hits-southern-california-ahead-of-new-years-peak/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ahead": [
+    {
+      "when": "Sat, Jan 2",
+      "title": "Postponed Rose Parade",
+      "detail": "Organizers aim to hold the parade Saturday if it is safe."
+    },
+    {
+      "when": "Sat, Jan 2",
+      "title": "Ukraine New Year truce ends",
+      "detail": "The second of three holiday ceasefires ends."
+    },
+    {
+      "when": "Sun, Jan 3",
+      "title": "New Congress sworn in",
+      "detail": "Democrats take control of Congress."
+    },
+    {
+      "when": "Mon, Jan 4",
+      "title": "Becerra sworn in as governor",
+      "detail": "Trump also signs the Protect College Sports Act; Senate Democrats' Cuba deadline arrives."
+    },
+    {
+      "when": "Tue, Jan 5",
+      "title": "House war powers vote on Cuba",
+      "detail": "House Democrats are reportedly targeting Jan. 5 for the vote."
+    },
+    {
+      "when": "Wed, Jan 6",
+      "title": "Orthodox Christmas truce begins",
+      "detail": "The third holiday ceasefire in Ukraine runs Jan. 6 to 8."
+    }
+  ]
+}
