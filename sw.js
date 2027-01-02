@@ -1,5 +1,5 @@
 // App shell cached for offline; briefs are network-first so mornings are always fresh.
-const CACHE = 'danewsrundown-v3';
+const CACHE = 'danewsrundown-v4';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
